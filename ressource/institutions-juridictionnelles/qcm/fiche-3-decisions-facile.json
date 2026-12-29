@@ -1,0 +1,320 @@
+{
+  "id": "inst-fiche-3-decisions-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-3-decisions",
+    "nom": "Les décisions à connaître",
+    "chapitre": "Annexes, fiche 3"
+  },
+  "titre": "QCM facile : Les décisions à connaître",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-01",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quel est l’apport de l’arrêt Blanco ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La fin du ministre-juge",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La publicité des procès",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’inamovibilité des juges",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’autonomie du droit administratif",
+          "correcte": true
+        }
+      ],
+      "explication": "Le Tribunal des conflits écarte les règles du Code civil pour la responsabilité de l’État.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-02",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelle décision met fin à la théorie du ministre-juge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Suty, en 2024",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Vallar, en 2007",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Cadot, en 1889",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Blanco, en 1873",
+          "correcte": false
+        }
+      ],
+      "explication": "On peut désormais saisir directement le Conseil d’État.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-03",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "De quoi traite l’arrêt Medvedyev de la CEDH ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "De la langue du procès",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "De l’indépendance du parquet pour contrôler une détention",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Des crèches de Noël dans les bâtiments publics",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "De la durée excessive d’un procès",
+          "correcte": false
+        }
+      ],
+      "explication": "Selon la Cour, le contrôle d’une détention exige un magistrat indépendant de l’exécutif et des parties.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-04",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quel arrêt définit largement la faute lourde du service public de la justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt d’assemblée plénière du 23 février 2001",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt Cadot de 1889",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt de la chambre criminelle du 25 février 2025",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Zielinski de 1999",
+          "correcte": false
+        }
+      ],
+      "explication": "Une série de petites défaillances peut suffire à engager la responsabilité de l’État.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-05",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions de la CEDH portent sur la durée des procès ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Suty",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Zielinski",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Medvedyev",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Vallar",
+          "correcte": true
+        }
+      ],
+      "explication": "Vallar vise le temps perdu entre les deux ordres, Suty l’attente d’un malade. Zielinski porte sur les lois de validation.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-06",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Que décide le Conseil d’État dans l’arrêt dit des « semoules » ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’État n’est jamais responsable",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le ministre juge en premier ressort",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge administratif ne censure pas la loi",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le juge administratif peut réécrire la loi",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge administratif « ne peut ni censurer, ni méconnaître la loi ».",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-07",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelle juridiction a condamné la Pologne en 2019 pour atteinte à l’indépendance des juges ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La Cour de justice de l’Union européenne",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La Cour européenne des droits de l’homme",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil constitutionnel",
+          "correcte": false
+        }
+      ],
+      "explication": "La CJUE siège à Luxembourg et veille au respect du droit de l’Union. La CEDH siège à Strasbourg et dépend du Conseil de l’Europe.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-08",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Sur quoi porte la décision du Conseil constitutionnel du 21 juillet 2017 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La publicité du procès pénal et le huis clos",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le recrutement des juges",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La grève des magistrats",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La gratuité de la justice",
+          "correcte": false
+        }
+      ],
+      "explication": "Le Conseil reconnaît la valeur constitutionnelle de la publicité et valide le huis clos demandé par la victime.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-09",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions viennent du Conseil constitutionnel ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Celle du 8 février 1873 sur la responsabilité de l’État",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Celle du 9 novembre 2016 sur les crèches",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Celle du 22 juillet 1980 sur l’indépendance de la juridiction administrative",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Celle du 23 janvier 1987 sur le dualisme",
+          "correcte": true
+        }
+      ],
+      "explication": "Blanco (1873) vient du Tribunal des conflits, la décision sur les crèches du Conseil d’État.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-facile-10",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Que rappelle la chambre criminelle dans son arrêt du 25 février 2025 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le huis clos est toujours obligatoire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’interdiction d’enregistrer vaut aussi pendant les suspensions d’audience",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les journalistes peuvent filmer tous les procès",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’enregistrement est libre pendant les suspensions d’audience",
+          "correcte": false
+        }
+      ],
+      "explication": "L’interdiction court de l’ouverture à la levée de l’audience.",
+      "page": 50
+    }
+  ]
+}

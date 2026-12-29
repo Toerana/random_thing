@@ -1,0 +1,91 @@
+{
+  "id": "inst-p2-ch2-juridiction-administrative-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch2-juridiction-administrative",
+    "nom": "La juridiction administrative",
+    "chapitre": "Partie II, chapitre 2"
+  },
+  "titre": "Flashcards, lot 1 : La juridiction administrative",
+  "lot": 1,
+  "theme": "Le Conseil d’État : évolution et organisation",
+  "nombreCartes": 12,
+  "cartes": [
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-01",
+      "recto": "Quand et par quel texte le Conseil d’État est-il créé ?",
+      "verso": "Par la Constitution de l’an VIII, le 13 décembre 1799.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-02",
+      "recto": "Avant 1872, comment le Conseil d’État rend-il la justice ?",
+      "verso": "En justice retenue : il propose au chef de l’État la solution des litiges.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-03",
+      "recto": "Que change la loi du 24 mai 1872 pour le Conseil d’État ?",
+      "verso": "Il reçoit la justice déléguée : il juge lui-même, « au nom du peuple français ».",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-04",
+      "recto": "Quel est l’apport de l’arrêt Cadot (1889) ?",
+      "verso": "Il met fin à la théorie du ministre-juge : on peut saisir directement le Conseil d’État, sans passer d’abord par le ministre.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-05",
+      "recto": "Pourquoi le rôle du Conseil d’État change-t-il après 1953 et 1987 ?",
+      "verso": "Les tribunaux administratifs, puis les cours administratives d’appel, le déchargent. Son rôle principal devient la cassation.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-06",
+      "recto": "Qui préside le Conseil d’État ?",
+      "verso": "Son vice-président. Le Premier ministre peut présider l’assemblée générale, à titre protocolaire.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-07",
+      "recto": "Quels sont les membres du Conseil d’État, par rang croissant ?",
+      "verso": "Les auditeurs, les maîtres des requêtes et les conseillers d’État.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-08",
+      "recto": "Quelles sont les cinq sections administratives du Conseil d’État ?",
+      "verso": "Intérieur, finances, travaux publics, sociale et administration. Elles donnent des avis sur les textes.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-09",
+      "recto": "Comment s’organise la fonction contentieuse du Conseil d’État ?",
+      "verso": "Une section du contentieux, divisée en 10 chambres. Les formations vont de la chambre seule à l’assemblée du contentieux, la plus solennelle.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-10",
+      "recto": "Comment le Conseil d’État concilie-t-il conseil et jugement ?",
+      "verso": "Un membre qui a participé à l’avis sur un acte ne peut pas participer au jugement d’un recours contre cet acte.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-11",
+      "recto": "Quand le Gouvernement doit-il consulter le Conseil d’État ?",
+      "verso": "Pour les projets de loi, les projets d’ordonnance et les décrets en Conseil d’État.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-1-12",
+      "recto": "Le Gouvernement doit-il suivre l’avis du Conseil d’État ?",
+      "verso": "Non. C’est la consultation qui peut être obligatoire, pas l’avis.",
+      "page": 44
+    }
+  ]
+}

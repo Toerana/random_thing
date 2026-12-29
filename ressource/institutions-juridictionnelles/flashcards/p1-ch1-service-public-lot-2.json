@@ -1,0 +1,115 @@
+{
+  "id": "inst-p1-ch1-service-public-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch1-service-public",
+    "nom": "Le service public de la Justice",
+    "chapitre": "Partie I, chapitre 1"
+  },
+  "titre": "Flashcards, lot 2 : Le service public de la Justice",
+  "lot": 2,
+  "theme": "Procès, droits des justiciables et responsabilité",
+  "nombreCartes": 16,
+  "cartes": [
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-01",
+      "recto": "Viol, torture : quand le huis clos est-il de droit ?",
+      "verso": "Dès qu’une seule victime partie civile le demande.",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-02",
+      "recto": "Aux assises, hors des faits les plus graves (viol, torture), quand le huis clos est-il possible ?",
+      "verso": "Seulement si aucune victime partie civile ne s’y oppose.",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-03",
+      "recto": "Peut-on enregistrer une audience ?",
+      "verso": "Non, de son ouverture à sa levée, suspensions comprises, même pour un usage privé.",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-04",
+      "recto": "Quelles sont les trois exceptions à l’interdiction d’enregistrer ?",
+      "verso": "Un motif d’intérêt public autorisé, les archives historiques de la justice et les audiences solennelles filmées par la Cour de cassation.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-05",
+      "recto": "Que sont les frais irrépétibles, et qui les paie ?",
+      "verso": "Surtout les honoraires d’avocat. Chaque partie paie les siens, mais le juge peut en mettre une part à la charge du perdant.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-06",
+      "recto": "Que sont les dépens, et qui les paie ?",
+      "verso": "Les frais de procédure énumérés par la loi (actes, expertises). Le perdant les paie, sauf décision motivée du juge.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-07",
+      "recto": "Que signifie la gratuité de la justice au sens strict ?",
+      "verso": "Les plaideurs ne paient pas les juges, salariés par l’État depuis 1790.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-08",
+      "recto": "À quoi sert l’aide juridictionnelle ?",
+      "verso": "À prendre en charge tout ou partie des frais des plaideurs sans ressources suffisantes, en demande comme en défense, devant toute juridiction.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-09",
+      "recto": "Quels textes imposent le français dans la justice ?",
+      "verso": "L’ordonnance de Villers-Cotterêts (1539), puis l’article 2 de la Constitution.",
+      "page": 20
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-10",
+      "recto": "Dans quelle langue se déroule la procédure devant la CNDA ?",
+      "verso": "Le demandeur choisit sa langue sur une liste et dispose d’un interprète, sans droit à la traduction intégrale du procès.",
+      "page": 20
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-11",
+      "recto": "Comment la CEDH apprécie-t-elle le délai raisonnable ?",
+      "verso": "Selon la complexité de l’affaire, le comportement du demandeur, celui des autorités et l’enjeu pour l’intéressé. Il n’y a pas de durée maximale.",
+      "page": 20
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-12",
+      "recto": "Quel est le point commun des affaires Outreau, Dils et Machin, selon le cours ?",
+      "verso": "Le poids excessif de l’aveu.",
+      "page": 21
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-13",
+      "recto": "Quand l’État répond-il du mauvais fonctionnement de la justice ?",
+      "verso": "En cas de faute lourde ou de déni de justice.",
+      "page": 21
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-14",
+      "recto": "Qu’est-ce qu’une faute lourde depuis l’arrêt du 23 février 2001 ?",
+      "verso": "Une déficience, née d’un fait ou d’une série de faits, qui traduit l’inaptitude du service public de la justice à remplir sa mission.",
+      "page": 22
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-15",
+      "recto": "La cassation d’un arrêt engage-t-elle la responsabilité de l’État ?",
+      "verso": "Non, en principe. Retenir une autre interprétation du droit n’est ni un déni de justice ni une faute lourde.",
+      "page": 22
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-2-16",
+      "recto": "Quelle réparation pour une personne détenue provisoirement, puis mise hors de cause ?",
+      "verso": "La réparation intégrale de son préjudice moral et matériel.",
+      "page": 22
+    }
+  ]
+}

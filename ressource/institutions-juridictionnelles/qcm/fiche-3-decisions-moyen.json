@@ -1,0 +1,320 @@
+{
+  "id": "inst-fiche-3-decisions-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-3-decisions",
+    "nom": "Les décisions à connaître",
+    "chapitre": "Annexes, fiche 3"
+  },
+  "titre": "QCM moyen : Les décisions à connaître",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-01",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Pendant que des infirmières réclament une prime en justice, le Parlement vote une loi rétroactive qui la supprime, pour économiser de l’argent. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il faudrait un impérieux motif d’intérêt général pour justifier cette loi",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt Zielinski est la décision la plus utile aux infirmières",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’économie réalisée suffit en principe à justifier cette loi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Vallar est la décision la plus utile aux infirmières",
+          "correcte": false
+        }
+      ],
+      "explication": "Le législateur ne peut pas intervenir dans un procès en cours pour en changer l’issue, sauf motif impérieux. Un simple intérêt financier ne suffit pas, en principe.",
+      "page": 10
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-02",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Un litige avec une administration a duré douze ans, dont cinq à déterminer quel ordre était compétent. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt Medvedyev est mieux adapté à la situation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les cinq années ne comptent pas, car le procès n’avait pas commencé",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt Vallar permet d’obtenir la suppression du dualisme",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Vallar permet de compter ces cinq années dans la durée du procès",
+          "correcte": true
+        }
+      ],
+      "explication": "Le temps passé à chercher le bon juge fait partie du délai raisonnable. La CEDH ne remet pas en cause l’existence de deux ordres.",
+      "page": 24
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-03",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "En décembre, un conseil départemental installe une crèche dans son hall, en lien avec un marché de Noël traditionnel. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La crèche peut être admise si elle est temporaire et festive ou culturelle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La crèche est interdite dans tous les cas, au nom de la laïcité",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La décision du Conseil d’État du 9 novembre 2016 s’applique",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les usages locaux sont pris en compte",
+          "correcte": true
+        }
+      ],
+      "explication": "La laïcité n’interdit pas toute crèche, mais l’installation ne doit traduire aucune reconnaissance d’un culte.",
+      "page": 17
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-04",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Des scellés disparaissent, des convocations partent à la mauvaise adresse, puis le dossier est classé par erreur. La victime attaque l’État. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Chaque erreur doit être, à elle seule, d’une gravité exceptionnelle",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt du 23 février 2001 est la référence à invoquer",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Ces erreurs, prises ensemble, peuvent former une faute lourde",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il faut démontrer l’intention de nuire d’un magistrat",
+          "correcte": false
+        }
+      ],
+      "explication": "Une « série de faits » qui traduit l’inaptitude du service suffit. On juge le fonctionnement du service, pas une personne.",
+      "page": 22
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-05",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Un procureur prolonge seul la rétention d’un suspect, qu’il renverra ensuite devant le tribunal. L’avocat veut invoquer la jurisprudence européenne. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le reproche porte sur l’absence de diplôme de droit du procureur",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt Suty est la référence adaptée",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le reproche porte sur l’absence d’indépendance à l’égard de l’exécutif et des parties",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Medvedyev est la référence adaptée",
+          "correcte": true
+        }
+      ],
+      "explication": "Celui qui peut ensuite poursuivre l’intéressé ne peut pas être celui qui contrôle sa détention.",
+      "page": 12
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-06",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Un malade contaminé lors d’une transfusion attend son indemnisation depuis plus de dix ans. L’État répond que la CEDH ne fixe aucune durée maximale. Que peut répliquer le malade ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt Suty a condamné la France dans une situation semblable",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’enjeu pour lui imposait une diligence exceptionnelle",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La CEDH fixe une durée maximale de cinq ans",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Cadot oblige le juge à statuer dans l’année",
+          "correcte": false
+        }
+      ],
+      "explication": "L’État a raison sur un point : il n’y a pas de durée maximale. Mais la Cour regarde l’enjeu pour l’intéressé, ici un malade.",
+      "page": 20
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-07",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions construisent l’autonomie et l’indépendance de la justice administrative ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Blanco",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt d’assemblée plénière du 23 février 2001",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La décision du Conseil constitutionnel du 22 juillet 1980",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cadot",
+          "correcte": true
+        }
+      ],
+      "explication": "Blanco lui donne un droit propre, Cadot un juge saisi directement, la décision de 1980 une indépendance de valeur constitutionnelle. L’arrêt de 2001 porte sur la faute lourde du service public de la justice.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-08",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions concernent le déroulement public des audiences ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt de la CJUE du 5 novembre 2019",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La décision du Conseil constitutionnel du 21 juillet 2017",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt de la chambre criminelle du 25 février 2025",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Vallar du 4 octobre 2007",
+          "correcte": false
+        }
+      ],
+      "explication": "La décision de 2017 traite de la publicité et du huis clos, l’arrêt de 2025 de l’interdiction d’enregistrer. Vallar traite du délai, l’arrêt de 2019 de l’indépendance des juges.",
+      "page": 18
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-09",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "L’arrêt des « semoules » (1968) interdit au juge administratif de censurer la loi. Que peut-il faire malgré tout, depuis l’arrêt Nicolo (1989) ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Contrôler la conformité de la loi aux traités",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Écarter une loi contraire à ses convictions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Poser une règle générale à la place de la loi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Contrôler la conformité de la loi à la Constitution",
+          "correcte": false
+        }
+      ],
+      "explication": "Vérifier la conformité aux traités, ce n’est pas censurer la loi, c’est faire respecter la hiérarchie des normes. La Constitution relève du Conseil constitutionnel.",
+      "page": 9
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-moyen-10",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "CEDH ou CJUE : quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La CEDH a rendu les arrêts Zielinski, Vallar, Medvedyev et Suty",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La CJUE a condamné la Pologne sur l’indépendance des juges",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La CJUE dépend du Conseil de l’Europe",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La CEDH siège à Strasbourg",
+          "correcte": true
+        }
+      ],
+      "explication": "CEDH : Conseil de l’Europe, Strasbourg. CJUE : Union européenne, Luxembourg.",
+      "page": 50
+    }
+  ]
+}

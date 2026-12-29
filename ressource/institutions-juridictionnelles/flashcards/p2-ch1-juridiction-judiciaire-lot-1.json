@@ -1,0 +1,127 @@
+{
+  "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch1-juridiction-judiciaire",
+    "nom": "La juridiction judiciaire",
+    "chapitre": "Partie II, chapitre 1"
+  },
+  "titre": "Flashcards, lot 1 : La juridiction judiciaire",
+  "lot": 1,
+  "theme": "Les juridictions civiles",
+  "nombreCartes": 18,
+  "cartes": [
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-01",
+      "recto": "Quelle est la juridiction de droit commun en matière civile et commerciale ?",
+      "verso": "Le tribunal judiciaire : il est compétent chaque fois qu’aucun texte n’attribue l’affaire à une autre juridiction.",
+      "page": 32
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-02",
+      "recto": "Compétence d’attribution ou compétence territoriale ?",
+      "verso": "Attribution : quel type de tribunal, selon l’objet du litige ou l’état des personnes. Territoriale : quel tribunal sur la carte, en principe celui du domicile du défendeur.",
+      "page": 33
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-03",
+      "recto": "Ordonnance sur requête ou ordonnance de référé ?",
+      "verso": "Requête : autoriser une mesure, en principe sans débat contradictoire. Référé : urgence, trouble manifestement illicite ou dommage imminent.",
+      "page": 33
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-04",
+      "recto": "Combien de juges siègent en principe au tribunal judiciaire ?",
+      "verso": "Trois, en audience publique. Une affaire simple peut être confiée à un juge unique.",
+      "page": 33
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-05",
+      "recto": "Quand peut-on se passer d’avocat devant le tribunal judiciaire ?",
+      "verso": "Notamment pour une demande jusqu’à 10 000 € et devant le juge des contentieux de la protection.",
+      "page": 33
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-06",
+      "recto": "De quoi s’occupe le juge des contentieux de la protection ?",
+      "verso": "Crédit à la consommation, surendettement, baux d’habitation et expulsions, protection des majeurs.",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-07",
+      "recto": "Quel est le rôle du juge de la mise en état ?",
+      "verso": "Préparer le dossier : il veille au déroulement loyal de la procédure et à l’échange des conclusions et des pièces.",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-08",
+      "recto": "Le tribunal de proximité est-il une juridiction autonome ?",
+      "verso": "Non. C’est une chambre du tribunal judiciaire, située hors de son siège. Elle remplace les anciens tribunaux d’instance pour les petits litiges.",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-09",
+      "recto": "Que juge le pôle social, et avec qui ?",
+      "verso": "Le contentieux de la sécurité sociale, avec un magistrat du siège, un assesseur salarié et un assesseur employeur (échevinage).",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-10",
+      "recto": "Quelles sont les deux approches de la compétence du tribunal de commerce ?",
+      "verso": "Subjective : la personne (commerçants, artisans, sociétés commerciales). Objective : les actes de commerce, entre toutes personnes.",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-11",
+      "recto": "Quels sont les trois types d’actes de commerce ?",
+      "verso": "Par nature (spéculer en vue d’un profit), par la forme (la lettre de change) et par accessoire (un acte civil rattaché à une activité commerciale).",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-12",
+      "recto": "Qui sont les juges consulaires ?",
+      "verso": "Des commerçants élus pour 4 ans, bénévoles.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-13",
+      "recto": "Quelle est la particularité de l’Alsace-Moselle en matière commerciale ?",
+      "verso": "Des chambres commerciales du tribunal judiciaire, échevinées : un magistrat professionnel préside, avec des assesseurs élus par les commerçants.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-14",
+      "recto": "Que juge le conseil de prud’hommes ?",
+      "verso": "Les litiges individuels nés d’un contrat de travail ou d’apprentissage. Les litiges collectifs relèvent du tribunal judiciaire.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-15",
+      "recto": "Quand le juge départiteur intervient-il ?",
+      "verso": "En cas d’égalité des voix au conseil de prud’hommes. Ce magistrat du tribunal judiciaire fait la majorité.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-16",
+      "recto": "Qui compose le tribunal paritaire des baux ruraux ?",
+      "verso": "Un juge du tribunal judiciaire, qui préside, deux bailleurs et deux preneurs, désignés pour 6 ans. Il siège par sessions.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-17",
+      "recto": "Que signifie « premier et dernier ressort » ?",
+      "verso": "L’appel est fermé, seul un pourvoi en cassation est possible. C’est le cas quand la demande ne dépasse pas 5 000 €.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-1-18",
+      "recto": "À quelles conditions le premier président peut-il arrêter l’exécution provisoire d’un jugement ?",
+      "verso": "Un moyen sérieux d’annulation ou de réformation, et un risque de conséquences manifestement excessives.",
+      "page": 37
+    }
+  ]
+}

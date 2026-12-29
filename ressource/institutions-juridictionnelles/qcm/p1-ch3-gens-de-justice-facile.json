@@ -1,0 +1,380 @@
+{
+  "id": "inst-p1-ch3-gens-de-justice-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch3-gens-de-justice",
+    "nom": "Les gens de justice",
+    "chapitre": "Partie I, chapitre 3"
+  },
+  "titre": "QCM facile : Les gens de justice",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-01",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Dans quelle ville se trouve l’École nationale de la magistrature ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Strasbourg",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Bordeaux",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Lyon",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Paris",
+          "correcte": false
+        }
+      ],
+      "explication": "Les futurs magistrats du siège et du parquet y suivent la même formation.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-02",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Qui dirige le parquet d’un tribunal judiciaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le procureur général",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le juge d’instruction",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le président du tribunal",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le procureur de la République",
+          "correcte": true
+        }
+      ],
+      "explication": "Le procureur général dirige le parquet de la cour d’appel.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-03",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles missions reviennent au parquet ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Décider des poursuites",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Surveiller l’état civil",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Requérir l’application de la loi",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Rendre les jugements",
+          "correcte": false
+        }
+      ],
+      "explication": "Le parquet a une fonction pénale et une fonction civile, souvent oubliée. Juger revient aux magistrats du siège.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-04",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelle voie d’accès à la magistrature la réforme de 2023 a-t-elle supprimée ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le concours externe",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le concours interne",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’accès sur titre",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le troisième concours",
+          "correcte": false
+        }
+      ],
+      "explication": "L’accès sur titre reposait sur un dossier, sans concours. Il était critiqué comme un privilège.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-05",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Qui propose publiquement une solution, en toute indépendance, devant le juge administratif ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le rapporteur public",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le procureur de la République",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le greffier",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le bâtonnier",
+          "correcte": false
+        }
+      ],
+      "explication": "Il n’y a pas de parquet dans l’ordre administratif. Le rapporteur public est un membre de la juridiction.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-06",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quels juges non professionnels sont encore élus ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les conseillers prud’homaux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les assesseurs du tribunal paritaire des baux ruraux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les assesseurs du pôle social",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les juges consulaires du tribunal de commerce",
+          "correcte": true
+        }
+      ],
+      "explication": "Les conseillers prud’homaux sont désignés depuis 2017 et les assesseurs des baux ruraux depuis 2018.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-07",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Que signifie la parité dans une juridiction ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Autant de femmes que d’hommes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Des juges professionnels et non professionnels ensemble",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un nombre pair de magistrats de carrière",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Autant de juges de chaque camp",
+          "correcte": true
+        }
+      ],
+      "explication": "Mélanger professionnels et non-professionnels, c’est l’échevinage.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-08",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quel est le statut des greffiers d’un tribunal judiciaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Fonctionnaires de l’État",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Magistrats du parquet",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Officiers ministériels",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Membres d’une profession libérale",
+          "correcte": false
+        }
+      ],
+      "explication": "Seuls les greffiers des tribunaux de commerce sont des officiers publics et ministériels.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-09",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Qui représente le barreau ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le procureur de la République",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le garde des Sceaux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le bâtonnier",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le président du tribunal judiciaire",
+          "correcte": false
+        }
+      ],
+      "explication": "Le bâtonnier est élu pour deux ans par les avocats du barreau.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-10",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles professions ont fusionné pour créer les commissaires de justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les avoués",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les huissiers de justice",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les notaires",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les commissaires-priseurs judiciaires",
+          "correcte": true
+        }
+      ],
+      "explication": "La fusion est effective depuis le 1er juillet 2022. Les avoués, eux, ont rejoint les avocats.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-11",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Qui reçoit un acte authentique comme une donation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le notaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’avocat",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le commissaire de justice",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le greffier du tribunal de commerce",
+          "correcte": false
+        }
+      ],
+      "explication": "Le notaire rédige et conserve les actes authentiques, et conseille ses clients.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-facile-12",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Devant quelles juridictions la représentation est-elle en principe réservée aux avocats aux Conseils ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil d’État",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La Cour de cassation",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La cour d’appel",
+          "correcte": false
+        }
+      ],
+      "explication": "Ces avocats, spécialistes de la technique de cassation, peuvent aussi plaider devant les autres juridictions.",
+      "page": 30
+    }
+  ]
+}

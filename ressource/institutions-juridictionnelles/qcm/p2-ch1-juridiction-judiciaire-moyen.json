@@ -1,0 +1,470 @@
+{
+  "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch1-juridiction-judiciaire",
+    "nom": "La juridiction judiciaire",
+    "chapitre": "Partie II, chapitre 1"
+  },
+  "titre": "QCM moyen : La juridiction judiciaire",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 15,
+  "questions": [
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-01",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "À Dijon, une société de boulangerie refuse de payer 15 000 € à son fournisseur de farine, une autre société commerciale. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’avocat est obligatoire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le jugement pourra faire l’objet d’un appel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de commerce est compétent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal judiciaire est compétent, car il s’agit d’un contrat",
+          "correcte": false
+        }
+      ],
+      "explication": "Litige entre sociétés commerciales : tribunal de commerce. 15 000 € dépassent les deux seuils, celui de l’avocat obligatoire (10 000 €) et celui de l’appel (5 000 €).",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-02",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "À Strasbourg, deux sociétés commerciales s’opposent sur une livraison. Quelle juridiction tranchera ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un tribunal de commerce composé seulement de commerçants élus",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une formation échevinée, présidée par un magistrat professionnel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil de prud’hommes, compétent en droit local",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une chambre commerciale du tribunal judiciaire",
+          "correcte": true
+        }
+      ],
+      "explication": "En Alsace-Moselle, le droit local confie le contentieux commercial à une chambre du tribunal judiciaire. Le magistrat est entouré d’assesseurs élus par les commerçants.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-03",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Un syndicat conteste la façon dont une entreprise applique une convention collective à tout son personnel. Quelle juridiction saisir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le pôle social du tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal judiciaire",
+          "correcte": true
+        }
+      ],
+      "explication": "Le conseil de prud’hommes ne juge que les litiges individuels. L’application d’une convention collective est un litige collectif.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-04",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Au conseil de prud’hommes, les deux conseillers employeurs et les deux conseillers salariés votent à deux contre deux. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un juge départiteur fait la majorité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La voix du président compte double",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un magistrat du tribunal judiciaire vient compléter la formation",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La demande du salarié est rejetée",
+          "correcte": false
+        }
+      ],
+      "explication": "La parité peut conduire à un blocage. Le magistrat professionnel n’intervient que dans ce cas.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-05",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Mme Lenoir demande 4 800 € à son ancien bailleur. Le tribunal ne lui accorde que 1 000 €. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’appel est ouvert, car elle n’a pas obtenu tout ce qu’elle demandait",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’appel n’est pas ouvert",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il faut regarder la somme accordée pour savoir si l’appel est ouvert",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un pourvoi en cassation est possible",
+          "correcte": true
+        }
+      ],
+      "explication": "On regarde le montant demandé, 4 800 €, qui ne dépasse pas 5 000 €. Le jugement est rendu en premier et dernier ressort.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-06",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "M. Faure réclame 8 000 € à son voisin devant le tribunal judiciaire. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le jugement pourra faire l’objet d’un appel",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’affaire relève du tribunal de commerce, à cause de son montant",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il peut se défendre sans avocat",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’avocat est obligatoire dès que l’appel est possible",
+          "correcte": false
+        }
+      ],
+      "explication": "Deux seuils à distinguer : 10 000 € pour l’avocat obligatoire, 5 000 € pour l’appel. 8 000 € se situent entre les deux.",
+      "page": 33
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-07",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "La caisse de sécurité sociale refuse à un salarié ses indemnités journalières. Il veut contester ce refus en justice. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le pôle social du tribunal judiciaire est compétent",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le conseil de prud’hommes est compétent, car il s’agit d’un salarié",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un assesseur salarié et un assesseur employeur siègent avec le magistrat",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal des affaires de sécurité sociale est compétent",
+          "correcte": false
+        }
+      ],
+      "explication": "Les tribunaux des affaires de sécurité sociale ont disparu. Leur contentieux est passé au pôle social, formation échevinée du tribunal judiciaire.",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-08",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Un homme majeur est accusé d’un viol puni de 15 ans de réclusion. Quelles affirmations sont exactes pour son premier procès ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La cour criminelle départementale est compétente",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Cinq magistrats jugent l’affaire, sans jury",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal correctionnel est compétent, car la peine est inférieure à 20 ans",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une instruction a obligatoirement eu lieu",
+          "correcte": true
+        }
+      ],
+      "explication": "Les crimes punis de 15 ou 20 ans, commis par des majeurs, relèvent de la cour criminelle départementale. L’instruction est obligatoire pour tout crime.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-09",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Une cour d’assises condamne un accusé en premier ressort. Il fait appel. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’affaire va devant la chambre des appels correctionnels",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Neuf jurés siègent avec trois magistrats",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’affaire va devant une autre cour d’assises",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il faut 8 voix sur 12 pour le condamner",
+          "correcte": true
+        }
+      ],
+      "explication": "L’appel d’un crime ne va jamais devant la cour d’appel. La chambre des appels correctionnels juge les contraventions et les délits.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-10",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Un adolescent de 15 ans est poursuivi pour un crime. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal pour enfants est compétent",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La cour criminelle départementale est compétente",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "À 17 ans, il aurait relevé de la cour d’assises des mineurs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le juge des enfants le juge seul",
+          "correcte": false
+        }
+      ],
+      "explication": "Le seuil est fixé à 16 ans. La cour criminelle départementale ne juge que des majeurs.",
+      "page": 40
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-11",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur l’instruction sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge des libertés et de la détention dirige l’enquête",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les décisions du juge d’instruction ne peuvent pas être contestées",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge d’instruction place lui-même les suspects en détention provisoire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le juge d’instruction enquête à charge et à décharge",
+          "correcte": true
+        }
+      ],
+      "explication": "Enquête et détention sont séparées depuis la loi du 15 juin 2000 : le juge des libertés et de la détention décide de la détention provisoire, il n’enquête pas. Les décisions des deux juges se contestent devant la chambre de l’instruction de la cour d’appel.",
+      "page": 38
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-12",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Comment distinguer les deux formations solennelles de la Cour de cassation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La chambre mixte associe la Cour de cassation et le Conseil d’État",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La chambre mixte réunit des magistrats d’au moins trois chambres",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’assemblée plénière compte six magistrats",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’assemblée plénière réunit les six chambres",
+          "correcte": true
+        }
+      ],
+      "explication": "L’assemblée plénière compte 19 magistrats : le premier président, puis un président, un doyen et un conseiller pour chacune des six chambres.",
+      "page": 42
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-13",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Une cour d’appel applique une règle de droit sans relever les faits qui permettraient de vérifier qu’elle s’applique. Quel cas d’ouverture à cassation invoquer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La contradiction de motifs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le défaut de base légale",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le doute sérieux sur la légalité",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La violation de la loi",
+          "correcte": false
+        }
+      ],
+      "explication": "Les constatations de fait sont insuffisantes. La violation de la loi suppose une règle mal interprétée ou mal appliquée. Le doute sérieux est une condition du référé-suspension.",
+      "page": 42
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-14",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Un tribunal demande son avis à la Cour de cassation. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’avis porte seulement sur une question de droit",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’avis s’impose à toutes les juridictions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’avis ne lie pas le tribunal",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La question doit être nouvelle, difficile et se poser dans de nombreux litiges",
+          "correcte": true
+        }
+      ],
+      "explication": "Parce qu’il n’est pas obligatoire, l’avis ne viole pas l’interdiction des arrêts de règlement.",
+      "page": 43
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-moyen-15",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Que peut décider une cour d’appel à propos d’un jugement ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’infirmer",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le confirmer",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’annuler",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le casser sans rejuger les faits",
+          "correcte": false
+        }
+      ],
+      "explication": "La cour d’appel rejuge en fait et en droit, dans les limites de l’appel. Casser une décision est le propre du juge de cassation.",
+      "page": 37
+    }
+  ]
+}

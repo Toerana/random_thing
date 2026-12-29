@@ -1,0 +1,103 @@
+{
+  "id": "inst-fiche-3-decisions-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-3-decisions",
+    "nom": "Les décisions à connaître",
+    "chapitre": "Annexes, fiche 3"
+  },
+  "titre": "Flashcards, lot 2 : Les décisions à connaître",
+  "lot": 2,
+  "theme": "De la situation à la décision",
+  "nombreCartes": 14,
+  "cartes": [
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-01",
+      "recto": "Quelle décision invoquer pour écarter le Code civil quand l’État cause un dommage ?",
+      "verso": "Blanco (Tribunal des conflits, 1873).",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-02",
+      "recto": "Un ministre prétend juger lui-même les recours contre ses décisions. Quelle décision y a mis fin ?",
+      "verso": "Cadot (Conseil d’État, 1889).",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-03",
+      "recto": "Un juge administratif veut écarter une loi qu’il désapprouve. Quelle décision lui opposer ?",
+      "verso": "L’arrêt des « semoules » (Conseil d’État, 1968).",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-04",
+      "recto": "Sur quelle décision fonder l’indépendance des magistrats administratifs ?",
+      "verso": "Conseil constitutionnel, 22 juillet 1980.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-05",
+      "recto": "Le législateur veut confier au juge judiciaire l’annulation de tous les actes administratifs. Quelle décision s’y oppose ?",
+      "verso": "Conseil constitutionnel, 23 janvier 1987.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-06",
+      "recto": "Une loi votée en plein procès change l’issue du litige au profit de l’État. Quelle décision invoquer ?",
+      "verso": "Zielinski (CEDH, 1999).",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-07",
+      "recto": "Une accumulation de petites défaillances fait échouer un procès. Quelle décision invoquer ?",
+      "verso": "Assemblée plénière, 23 février 2001.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-08",
+      "recto": "Une affaire a perdu des années à passer d’un ordre à l’autre. Quelle décision invoquer ?",
+      "verso": "Vallar (CEDH, 2007).",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-09",
+      "recto": "Un procureur contrôle seul la détention d’une personne qu’il pourra poursuivre. Quelle décision invoquer ?",
+      "verso": "Medvedyev (CEDH, 2008 et 2010).",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-10",
+      "recto": "Une mairie installe une crèche de Noël dans son hall. Quelle décision appliquer ?",
+      "verso": "Conseil d’État, 9 novembre 2016.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-11",
+      "recto": "Un accusé conteste le huis clos demandé par sa victime. Quelle décision lui opposer ?",
+      "verso": "Conseil constitutionnel, 21 juillet 2017.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-12",
+      "recto": "Un gouvernement choisit quels juges peuvent rester en fonction après l’âge de la retraite. Quelle décision invoquer ?",
+      "verso": "CJUE, 5 novembre 2019, Commission contre Pologne.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-13",
+      "recto": "Un malade attend plus de dix ans son indemnisation. Quelle décision invoquer ?",
+      "verso": "Suty (CEDH, 2024).",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-2-14",
+      "recto": "Une personne enregistre les juges pendant une pause. Quelle décision lui opposer ?",
+      "verso": "Chambre criminelle, 25 février 2025.",
+      "page": 50
+    }
+  ]
+}

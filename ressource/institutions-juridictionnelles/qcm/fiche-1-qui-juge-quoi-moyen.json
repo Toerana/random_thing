@@ -1,0 +1,380 @@
+{
+  "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-1-qui-juge-quoi",
+    "nom": "Qui juge quoi ?",
+    "chapitre": "Annexes, fiche 1"
+  },
+  "titre": "QCM moyen : Qui juge quoi ?",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-01",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Le bail d’un agriculteur prend fin, mais il refuse de rendre les terres à leur propriétaire. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal paritaire des baux ruraux est compétent",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les assesseurs qui siègent ont été élus par les agriculteurs",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de commerce est compétent",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Cinq personnes jugent l’affaire",
+          "correcte": true
+        }
+      ],
+      "explication": "Un magistrat, deux bailleurs et deux preneurs : cinq juges. Les assesseurs sont désignés, et non plus élus.",
+      "page": 36
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-02",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un apprenti réclame des salaires impayés à son maître d’apprentissage. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les conseillers qui jugent ont été désignés",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le pôle social est compétent",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil de prud’hommes est compétent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal pour enfants est compétent si l’apprenti a 17 ans",
+          "correcte": false
+        }
+      ],
+      "explication": "Les prud’hommes jugent les litiges nés d’un contrat de travail ou d’apprentissage. Le tribunal pour enfants est une juridiction pénale.",
+      "page": 35
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-03",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Une conductrice conteste une contravention pour excès de vitesse. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Trois magistrats siégeront",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un seul juge tranchera",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal administratif est compétent, car l’amende va à l’État",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de police est compétent",
+          "correcte": true
+        }
+      ],
+      "explication": "L’excès de vitesse contesté est une contravention, donc une affaire pénale. Le tribunal de police siège à juge unique.",
+      "page": 39
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-04",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un comptable est poursuivi pour escroquerie au préjudice de plusieurs sociétés commerciales. Quelle juridiction le jugera ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal de police",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal correctionnel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La cour criminelle départementale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de commerce",
+          "correcte": false
+        }
+      ],
+      "explication": "L’escroquerie est un délit. Que les victimes soient des sociétés ne change rien à la nature pénale de l’affaire.",
+      "page": 39
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-05",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un étudiant veut faire annuler son exclusion d’une université publique. Il perd en première instance. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’appel va devant la cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le conseil de prud’hommes aurait dû être saisi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’appel va devant la cour administrative d’appel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal administratif a jugé l’affaire en premier",
+          "correcte": true
+        }
+      ],
+      "explication": "Une université publique prend des décisions administratives. Chaque ordre a sa propre juridiction d’appel.",
+      "page": 45
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-06",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un tribunal administratif, puis un tribunal judiciaire se déclarent incompétents pour la même affaire. Qui désignera le bon ordre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil d’État",
+          "correcte": false
+        }
+      ],
+      "explication": "Lui seul se situe au-dessus de la mêlée : il réunit à parts égales des membres des deux ordres.",
+      "page": 26
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-07",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un majeur est jugé pour la première fois pour un crime puni de trente ans. Qui siège ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Trois magistrats professionnels",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Neuf jurés tirés au sort",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Six jurés tirés au sort",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cinq magistrats professionnels sans jury",
+          "correcte": false
+        }
+      ],
+      "explication": "Au-delà de 20 ans, c’est la cour d’assises. Les neuf jurés ne siègent qu’en appel.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-08",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Une commerçante de Colmar assigne un fournisseur, commerçant lui aussi. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Seuls des commerçants élus jugent l’affaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La cour d’appel de Colmar juge en premier ressort",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La formation de jugement est échevinée",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’affaire est jugée à Paris, car le droit local a disparu",
+          "correcte": false
+        }
+      ],
+      "explication": "En Alsace-Moselle, un magistrat professionnel préside, entouré d’assesseurs élus par les commerçants.",
+      "page": 35
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-09",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelles juridictions pratiquent l’échevinage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le pôle social",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de police",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal pour enfants",
+          "correcte": true
+        }
+      ],
+      "explication": "L’échevinage mêle juges professionnels et non professionnels. Le tribunal de police se compose d’un seul juge professionnel.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-10",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quels juges exercent un mandat de quatre ans ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les conseillers prud’homaux",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les juges consulaires",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les assesseurs du tribunal paritaire des baux ruraux",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les assesseurs du tribunal pour enfants",
+          "correcte": true
+        }
+      ],
+      "explication": "Les assesseurs des baux ruraux sont désignés pour six ans, les membres du Tribunal des conflits élus pour trois ans.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-11",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelles juridictions jugent sans aucun juge non professionnel ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La cour d’assises",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La cour criminelle départementale",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La cour d’appel",
+          "correcte": true
+        }
+      ],
+      "explication": "La cour d’assises comprend des jurés, le conseil de prud’hommes des conseillers employeurs et salariés.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-moyen-12",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Parmi ces juges, lesquels sont élus ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les membres du Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les juges consulaires",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les jurés d’assises",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les conseillers prud’homaux",
+          "correcte": false
+        }
+      ],
+      "explication": "Les juges consulaires sont élus par des commerçants, les membres du Tribunal des conflits par leurs pairs. Les jurés sont tirés au sort.",
+      "page": 48
+    }
+  ]
+}

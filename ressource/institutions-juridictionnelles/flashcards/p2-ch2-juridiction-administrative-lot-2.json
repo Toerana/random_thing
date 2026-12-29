@@ -1,0 +1,91 @@
+{
+  "id": "inst-p2-ch2-juridiction-administrative-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch2-juridiction-administrative",
+    "nom": "La juridiction administrative",
+    "chapitre": "Partie II, chapitre 2"
+  },
+  "titre": "Flashcards, lot 2 : La juridiction administrative",
+  "lot": 2,
+  "theme": "Attributions, tribunaux et cours administratives",
+  "nombreCartes": 12,
+  "cartes": [
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-01",
+      "recto": "Quand le Conseil d’État juge-t-il en premier et dernier ressort ?",
+      "verso": "Pour les recours contre les décrets et les actes réglementaires des ministres.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-02",
+      "recto": "Quand le Conseil d’État est-il juge d’appel ?",
+      "verso": "Pour les élections municipales et départementales et pour les ordonnances de référé-liberté.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-03",
+      "recto": "Que juge le Conseil d’État en cassation ?",
+      "verso": "Les décisions rendues en dernier ressort, surtout par les cours administratives d’appel. Il juge alors le droit, pas les faits.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-04",
+      "recto": "De quoi les tribunaux administratifs sont-ils les héritiers ?",
+      "verso": "Des conseils de préfecture, créés en 1800 et transformés par le décret du 30 septembre 1953.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-05",
+      "recto": "Quand les cours administratives d’appel sont-elles créées ?",
+      "verso": "Par la loi du 31 décembre 1987. Elles fonctionnent depuis le 1er janvier 1989.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-06",
+      "recto": "Combien y a-t-il de tribunaux administratifs et de cours administratives d’appel ?",
+      "verso": "42 tribunaux et 9 cours.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-07",
+      "recto": "Quelle est la compétence du tribunal administratif ?",
+      "verso": "Tout litige administratif en premier ressort, sauf texte contraire : il est juge de droit commun.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-08",
+      "recto": "Quel est le rôle d’une cour administrative d’appel ?",
+      "verso": "Juger en appel les jugements des tribunaux administratifs. Exceptionnellement, elle juge en premier et dernier ressort.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-09",
+      "recto": "Quels sont les trois caractères de la procédure administrative ?",
+      "verso": "Écrite, contradictoire et inquisitoriale.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-10",
+      "recto": "Que signifie « procédure inquisitoriale », et à quoi sert-elle ?",
+      "verso": "Le juge dirige l’instruction et demande lui-même les pièces utiles. Cela compense l’inégalité entre le particulier et l’administration.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-11",
+      "recto": "Qu’est-ce qu’un recours pour excès de pouvoir ?",
+      "verso": "Un recours qui demande l’annulation d’un acte administratif illégal.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-flashcards-2-12",
+      "recto": "Qu’est-ce qu’un recours de plein contentieux ?",
+      "verso": "Un recours où le juge a des pouvoirs plus larges : condamner l’administration à payer une indemnité ou modifier un acte.",
+      "page": 45
+    }
+  ]
+}

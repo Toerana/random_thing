@@ -1,0 +1,320 @@
+{
+  "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch2-juridiction-administrative",
+    "nom": "La juridiction administrative",
+    "chapitre": "Partie II, chapitre 2"
+  },
+  "titre": "QCM moyen : La juridiction administrative",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-01",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Un maire refuse un permis de construire à M. Kaya, qui juge ce refus illégal et veut le faire annuler. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il forme un recours de plein contentieux, seul moyen d’annuler un acte",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il saisit directement le Conseil d’État",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il saisit le tribunal administratif",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il forme un recours pour excès de pouvoir",
+          "correcte": true
+        }
+      ],
+      "explication": "Le tribunal administratif est juge de droit commun en premier ressort. Demander l’annulation d’un acte illégal, c’est l’excès de pouvoir.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-02",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Une association veut faire annuler un décret du Premier ministre. Quelle juridiction saisir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil d’État, en premier et dernier ressort",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal administratif, puis la cour administrative d’appel",
+          "correcte": false
+        }
+      ],
+      "explication": "Les recours contre les décrets et les actes réglementaires des ministres vont directement au Conseil d’État.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-03",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Mme Adam a été blessée par la faute d’un service public administratif. Elle réclame 50 000 €. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle saisit la cour administrative d’appel, à cause du montant",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle saisit le tribunal administratif",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle forme un recours pour excès de pouvoir",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle forme un recours de plein contentieux",
+          "correcte": true
+        }
+      ],
+      "explication": "Demander une indemnité suppose un juge aux pouvoirs plus larges : c’est le plein contentieux. Le montant ne change pas la juridiction de premier ressort.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-04",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Le Gouvernement prépare un projet de loi. Le Conseil d’État rend un avis défavorable. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil d’État agit ici comme conseiller, pas comme juge",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le Gouvernement peut passer outre",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le Gouvernement était obligé de demander cet avis",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le Gouvernement doit abandonner son projet",
+          "correcte": false
+        }
+      ],
+      "explication": "La consultation est obligatoire, l’avis ne l’est pas. Seuls les jugements ont l’autorité de la chose jugée.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-05",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Un conseiller d’État a participé à l’avis sur un décret. Ce décret est ensuite attaqué devant la section du contentieux. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil d’État tout entier est dessaisi",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Ce conseiller peut juger, s’il prévient les parties",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le recours est irrecevable, car le Conseil d’État a déjà donné son avis",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Ce conseiller ne peut pas participer au jugement du recours",
+          "correcte": true
+        }
+      ],
+      "explication": "La règle vise la personne et non l’institution. Elle protège l’impartialité sans empêcher le Conseil d’État de conseiller et de juger.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-06",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Battu aux élections municipales, un candidat perd aussi devant le tribunal administratif. Où peut-il faire appel ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Devant le Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Devant le Conseil d’État",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Devant la cour administrative d’appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Devant la cour d’appel",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est une exception : pour les élections municipales et départementales, le Conseil d’État est juge d’appel.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-07",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quelles dates sont associées à la bonne étape de l’histoire du Conseil d’État ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "1872 : il juge lui-même, au nom du peuple français",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "1889 : il perd sa fonction de conseiller du Gouvernement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "1889 : on peut le saisir sans passer d’abord par le ministre",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "1872 : il est créé par une loi",
+          "correcte": false
+        }
+      ],
+      "explication": "Il est créé en 1799. La loi de 1872 lui donne la justice déléguée, l’arrêt Cadot met fin au ministre-juge en 1889.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-08",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Pourquoi la procédure administrative est-elle dite inquisitoriale ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Parce que les débats sont secrets",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Parce que le juge dirige l’instruction",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Parce que le juge défend les intérêts de l’administration",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Parce que le juge peut demander lui-même les pièces utiles",
+          "correcte": true
+        }
+      ],
+      "explication": "Ce rôle actif du juge rééquilibre le procès, car le particulier a moins de moyens et d’informations que l’administration.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-09",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur l’organisation du Conseil d’État sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’assemblée du contentieux est la formation la plus solennelle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les auditeurs occupent le rang le plus élevé",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La section du contentieux compte dix chambres",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cinq sections administratives donnent des avis",
+          "correcte": true
+        }
+      ],
+      "explication": "Les rangs croissants sont : auditeurs, maîtres des requêtes, conseillers d’État.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-moyen-10",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Une société perd devant une cour administrative d’appel et se tourne vers le Conseil d’État. Elle veut faire réexaminer tous les faits. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La société a intérêt à invoquer une erreur de droit",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil d’État ne rejugera pas les faits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La société aurait dû saisir la Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil d’État jugera en fait et en droit",
+          "correcte": false
+        }
+      ],
+      "explication": "Contre un arrêt de cour administrative d’appel, le Conseil d’État est juge de cassation : il contrôle l’application du droit.",
+      "page": 45
+    }
+  ]
+}

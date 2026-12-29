@@ -1,0 +1,380 @@
+{
+  "id": "inst-p1-ch1-service-public-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch1-service-public",
+    "nom": "Le service public de la Justice",
+    "chapitre": "Partie I, chapitre 1"
+  },
+  "titre": "QCM facile : Le service public de la Justice",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-01",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quels principes forment les « lois de Rolland » ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La mutabilité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’égalité",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La rentabilité",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La continuité",
+          "correcte": true
+        }
+      ],
+      "explication": "Ces trois principes valent pour tous les services publics. La justice a aussi ses principes propres : neutralité, transparence, collégialité, gratuité.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-02",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Que permet le double degré de juridiction ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "De faire juger une affaire par deux tribunaux en même temps",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "De faire réexaminer les faits par la Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "De faire rejuger une affaire, en fait et en droit",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "De choisir librement son juge",
+          "correcte": false
+        }
+      ],
+      "explication": "L’affaire jugée en première instance peut être rejugée en appel, par une juridiction supérieure.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-03",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Que vérifie la Cour de cassation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’application du droit",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’ensemble des faits et du droit",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’exactitude des témoignages",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le montant des ressources des parties",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle n’est pas un troisième degré de juridiction : elle tient les faits pour établis.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-04",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelle juridiction est compétente par défaut en matière civile ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de commerce",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est la juridiction de droit commun. Les trois autres ne sont compétentes que si un texte le prévoit.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-05",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Comment qualifier le pourvoi en cassation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "De voie de rétractation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "De voie de recours extraordinaire",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "De voie de recours ordinaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "De voie de recours suspensive",
+          "correcte": false
+        }
+      ],
+      "explication": "Il n’est ouvert que dans les cas prévus par un texte et ne suspend pas l’exécution de la décision.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-06",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Qui peut faire grève, selon le cours ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les magistrats administratifs",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les avocats",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les magistrats judiciaires",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les greffiers",
+          "correcte": true
+        }
+      ],
+      "explication": "Une ordonnance de 1958 interdit aux magistrats judiciaires toute action concertée qui arrête ou entrave les juridictions. Aucun texte équivalent ne vise les magistrats administratifs.",
+      "page": 16
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-07",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelles juridictions la loi du 23 mars 2019 a-t-elle créées ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les tribunaux de district",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les tribunaux de grande instance",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les tribunaux judiciaires",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les cours administratives d’appel",
+          "correcte": false
+        }
+      ],
+      "explication": "Les tribunaux judiciaires sont nés le 1er janvier 2020 de la fusion des tribunaux de grande instance et d’instance.",
+      "page": 17
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-08",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Qu’est-ce que le huis clos ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un jugement rendu par un seul juge",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un procès tenu sans avocat",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une procédure entièrement écrite",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un procès tenu sans public",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est une limite à la publicité des débats, qui reste le principe.",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-09",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Qui paie en principe les dépens ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La partie perdante",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La partie gagnante",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’État",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Chaque partie, pour moitié",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge peut en décider autrement par une décision motivée. Les honoraires d’avocat ne sont pas des dépens.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-10",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "À quoi sert l’aide juridictionnelle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À payer les dommages et intérêts à la place du perdant",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "À indemniser les victimes d’erreurs judiciaires",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "À prendre en charge les frais des plaideurs sans ressources suffisantes",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "À compléter le salaire des juges",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle répond à l’obstacle économique qui freine l’égal accès à la justice.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-11",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quel texte de 1539 impose le français dans les actes de justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Code de l’organisation judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’ordonnance de Villers-Cotterêts",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La loi des 16 et 24 août 1790",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La Constitution de l’an VIII",
+          "correcte": false
+        }
+      ],
+      "explication": "Le principe figure aujourd’hui à l’article 2 de la Constitution.",
+      "page": 20
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-facile-12",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Dans quels cas l’État répond-il du fonctionnement défectueux de la justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Dès qu’un plaideur perd son procès",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "En cas de faute lourde",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Dès qu’un jugement est réformé en appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "En cas de déni de justice",
+          "correcte": true
+        }
+      ],
+      "explication": "Il suffit de l’une ou de l’autre. Une décision réformée ou cassée ne révèle pas, en principe, un dysfonctionnement.",
+      "page": 21
+    }
+  ]
+}

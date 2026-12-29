@@ -1,0 +1,103 @@
+{
+  "id": "inst-p1-ch3-gens-de-justice-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch3-gens-de-justice",
+    "nom": "Les gens de justice",
+    "chapitre": "Partie I, chapitre 3"
+  },
+  "titre": "Flashcards, lot 2 : Les gens de justice",
+  "lot": 2,
+  "theme": "Les auxiliaires de justice",
+  "nombreCartes": 14,
+  "cartes": [
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-01",
+      "recto": "Quel est le statut des greffiers ?",
+      "verso": "Ce sont des fonctionnaires de l’État. Exception : les greffiers des tribunaux de commerce sont des officiers publics et ministériels.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-02",
+      "recto": "Quelles sont les principales missions du greffe ?",
+      "verso": "Accueillir et informer, tenir les registres, authentifier les actes, convoquer les parties et notifier les décisions.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-03",
+      "recto": "L’avocat est-il un organe de la justice ?",
+      "verso": "Non. Il exerce une profession libérale et indépendante, et concourt au service public de la justice sans en être un organe.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-04",
+      "recto": "Quelles professions ont fusionné avec les avocats ?",
+      "verso": "1971 : avoués près les TGI et agréés près les tribunaux de commerce. 1990 : conseils juridiques. 2012 : avoués près les cours d’appel.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-05",
+      "recto": "Devant quelles juridictions un avocat du barreau ne peut-il pas plaider, en principe ?",
+      "verso": "Le Conseil d’État et la Cour de cassation, réservés aux avocats aux Conseils.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-06",
+      "recto": "Qu’est-ce qu’un barreau ?",
+      "verso": "Un ordre professionnel autonome, doté de la personnalité morale. Il y en a un par tribunal judiciaire.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-07",
+      "recto": "Quelle est la nature des décisions du conseil de l’ordre ?",
+      "verso": "Ce sont des actes administratifs, pas des décisions juridictionnelles. Le conseil est élu pour 3 ans.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-08",
+      "recto": "Quand le bâtonnier exerce-t-il une fonction juridictionnelle ?",
+      "verso": "Quand il tranche un litige, par exemple sur les honoraires. Il est élu pour 2 ans.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-09",
+      "recto": "Qui sanctionne les avocats ?",
+      "verso": "Le conseil régional de discipline, un par ressort de cour d’appel. Paris a un régime propre.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-10",
+      "recto": "Quelles sont les étapes pour devenir avocat ?",
+      "verso": "Un master en droit, l’examen d’entrée au CRFPA (trois tentatives au plus), 18 mois de formation, le CAPA, puis le serment.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-11",
+      "recto": "Qu’est-ce qu’un officier ministériel ?",
+      "verso": "Un professionnel titulaire d’une charge conférée par l’État, qui lui donne un monopole pour accomplir certains actes.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-12",
+      "recto": "Quelle est la double force d’un acte authentique ?",
+      "verso": "Probante : il fait foi. Exécutoire : il permet d’agir directement en exécution, comme un jugement.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-13",
+      "recto": "Que fait un commissaire de justice, et d’où vient cette profession ?",
+      "verso": "Il délivre les actes, recouvre les créances, saisit, constate et vend aux enchères. La profession est née en 2022 de la fusion des huissiers de justice et des commissaires-priseurs judiciaires.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-2-14",
+      "recto": "Quel est le monopole des avocats aux Conseils ?",
+      "verso": "La représentation devant le Conseil d’État et la Cour de cassation. Ils peuvent aussi plaider ailleurs.",
+      "page": 31
+    }
+  ]
+}

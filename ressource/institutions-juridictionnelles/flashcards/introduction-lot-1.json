@@ -1,0 +1,115 @@
+{
+  "id": "inst-introduction-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "introduction",
+    "nom": "Qu’est-ce que juger ?",
+    "chapitre": "Introduction générale"
+  },
+  "titre": "Flashcards, lot 1 : Qu’est-ce que juger ?",
+  "lot": 1,
+  "theme": "La juridiction et l’idéal de justice",
+  "nombreCartes": 16,
+  "cartes": [
+    {
+      "id": "inst-introduction-flashcards-1-01",
+      "recto": "Pourquoi parler d’institutions « juridictionnelles » plutôt que « judiciaires » ?",
+      "verso": "« Judiciaire » ne vise que l’un des deux ordres français (civil et pénal). La France connaît un dualisme : un ordre judiciaire et un ordre administratif.",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-flashcards-1-02",
+      "recto": "Selon Montesquieu, quel est le rapport du juge à la loi dans chaque régime ?",
+      "verso": "Despotique : pas de loi, le juge est sa propre règle. Monarchique : il suit la loi si elle est précise, sinon il en cherche l’esprit. Républicain : il suit la lettre de la loi.",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-flashcards-1-03",
+      "recto": "D’où vient le mot « juridiction » ?",
+      "verso": "Du latin jus (le droit) et dicere (dire) : la juridiction dit le droit.",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-flashcards-1-04",
+      "recto": "À quels critères reconnaît-on une juridiction ?",
+      "verso": "Organique : un organe institué par l’État. Matériel : trancher un litige en disant le droit. Formel : respecter les règles du procès équitable.",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-flashcards-1-05",
+      "recto": "Qu’est-ce que le principe du contradictoire ?",
+      "verso": "Le juge doit entendre les deux parties, et chacune doit pouvoir discuter ce que l’autre avance.",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-flashcards-1-06",
+      "recto": "Un médiateur est-il une juridiction ?",
+      "verso": "Non. Il rapproche les parties, il ne tranche pas le litige en disant le droit.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-flashcards-1-07",
+      "recto": "Pourquoi l’arbitre n’est-il pas tout à fait une juridiction ?",
+      "verso": "Il tranche bien un litige, mais il est choisi par les parties et non institué par l’État : le critère organique manque.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-flashcards-1-08",
+      "recto": "Qu’est-ce que l’exequatur ?",
+      "verso": "Le contrôle du juge étatique qui donne force exécutoire à une sentence arbitrale.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-flashcards-1-09",
+      "recto": "Quelle triple identité suppose l’autorité de la chose jugée ?",
+      "verso": "Même chose demandée, même cause, mêmes parties agissant en la même qualité.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-flashcards-1-10",
+      "recto": "Activité contentieuse ou gracieuse ?",
+      "verso": "Contentieuse : il y a un litige et un adversaire. Gracieuse : sans adversaire, une personne demande au juge de constater ou d’autoriser quelque chose.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-flashcards-1-11",
+      "recto": "Justice distributive ou commutative chez Aristote ?",
+      "verso": "Distributive : répartir biens et honneurs selon le mérite. Commutative : équilibrer les échanges (le prix et la chose, la réparation et le dommage).",
+      "page": 7
+    },
+    {
+      "id": "inst-introduction-flashcards-1-12",
+      "recto": "À Rome, quelle différence entre le magistrat et le judex ?",
+      "verso": "Le magistrat, comme le préteur, dit le droit. Le judex examine les preuves.",
+      "page": 7
+    },
+    {
+      "id": "inst-introduction-flashcards-1-13",
+      "recto": "Quelle image du juge chez saint Augustin et chez saint Thomas d’Aquin ?",
+      "verso": "Augustin : un juge droit et charitable, qui applique la loi avec miséricorde. Thomas : un juge qui s’en tient à la lettre de la loi.",
+      "page": 7
+    },
+    {
+      "id": "inst-introduction-flashcards-1-14",
+      "recto": "Justice retenue ou justice déléguée ?",
+      "verso": "Retenue : le roi l’exerce lui-même ou par son Conseil. Déléguée : d’autres la rendent en son nom, notamment les parlements.",
+      "page": 7
+    },
+    {
+      "id": "inst-introduction-flashcards-1-15",
+      "recto": "Que nous laissent l’utilitarisme et le républicanisme des Lumières ?",
+      "verso": "Utilitarisme (Bentham) : la recherche d’efficacité, les délais, les objectifs chiffrés. Républicanisme : l’unification des juridictions et l’abolition des privilèges.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-flashcards-1-16",
+      "recto": "Que prévoit la loi des 16 et 24 août 1790 pour les juges et les procès ?",
+      "verso": "Des juges élus pour six ans, une justice gratuite et publique, la fin de la vénalité des offices et des privilèges de juridiction, et la séparation des fonctions judiciaires, législatives et administratives.",
+      "page": 8
+    }
+  ]
+}

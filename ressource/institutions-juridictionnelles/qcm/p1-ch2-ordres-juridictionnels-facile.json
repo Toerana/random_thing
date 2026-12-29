@@ -1,0 +1,320 @@
+{
+  "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch2-ordres-juridictionnels",
+    "nom": "Les ordres juridictionnels",
+    "chapitre": "Partie I, chapitre 2"
+  },
+  "titre": "QCM facile : Les ordres juridictionnels",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-01",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quelle juridiction se trouve au sommet de l’ordre administratif ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le Conseil d’État",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le Tribunal des conflits",
+          "correcte": false
+        }
+      ],
+      "explication": "La Cour de cassation domine l’ordre judiciaire. Les deux autres sont hors des ordres.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-02",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Combien d’ordres de juridiction la France compte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Deux",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Trois",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Quatre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un seul",
+          "correcte": false
+        }
+      ],
+      "explication": "L’ordre judiciaire et l’ordre administratif : c’est le dualisme juridictionnel.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-03",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quels pays le cours cite-t-il comme exemples de monisme ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les États-Unis",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La France",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Aucun, car le monisme est resté théorique",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Royaume-Uni",
+          "correcte": true
+        }
+      ],
+      "explication": "Le monisme est majoritaire dans le monde. La France est le modèle du dualisme.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-04",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quelles juridictions sont hors des deux ordres ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La cour d’assises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil constitutionnel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La Cour nationale du droit d’asile",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Tribunal des conflits",
+          "correcte": true
+        }
+      ],
+      "explication": "La cour d’assises appartient à l’ordre judiciaire et la CNDA à l’ordre administratif.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-05",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quel arrêt est regardé comme l’acte de naissance de l’autonomie du droit administratif ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Vallar",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Cadot",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Blanco",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Nicolo",
+          "correcte": false
+        }
+      ],
+      "explication": "Rendu par le Tribunal des conflits en 1873, il écarte les règles du Code civil pour la responsabilité de l’État.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-06",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Une voiture de la préfecture cause un accident. Quel juge est compétent ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le juge judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le Tribunal des conflits",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le juge administratif",
+          "correcte": false
+        }
+      ],
+      "explication": "La loi du 31 décembre 1957 confie au juge judiciaire tous les accidents de véhicules, même administratifs.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-07",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "À quoi sert le Tribunal des conflits ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À rejuger les affaires mal jugées",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "À contrôler la conformité des lois à la Constitution",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "À désigner l’ordre compétent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "À trancher les litiges entre États",
+          "correcte": false
+        }
+      ],
+      "explication": "Il intervient quand les deux ordres se disputent une affaire ou la refusent tous les deux.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-08",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Combien de membres siègent dans la formation ordinaire du Tribunal des conflits ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "8",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "15",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "12",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "6",
+          "correcte": false
+        }
+      ],
+      "explication": "Quatre viennent de chaque ordre. La formation élargie en compte 12.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-09",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quand parle-t-on de conflit négatif ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Quand les juges se partagent à égalité",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Quand aucun des deux ordres ne s’estime compétent",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Quand les deux ordres s’estiment compétents",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Quand un plaideur perd devant les deux ordres",
+          "correcte": false
+        }
+      ],
+      "explication": "Quand les deux ordres veulent juger, le conflit est positif.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-facile-10",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Qui présidait le Tribunal des conflits avant la réforme de 2015 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le président de la République",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le président du Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le procureur général près la Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le ministre de la Justice",
+          "correcte": true
+        }
+      ],
+      "explication": "Cette présidence était devenue symbolique. Depuis 2015, le président est élu parmi les membres.",
+      "page": 25
+    }
+  ]
+}

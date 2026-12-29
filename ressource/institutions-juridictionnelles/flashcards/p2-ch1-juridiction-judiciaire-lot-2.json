@@ -1,0 +1,127 @@
+{
+  "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch1-juridiction-judiciaire",
+    "nom": "La juridiction judiciaire",
+    "chapitre": "Partie II, chapitre 1"
+  },
+  "titre": "Flashcards, lot 2 : La juridiction judiciaire",
+  "lot": 2,
+  "theme": "Les juridictions pénales et la Cour de cassation",
+  "nombreCartes": 18,
+  "cartes": [
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-01",
+      "recto": "Quand l’instruction est-elle obligatoire ?",
+      "verso": "Pour les crimes. Elle est facultative pour les délits et exceptionnelle pour les contraventions.",
+      "page": 38
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-02",
+      "recto": "Juge d’instruction ou juge des libertés et de la détention ?",
+      "verso": "Le premier enquête à charge et à décharge et décide de la mise en examen. Le second décide de la détention provisoire.",
+      "page": 38
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-03",
+      "recto": "Quelle juridiction pour chaque type d’infraction ?",
+      "verso": "Contravention : tribunal de police. Délit : tribunal correctionnel. Crime : cour criminelle départementale ou cour d’assises.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-04",
+      "recto": "Comment se compose le tribunal correctionnel ?",
+      "verso": "Un président et deux assesseurs. Un juge unique suffit pour certains délits listés par la loi.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-05",
+      "recto": "Que juge la cour criminelle départementale, et comment ?",
+      "verso": "Les crimes punis de 15 ou 20 ans commis par des majeurs, avec 5 magistrats et sans jury.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-06",
+      "recto": "Comment se compose la cour d’assises en premier ressort, et quelle majorité faut-il contre l’accusé ?",
+      "verso": "3 magistrats et 6 jurés. Il faut 7 voix sur 9.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-07",
+      "recto": "Comment se compose la cour d’assises d’appel, et quelle majorité faut-il contre l’accusé ?",
+      "verso": "3 magistrats et 9 jurés. Il faut 8 voix sur 12.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-08",
+      "recto": "Depuis quand peut-on faire appel d’une condamnation criminelle ?",
+      "verso": "Depuis la loi du 15 juin 2000. Avant, la décision du jury, donc du peuple, ne pouvait pas être rejugée.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-09",
+      "recto": "Juge ou tribunal de l’application des peines ?",
+      "verso": "Le juge suit les condamnés (permissions de sortir, réductions de peine). Le tribunal, avec trois juges, décide des mesures les plus graves.",
+      "page": 40
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-10",
+      "recto": "Qui juge les mineurs accusés d’un crime ?",
+      "verso": "Le tribunal pour enfants avant 16 ans, la cour d’assises des mineurs à partir de 16 ans.",
+      "page": 40
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-11",
+      "recto": "Où fait-on appel d’une décision du juge d’instruction ?",
+      "verso": "Devant la chambre de l’instruction de la cour d’appel.",
+      "page": 41
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-12",
+      "recto": "Où fait-on appel d’une condamnation pour crime ?",
+      "verso": "Devant une autre cour d’assises, jamais devant la cour d’appel.",
+      "page": 41
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-13",
+      "recto": "Quel est le rôle du parquet général près la Cour de cassation ?",
+      "verso": "Il ne poursuit personne : il donne un avis sur l’application de la loi.",
+      "page": 41
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-14",
+      "recto": "Quelles sont les six chambres de la Cour de cassation ?",
+      "verso": "Trois chambres civiles, une chambre commerciale, une chambre sociale et une chambre criminelle.",
+      "page": 42
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-15",
+      "recto": "Que réunissent la chambre mixte et l’assemblée plénière ?",
+      "verso": "Chambre mixte : des magistrats d’au moins trois chambres. Assemblée plénière : les six chambres, soit 19 magistrats.",
+      "page": 42
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-16",
+      "recto": "Quels sont les trois cas d’ouverture à cassation vus en cours ?",
+      "verso": "La violation de la loi, le défaut de base légale et le défaut ou la contradiction de motifs.",
+      "page": 42
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-17",
+      "recto": "Quel est l’effet d’un avis de la Cour de cassation ?",
+      "verso": "Il porte sur une question de droit et ne lie pas la juridiction qui l’a demandé.",
+      "page": 43
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-flashcards-2-18",
+      "recto": "À quelles conditions une QPC est-elle transmise ?",
+      "verso": "La loi est applicable au litige, elle n’a pas déjà été déclarée conforme (sauf changement de circonstances) et la question est nouvelle ou sérieuse.",
+      "page": 43
+    }
+  ]
+}

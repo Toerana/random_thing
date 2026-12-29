@@ -1,0 +1,320 @@
+{
+  "id": "inst-fiche-2-dates-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-2-dates",
+    "nom": "Les dates à connaître",
+    "chapitre": "Annexes, fiche 2"
+  },
+  "titre": "QCM facile : Les dates à connaître",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-01",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "De quelle année date l’ordonnance de Villers-Cotterêts ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "1790",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "1539",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "1598",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "1804",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle impose le français dans les actes de justice.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-02",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles nouveautés la loi des 16 et 24 août 1790 apporte-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La publicité de la justice",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le recrutement des juges par concours",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La gratuité de la justice",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’élection des juges",
+          "correcte": true
+        }
+      ],
+      "explication": "Elle pose aussi l’égalité et la séparation des fonctions. Le recrutement par concours est bien plus récent.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-03",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelle institution naît avec la Constitution de l’an VIII, en 1799 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil d’État",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le Tribunal des conflits",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil supérieur de la magistrature",
+          "correcte": false
+        }
+      ],
+      "explication": "Le Tribunal des conflits apparaît en 1848, les tribunaux administratifs en 1953.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-04",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles juridictions sont créées le 30 septembre 1953 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les tribunaux de grande instance",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les cours criminelles départementales",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les tribunaux administratifs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les cours administratives d’appel",
+          "correcte": false
+        }
+      ],
+      "explication": "Ils succèdent aux conseils de préfecture. Les cours administratives d’appel suivent en 1987.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-05",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles nouveautés viennent de la loi du 15 juin 2000 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’aide juridictionnelle",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’appel en matière criminelle",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le juge des libertés et de la détention",
+          "correcte": true
+        }
+      ],
+      "explication": "L’aide juridictionnelle actuelle date de 1991, le tribunal judiciaire de 2020.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-06",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quand les tribunaux judiciaires sont-ils nés ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le 1er janvier 2020",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le 1er juillet 2022",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le 1er janvier 2023",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le 1er janvier 2015",
+          "correcte": false
+        }
+      ],
+      "explication": "La loi du 23 mars 2019 fusionne les tribunaux de grande instance et d’instance.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-07",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "À quoi correspond la date du 10 juillet 1991 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À la loi sur l’aide juridictionnelle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "À la création du Tribunal des conflits",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "À la réforme de la carte judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À la fin des instructions individuelles au parquet",
+          "correcte": false
+        }
+      ],
+      "explication": "La réforme de la carte judiciaire date de 2007-2011 et la fin des instructions individuelles de 2013.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-08",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelle profession apparaît le 1er juillet 2022 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Avoué",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Rapporteur public",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Commissaire de justice",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Avocat aux Conseils",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle naît de la fusion des huissiers de justice et des commissaires-priseurs judiciaires.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-09",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelle juridiction est rétablie à Lyon en 1806 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal de commerce",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La cour d’assises",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": true
+        }
+      ],
+      "explication": "La Révolution l’avait supprimée, car elle la jugeait corporatiste. Napoléon la rétablit.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-facile-10",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles années correspondent à des réformes du Conseil supérieur de la magistrature ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "2015",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "1993",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "1953",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "2008",
+          "correcte": true
+        }
+      ],
+      "explication": "1953 est l’année des tribunaux administratifs, 2015 celle de la réforme du Tribunal des conflits.",
+      "page": 49
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "inst-p1-ch3-gens-de-justice-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch3-gens-de-justice",
+    "nom": "Les gens de justice",
+    "chapitre": "Partie I, chapitre 3"
+  },
+  "titre": "Flashcards, lot 1 : Les gens de justice",
+  "lot": 1,
+  "theme": "Les magistrats",
+  "nombreCartes": 14,
+  "cartes": [
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-01",
+      "recto": "Où sont formés les magistrats judiciaires ?",
+      "verso": "À l’École nationale de la magistrature, à Bordeaux. Siège et parquet suivent la même formation.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-02",
+      "recto": "À qui s’adressent les trois premiers concours de l’ENM ?",
+      "verso": "Externe : diplômés de niveau bac + 4 au moins. Interne : agents publics ayant 4 ans de service. Troisième concours : salariés et indépendants du privé.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-03",
+      "recto": "Qu’a changé la réforme de 2023 dans l’accès à la magistrature ?",
+      "verso": "L’accès sur titre est supprimé, le recrutement latéral devient un concours professionnel et le nombre de tentatives n’est plus limité.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-04",
+      "recto": "Qu’est-ce qu’un auditeur de justice ?",
+      "verso": "Un lauréat des trois premiers concours, en formation pendant 31 mois avant d’être nommé magistrat.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-05",
+      "recto": "Quels sont les devoirs communs des magistrats judiciaires ?",
+      "verso": "L’indépendance, l’impartialité, la probité, la réserve et la déclaration des conflits d’intérêts.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-06",
+      "recto": "Que signifie « le parquet est indivisible » ?",
+      "verso": "Un membre du parquet peut en remplacer un autre au cours d’une même affaire. C’est impossible pour un juge du siège.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-07",
+      "recto": "Qui représente le ministère public devant chaque juridiction ?",
+      "verso": "Tribunal judiciaire : le procureur de la République. Cour d’appel : le procureur général. Cour de cassation : le procureur général près la Cour de cassation.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-08",
+      "recto": "Quels sont les trois parquets nationaux spécialisés ?",
+      "verso": "Le parquet financier, le parquet antiterroriste et le parquet anticriminalité organisée.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-09",
+      "recto": "Quelle est la fonction pénale du parquet ?",
+      "verso": "Diriger les enquêtes, décider des poursuites et requérir l’application de la loi.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-10",
+      "recto": "Quelle est la fonction civile du parquet ?",
+      "verso": "Demander la nullité d’un mariage, contester une nationalité, défendre l’ordre public, surveiller l’état civil et faire rectifier des actes erronés.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-11",
+      "recto": "Comment entre-t-on au Conseil d’État ?",
+      "verso": "Par l’INSP après une expérience dans l’administration, par le tour extérieur (nomination par le Gouvernement) ou en service extraordinaire (à titre temporaire).",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-12",
+      "recto": "Quel est le rôle du rapporteur public ?",
+      "verso": "Membre de la juridiction administrative, il propose publiquement une solution, en toute indépendance. Il ne représente pas l’État.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-13",
+      "recto": "Quels juges non professionnels sont encore élus ?",
+      "verso": "Les juges consulaires du tribunal de commerce. Conseillers prud’homaux et assesseurs des baux ruraux sont désormais désignés.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-flashcards-1-14",
+      "recto": "Parité ou échevinage ?",
+      "verso": "Parité : autant de juges de chaque camp. Échevinage : des juges professionnels et non professionnels siègent ensemble.",
+      "page": 29
+    }
+  ]
+}

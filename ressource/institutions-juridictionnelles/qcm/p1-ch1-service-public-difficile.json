@@ -1,0 +1,380 @@
+{
+  "id": "inst-p1-ch1-service-public-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch1-service-public",
+    "nom": "Le service public de la Justice",
+    "chapitre": "Partie I, chapitre 1"
+  },
+  "titre": "QCM difficile : Le service public de la Justice",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-01",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un tribunal judiciaire refuse d’adopter la solution que sa cour d’appel a retenue dans une affaire semblable. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il en a le droit",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il commet un déni de justice",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il juge en conscience, sans être subordonné à la cour d’appel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Son jugement pourra être réformé en appel",
+          "correcte": true
+        }
+      ],
+      "explication": "La hiérarchie des juridictions n’est pas une subordination des juges : chacun juge en conscience. La cour d’appel pourra seulement infirmer le jugement si elle est saisie.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-02",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "La Cour de cassation casse un arrêt d’appel pour mauvaise interprétation de la loi. Le plaideur y voit la preuve d’une faute lourde et veut faire condamner l’État. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La cassation prouve le déni de justice",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il en irait autrement si la cour avait appliqué un texte totalement étranger au litige",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La cassation prouve la faute lourde",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "En principe, l’État n’est pas responsable",
+          "correcte": true
+        }
+      ],
+      "explication": "Retenir une autre interprétation du droit n’est ni un déni de justice ni une faute lourde. Seule une négligence manifeste pourrait engager l’État.",
+      "page": 22
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-03",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "« Juridiction d’exception » : quelles lectures de cette expression ne sont pas des contresens ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle désigne simplement une juridiction spécialisée",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le conseil de prud’hommes en est une",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle désigne une juridiction dotée d’une compétence d’attribution",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Elle désigne un tribunal créé pour juger des opposants politiques",
+          "correcte": false
+        }
+      ],
+      "explication": "La juridiction spécialisée n’est compétente que si un texte le prévoit. La juridiction compétente par défaut est celle de droit commun.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-04",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Une cour d’assises juge deux tentatives de meurtre, sans violence sexuelle ni torture. Une victime partie civile demande le huis clos, l’autre s’y oppose. Que décider ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le huis clos est de droit, car une victime le demande",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le huis clos ne peut pas être prononcé à la demande de la première victime",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La solution serait la même si les faits étaient des viols",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le huis clos est de droit devant toute cour d’assises",
+          "correcte": false
+        }
+      ],
+      "explication": "Hors des faits les plus graves, le huis clos suppose qu’aucune victime partie civile ne s’y oppose. Pour un viol, au contraire, la demande d’une seule victime suffirait.",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-05",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Le même jour, une juge d’un tribunal administratif, un juge d’un tribunal judiciaire et une greffière cessent le travail pour protester. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge judiciaire est dans la même situation que la juge administrative",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La continuité du service public interdit la grève aux trois",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Aucun texte n’interdit la grève à la juge administrative",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La greffière peut faire grève",
+          "correcte": true
+        }
+      ],
+      "explication": "L’ordonnance de 1958 ne vise que les magistrats judiciaires. Le débat reste ouvert, car le droit de grève a valeur constitutionnelle.",
+      "page": 16
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-06",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "« Si nous gagnons, l’adversaire remboursera forcément tous mes honoraires », promet un avocat à son client. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les honoraires d’avocat sont des frais irrépétibles",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les honoraires d’avocat font partie des dépens",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’article 700 du Code de procédure civile oblige à tout rembourser",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le juge peut n’accorder qu’une partie de ces honoraires, ou rien",
+          "correcte": true
+        }
+      ],
+      "explication": "L’article 700 permet au juge de mettre une part des honoraires à la charge du perdant, en équité. Ce n’est ni automatique ni forcément total. Seuls les dépens suivent en principe le sort du procès.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-07",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Au sens strict, la gratuité signifie que les plaideurs ne paient pas les juges. Quelles situations restent donc possibles ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un plaideur paie son avocat",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le perdant paie une expertise",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un demandeur verse une contribution fixe pour introduire une instance civile",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Un plaideur verse des honoraires au juge qui tranche son affaire",
+          "correcte": false
+        }
+      ],
+      "explication": "Les juges sont salariés par l’État depuis 1790. Un procès a pourtant un coût, et une contribution de 50 € est due pour certaines instances civiles depuis le 1er mars 2026.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-08",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un demandeur d’asile exige que toute la procédure devant la CNDA soit traduite dans sa langue, au nom du procès équitable. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La CNDA est une juridiction administrative française",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il a droit à un interprète",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il choisit sa langue sur une liste",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il a droit à la traduction intégrale du procès",
+          "correcte": false
+        }
+      ],
+      "explication": "La CNDA est une juridiction administrative française spécialisée. L’aide d’un interprète ne va pas jusqu’à la traduction intégrale.",
+      "page": 20
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-09",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un jugement a été rendu « en premier et dernier ressort ». Le perdant veut faire appel pour que les faits soient réexaminés. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’appel lui est fermé",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La Cour de cassation réexaminera les faits à la place de la cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’appel lui est ouvert s’il apporte un fait nouveau",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il peut former un pourvoi en cassation",
+          "correcte": true
+        }
+      ],
+      "explication": "Le pourvoi suppose justement un jugement rendu en dernier ressort. Mais la Cour de cassation ne juge que le droit : les faits ne seront pas rediscutés devant elle.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-10",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur les erreurs judiciaires étudiées sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Marc Machin a été condamné alors qu’il n’avait jamais avoué",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La Cour de cassation a rejugé les faits dans ces trois affaires",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Patrick Dils a été acquitté après une révision",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Dans l’affaire d’Outreau, des acquittements ont été prononcés en appel",
+          "correcte": true
+        }
+      ],
+      "explication": "Outreau : sept acquittements en 2004, six en appel en 2005. Dils : acquitté en 2002. Machin avait avoué, et il a été acquitté en 2012. Le point commun est le poids excessif de l’aveu.",
+      "page": 21
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-11",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Le Code de procédure pénale prévoit des réparations particulières. Qui peut les demander ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une personne détenue provisoirement, puis mise hors de cause",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un condamné reconnu innocent après une révision",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un plaideur dont le jugement civil a été réformé en appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un condamné qui juge sa peine trop lourde",
+          "correcte": false
+        }
+      ],
+      "explication": "Ces régimes s’ajoutent à la responsabilité générale pour faute lourde ou déni de justice. La réparation du préjudice est intégrale.",
+      "page": 22
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-difficile-12",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un justiciable trouve le tribunal fermé un dimanche, pour une affaire sans urgence. Il invoque la continuité du service public de la justice. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Même en cas d’urgence, aucun juge ne peut être saisi un dimanche",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La continuité n’offre pas un accès permanent à un juge",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La justice française fonctionne par sessions, comme au Royaume-Uni",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La fermeture du dimanche viole le principe de continuité",
+          "correcte": false
+        }
+      ],
+      "explication": "La continuité garantit un fonctionnement toute l’année. En cas d’urgence, un juge des référés peut être saisi, même un dimanche. Seules quelques juridictions, comme la cour d’assises, siègent par sessions.",
+      "page": 16
+    }
+  ]
+}

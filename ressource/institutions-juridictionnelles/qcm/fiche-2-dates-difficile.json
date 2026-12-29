@@ -1,0 +1,320 @@
+{
+  "id": "inst-fiche-2-dates-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-2-dates",
+    "nom": "Les dates à connaître",
+    "chapitre": "Annexes, fiche 2"
+  },
+  "titre": "QCM difficile : Les dates à connaître",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-01",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "Un roman policier se déroule en 1995. Quels détails sont anachroniques ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Condamné aux assises, l’accusé fait appel",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le procès a lieu devant une cour d’assises, avec un jury",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge des libertés et de la détention refuse d’emprisonner le suspect",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’accusé demande l’aide juridictionnelle",
+          "correcte": false
+        }
+      ],
+      "explication": "Il fallait cocher les erreurs. Le juge des libertés et de la détention et l’appel criminel datent de la loi du 15 juin 2000. L’aide juridictionnelle existe sous sa forme actuelle depuis 1991.",
+      "page": 38
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-02",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "Un récit historique se déroule en 1850. Quels éléments sont vraisemblables ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un ouvrier lyonnais s’adresse au conseil de prud’hommes",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un conflit de compétence est porté devant le Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un tribunal administratif annule une décision du préfet",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le jugement est rédigé en français",
+          "correcte": true
+        }
+      ],
+      "explication": "Le premier Tribunal des conflits fonctionne en 1848-1850, les prud’hommes de Lyon existent depuis 1806 et le français s’impose depuis 1539. Les tribunaux administratifs attendront 1953.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-03",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En décembre 2019, un avocat rédige une assignation « devant le tribunal judiciaire » pour une audience prévue le même mois. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il a raison : le tribunal judiciaire existe depuis 1958",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il se trompe : cette juridiction n’existe pas encore",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La loi qui crée le tribunal judiciaire est déjà votée",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il a raison : la juridiction existe depuis la loi du 23 mars 2019",
+          "correcte": false
+        }
+      ],
+      "explication": "La loi date du 23 mars 2019, mais son effet est fixé au 1er janvier 2020. Il ne faut pas confondre la date d’un texte et celle de son entrée en vigueur.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-04",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles juridictions sont plus anciennes que la Constitution de 1958 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal administratif",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de grande instance",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": true
+        }
+      ],
+      "explication": "Prud’hommes : 1806. Tribunal des conflits : 1848, puis 1872. Tribunaux administratifs : 1953. Les tribunaux de grande instance naissent en 1958.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-05",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En août 2022, un professionnel vient remettre une assignation et se présente comme « huissier de justice ». Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le changement est effectif depuis l’ordonnance de 2016",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les huissiers ont fusionné avec les avocats",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le changement de nom n’entrera en vigueur qu’en 2023",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Sa profession s’appelle désormais commissaire de justice",
+          "correcte": true
+        }
+      ],
+      "explication": "L’ordonnance date de 2016, mais la fusion avec les commissaires-priseurs judiciaires est effective au 1er juillet 2022.",
+      "page": 31
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-06",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles affirmations respectent l’ordre des événements ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’appel en matière criminelle est antérieur à l’aide juridictionnelle actuelle",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Tribunal des conflits apparaît pour la première fois en 1872",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le Conseil d’État a existé plus d’un siècle avant les tribunaux administratifs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les cours administratives d’appel sont antérieures aux tribunaux administratifs",
+          "correcte": false
+        }
+      ],
+      "explication": "Conseil d’État en 1799, tribunaux administratifs en 1953. Aide juridictionnelle actuelle en 1991, appel criminel en 2000. En 1872, le Tribunal des conflits renaît : il avait existé une première fois en 1848-1850.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-07",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 2021, un accusé est jugé par une cour criminelle départementale. Dans le département voisin, une affaire semblable passe devant une cour d’assises. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est impossible, car la réforme s’est appliquée partout dès 2019",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Cette différence disparaît avec la généralisation du 1er janvier 2023",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "C’est impossible, car la cour criminelle départementale est née en 2023",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est possible, car la nouvelle juridiction est alors expérimentale",
+          "correcte": true
+        }
+      ],
+      "explication": "Expérimentée à partir de 2019 dans certains départements, la cour criminelle départementale est généralisée au 1er janvier 2023.",
+      "page": 39
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-08",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "« En 1872, l’arrêt Cadot confie la justice déléguée au Conseil d’État », écrit un étudiant. Quelles corrections apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est une loi, et non un arrêt, qui confie la justice déléguée au Conseil d’État",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt Cadot met fin à la théorie du ministre-juge",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt Cadot date de 1889",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La justice déléguée date de 1799",
+          "correcte": false
+        }
+      ],
+      "explication": "La phrase mélange deux étapes. En 1799, le Conseil d’État naît avec la justice retenue. La loi de 1872 lui donne la justice déléguée, puis l’arrêt Cadot ouvre sa saisine directe.",
+      "page": 44
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-09",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Deux réformes ont redessiné la carte judiciaire au XXIe siècle. Quelles descriptions sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "2019-2020 : la moitié des cours d’appel est supprimée",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "2007-2011 : les tribunaux judiciaires sont créés",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "2019-2020 : les tribunaux de grande instance et d’instance fusionnent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "2007-2011 : de nombreux tribunaux d’instance sont supprimés",
+          "correcte": true
+        }
+      ],
+      "explication": "La réforme Dati supprime 178 tribunaux d’instance sur 476. La réforme suivante crée 164 tribunaux judiciaires et conserve les 36 cours d’appel.",
+      "page": 17
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-difficile-10",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Que faut-il associer à la loi du 18 novembre 2016 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La suppression des tribunaux des affaires de sécurité sociale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le passage du contentieux de la sécurité sociale au pôle social",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La création du juge des libertés et de la détention",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le nom de « Justice du XXIe siècle »",
+          "correcte": true
+        }
+      ],
+      "explication": "Votée en 2016, la suppression prend effet au 1er janvier 2019. Le tribunal judiciaire vient de la loi du 23 mars 2019, le juge des libertés et de la détention de celle du 15 juin 2000.",
+      "page": 34
+    }
+  ]
+}

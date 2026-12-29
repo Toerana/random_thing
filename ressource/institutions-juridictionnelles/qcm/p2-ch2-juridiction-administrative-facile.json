@@ -1,0 +1,320 @@
+{
+  "id": "inst-p2-ch2-juridiction-administrative-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch2-juridiction-administrative",
+    "nom": "La juridiction administrative",
+    "chapitre": "Partie II, chapitre 2"
+  },
+  "titre": "QCM facile : La juridiction administrative",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-01",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quel texte crée le Conseil d’État ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La Constitution de l’an VIII",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La Constitution de 1958",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La loi des 16 et 24 août 1790",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La loi du 24 mai 1872",
+          "correcte": false
+        }
+      ],
+      "explication": "Il naît le 13 décembre 1799. La loi de 1872 lui confie ensuite la justice déléguée.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-02",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quel est le titre de celui qui préside le Conseil d’État ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Garde des Sceaux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Premier président",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Vice-président",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Procureur général",
+          "correcte": false
+        }
+      ],
+      "explication": "Le premier président et le procureur général sont à la Cour de cassation et dans les cours d’appel.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-03",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quel arrêt met fin à la théorie du ministre-juge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Zielinski",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Cadot",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Blanco",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Nicolo",
+          "correcte": false
+        }
+      ],
+      "explication": "Depuis cet arrêt de 1889, on peut saisir directement le juge administratif, sans passer d’abord par le ministre.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-04",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quelles sont les deux grandes fonctions du Conseil d’État ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Conseiller le Gouvernement",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Poursuivre les infractions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Voter les lois",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Juger des litiges administratifs",
+          "correcte": true
+        }
+      ],
+      "explication": "La fonction consultative revient aux sections administratives, la fonction contentieuse à la section du contentieux.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-05",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quel est aujourd’hui le rôle principal du Conseil d’État comme juge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Juge d’appel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Juge d’instruction",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Juge de cassation",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Juge de premier ressort",
+          "correcte": false
+        }
+      ],
+      "explication": "Il juge parfois en premier ressort ou en appel, mais il est surtout juge de cassation.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-06",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quel est le juge administratif de droit commun en premier ressort ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil d’État",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La cour administrative d’appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal administratif",
+          "correcte": true
+        }
+      ],
+      "explication": "Il connaît de tout litige administratif, sauf si un texte prévoit une autre juridiction.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-07",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quelle juridiction juge en principe l’appel des jugements des tribunaux administratifs ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La cour administrative d’appel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Tribunal des conflits",
+          "correcte": false
+        }
+      ],
+      "explication": "La cour d’appel appartient à l’ordre judiciaire. Il existe neuf cours administratives d’appel.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-08",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quels sont les caractères de la procédure administrative ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Inquisitoriale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Secrète",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Écrite",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Contradictoire",
+          "correcte": true
+        }
+      ],
+      "explication": "« Inquisitoriale » signifie que le juge dirige l’instruction, pas que la procédure est secrète.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-09",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Que demande-t-on dans un recours pour excès de pouvoir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La démission d’un fonctionnaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’annulation d’un acte administratif illégal",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le versement d’une indemnité",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un avis sur un projet de loi",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour obtenir une indemnité, il faut un recours de plein contentieux.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-facile-10",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Pour quels textes la consultation du Conseil d’État est-elle obligatoire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les arrêtés municipaux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les projets de loi",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Tous les textes, sans exception",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les projets d’ordonnance",
+          "correcte": true
+        }
+      ],
+      "explication": "S’y ajoutent les décrets en Conseil d’État. La consultation est facultative pour les autres textes.",
+      "page": 44
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch2-juridiction-administrative",
+    "nom": "La juridiction administrative",
+    "chapitre": "Partie II, chapitre 2"
+  },
+  "titre": "QCM difficile : La juridiction administrative",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-01",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Nous sommes en 1880. Un particulier veut contester une décision administrative devant le Conseil d’État. Quelles affirmations sont exactes à cette date ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il peut saisir directement le Conseil d’État, grâce à l’arrêt Cadot",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il doit en principe s’adresser d’abord au ministre",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il doit d’abord saisir un tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil d’État rend déjà la justice au nom du peuple français",
+          "correcte": true
+        }
+      ],
+      "explication": "Entre 1872 et 1889, la justice est déjà déléguée, mais la théorie du ministre-juge subsiste. Les tribunaux administratifs n’apparaissent qu’en 1953.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-02",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "« L’avis du Conseil d’État était obligatoire, j’ai donc dû le suivre », se justifie un ministre à propos d’un projet de loi. Où est l’erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il confond l’obligation de consulter et l’obligation de suivre",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il n’y a pas d’erreur : un avis obligatoire doit être suivi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La consultation était facultative pour un projet de loi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil d’État ne donne pas d’avis au Gouvernement",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour un projet de loi, le Gouvernement doit consulter le Conseil d’État. Il reste ensuite libre de s’écarter de l’avis.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-03",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Le même jour, le Conseil d’État examine un recours contre un décret, un litige sur des élections départementales et un arrêt de cour administrative d’appel. À quels titres juge-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "En appel pour les élections départementales",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "En cassation pour les trois affaires, car il est la juridiction suprême",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En cassation pour l’arrêt",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "En premier et dernier ressort pour le décret",
+          "correcte": true
+        }
+      ],
+      "explication": "La cassation est son rôle principal, pas son seul rôle. Pour le décret et pour les élections, il examine aussi les faits.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-04",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Le Conseil d’État est présidé par un « vice-président ». Que faut-il comprendre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le président de la République dirige les formations de jugement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Premier ministre peut présider l’assemblée générale, à titre protocolaire",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le vice-président exerce réellement la présidence",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le garde des Sceaux préside la section du contentieux",
+          "correcte": false
+        }
+      ],
+      "explication": "Le titre est trompeur : aucun « président » ne se trouve au-dessus du vice-président dans le travail quotidien de l’institution.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-05",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Un litige oppose un particulier à une administration, et aucun texte ne dit quelle juridiction administrative est compétente. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Personne n’est compétent, faute de texte",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil d’État est compétent, car il est juge de droit commun depuis 1889",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal administratif est compétent en premier ressort",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le Tribunal des conflits doit choisir la juridiction",
+          "correcte": false
+        }
+      ],
+      "explication": "Le tribunal administratif est juge de droit commun depuis 1953 : il est compétent par défaut. Le Tribunal des conflits tranche entre les deux ordres, pas au sein d’un ordre.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-06",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "M. Sow veut faire annuler un arrêté illégal et obtenir de l’argent pour le dommage qu’il lui a causé. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’excès de pouvoir permet d’obtenir directement une indemnité",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’annulation relève de l’excès de pouvoir",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le plein contentieux donne au juge des pouvoirs plus réduits",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’indemnité relève du plein contentieux",
+          "correcte": true
+        }
+      ],
+      "explication": "Dans l’excès de pouvoir, le juge annule ou refuse d’annuler. Dans le plein contentieux, il peut condamner l’administration à payer ou modifier un acte.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-07",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur l’origine des juridictions administratives sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les tribunaux administratifs succèdent aux conseils de préfecture",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les tribunaux administratifs sont nés en même temps que le Conseil d’État",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les cours administratives d’appel sont plus anciennes que les tribunaux administratifs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les cours administratives d’appel, créées en 1987, fonctionnent depuis 1989",
+          "correcte": true
+        }
+      ],
+      "explication": "Ordre d’apparition : Conseil d’État (1799), conseils de préfecture (1800), tribunaux administratifs (1953), cours administratives d’appel (1987).",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-08",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Le Conseil d’État conseille et juge. Qu’est-ce que la règle d’impartialité interdit exactement ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Que le Conseil d’État donne un avis sur un texte qu’il pourrait juger plus tard",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Qu’un même membre exerce les deux fonctions au cours de sa carrière",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Qu’un même membre donne un avis sur un acte, puis juge un recours contre cet acte",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Que le rapporteur public se prononce contre l’administration",
+          "correcte": false
+        }
+      ],
+      "explication": "L’incompatibilité vaut pour un même membre et un même acte. L’institution, elle, garde ses deux fonctions.",
+      "page": 44
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-09",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Une habitante est convaincue qu’une décision est illégale, mais la préfecture refuse de lui communiquer le document qui le prouverait. Que peut-il se passer devant le juge administratif ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge peut demander lui-même le document",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le juge doit charger le parquet administratif d’enquêter",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge doit renvoyer l’affaire devant le juge judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Son recours est perdu, car elle doit tout prouver seule",
+          "correcte": false
+        }
+      ],
+      "explication": "La procédure inquisitoriale sert à cela : compenser l’inégalité entre le particulier et l’administration. Il n’existe pas de parquet dans l’ordre administratif.",
+      "page": 45
+    },
+    {
+      "id": "inst-p2-ch2-juridiction-administrative-qcm-difficile-10",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Qui a été juge administratif de droit commun, et à quelle époque ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Tribunal des conflits, depuis 1872",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal administratif, depuis 1953",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La cour administrative d’appel, depuis 1987",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil d’État, à partir de l’arrêt Cadot",
+          "correcte": true
+        }
+      ],
+      "explication": "Le Conseil d’État devient juge de droit commun en 1889, puis transmet ce rôle aux tribunaux administratifs. Les cours administratives d’appel sont avant tout des juges d’appel.",
+      "page": 45
+    }
+  ]
+}

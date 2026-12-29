@@ -1,0 +1,91 @@
+{
+  "id": "inst-fiche-2-dates-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-2-dates",
+    "nom": "Les dates à connaître",
+    "chapitre": "Annexes, fiche 2"
+  },
+  "titre": "Flashcards, lot 1 : Les dates à connaître",
+  "lot": 1,
+  "theme": "De 1539 à 1991",
+  "nombreCartes": 12,
+  "cartes": [
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-01",
+      "recto": "1539",
+      "verso": "Ordonnance de Villers-Cotterêts : le français devient la langue de la justice.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-02",
+      "recto": "16 et 24 août 1790",
+      "verso": "Loi sur l’organisation judiciaire : séparation des fonctions, juges élus, publicité, gratuité, égalité.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-03",
+      "recto": "1799",
+      "verso": "Constitution de l’an VIII : création du Conseil d’État.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-04",
+      "recto": "1806",
+      "verso": "Rétablissement des conseils de prud’hommes, à Lyon.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-05",
+      "recto": "1848-1850",
+      "verso": "Premier Tribunal des conflits, sous la IIe République.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-06",
+      "recto": "24 mai 1872",
+      "verso": "Le Conseil d’État reçoit la justice déléguée et le Tribunal des conflits renaît.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-07",
+      "recto": "30 septembre 1953",
+      "verso": "Création des tribunaux administratifs.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-08",
+      "recto": "1958",
+      "verso": "Nouvelle Constitution (articles 64 et 65), création des TGI et des TI, ordonnance du 22 décembre sur le statut de la magistrature.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-09",
+      "recto": "31 décembre 1987",
+      "verso": "Création des cours administratives d’appel.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-10",
+      "recto": "10 juillet 1991",
+      "verso": "Loi sur l’aide juridictionnelle, qui fixe son régime actuel.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-11",
+      "recto": "Dans quel ordre naissent le Conseil d’État, les tribunaux administratifs et les cours administratives d’appel ?",
+      "verso": "1799, 1953, puis 1987 : du sommet vers le premier degré, puis le degré intermédiaire.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-1-12",
+      "recto": "Quelles institutions changent toutes deux de statut en 1872 ?",
+      "verso": "Le Conseil d’État et le Tribunal des conflits.",
+      "page": 49
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "id": "inst-p1-ch1-service-public-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch1-service-public",
+    "nom": "Le service public de la Justice",
+    "chapitre": "Partie I, chapitre 1"
+  },
+  "titre": "QCM moyen : Le service public de la Justice",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-01",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Mme Blanc a été condamnée par un jugement civil devenu définitif. Elle découvre que son adversaire avait produit un faux document. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La révision est une voie de réformation, portée devant la cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle s’adressera à la juridiction qui a rendu le jugement",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le recours en révision est adapté à la fraude",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Elle doit présenter une requête en rectification d’erreur matérielle",
+          "correcte": false
+        }
+      ],
+      "explication": "La révision est une voie de rétractation : la même juridiction rejuge. La requête en rectification ne sert qu’à corriger une simple erreur matérielle.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-02",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "En 2026, M. Noir est condamné en première instance à payer 20 000 €. Il fait appel et refuse de payer avant l’arrêt. Que faut-il lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le jugement civil est en principe exécutoire à titre provisoire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il doit former un pourvoi pour suspendre l’exécution",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’appel suspend toujours l’exécution du jugement",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il peut demander au premier président de la cour d’appel d’arrêter l’exécution",
+          "correcte": true
+        }
+      ],
+      "explication": "Depuis 2020, l’appel d’un jugement civil ne bloque plus toujours l’exécution. Le pourvoi, lui, n’est pas suspensif.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-03",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un commerçant se plaint : « On m’envoie devant le tribunal de commerce, alors que mon voisin salarié va devant le tribunal judiciaire. L’égalité est violée ! » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il a raison : la loi de 1790 interdit toute juridiction spécialisée",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’égalité n’interdit aucune distinction entre les justiciables",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il a raison : tous les citoyens doivent aller devant le même tribunal",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La différence tient à la matière du litige, ce qui est permis",
+          "correcte": true
+        }
+      ],
+      "explication": "L’égalité interdit de distinguer selon une qualité inhérente à la personne. La loi de 1790 a d’ailleurs maintenu des tribunaux de commerce.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-04",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Dans un procès pour viol, deux victimes sont parties civiles. L’une demande le huis clos, l’autre s’y oppose. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le huis clos dépend de l’accord de l’accusé",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le huis clos est de droit",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le huis clos dépend d’un vote des jurés",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le huis clos est exclu, car une victime s’y oppose",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour les faits les plus graves, il suffit qu’une seule victime partie civile le demande. L’opposition d’une victime ne bloque le huis clos que dans les autres affaires.",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-05",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Pendant une suspension d’audience, un spectateur enregistre la conversation des juges, puis publie le son. Quelle règle s’applique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’enregistrement est permis si les juges ne sont pas nommés",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La loi interdit seulement les images, pas le son",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’interdiction d’enregistrer couvre aussi les suspensions d’audience",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’enregistrement est libre pendant les suspensions",
+          "correcte": false
+        }
+      ],
+      "explication": "L’interdiction court de l’ouverture à la levée de l’audience, pour garantir la sérénité des débats (chambre criminelle, 25 février 2025).",
+      "page": 18
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-06",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Mme Vidal gagne son procès civil. Elle a payé 3 000 € à son avocate et 800 € pour une expertise ordonnée par le juge. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge peut mettre une part des 3 000 € à la charge du perdant, en équité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les 3 000 € d’honoraires lui sont remboursés de plein droit",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Rien ne lui est remboursé, car la justice est gratuite",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’expertise relève des dépens, en principe à la charge du perdant",
+          "correcte": true
+        }
+      ],
+      "explication": "Les honoraires sont des frais irrépétibles : chacun paie les siens, sauf si le juge en décide autrement en équité.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-07",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un dossier s’égare trois fois à cause de négligences du greffe, et le procès n’aboutit jamais. La victime veut engager la responsabilité de l’État. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les défaillances d’un greffier peuvent être prises en compte",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Une série de faits peut caractériser une faute lourde",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’État ne répond pas des fautes commises par ses agents de justice",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il faut prouver l’erreur grossière d’un magistrat",
+          "correcte": false
+        }
+      ],
+      "explication": "Depuis l’arrêt du 23 février 2001, on regarde le fonctionnement du service, et non le seul comportement d’un juge.",
+      "page": 22
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-08",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un malade attend depuis onze ans d’être indemnisé d’une contamination, dans un dossier simple. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le temps passé à exécuter le jugement n’est jamais pris en compte",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La CEDH fixe à dix ans la durée maximale d’un procès",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En droit français, un délai déraisonnable est un déni de justice",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’enjeu pour le malade imposait une diligence particulière",
+          "correcte": true
+        }
+      ],
+      "explication": "La CEDH n’impose pas de durée maximale : elle apprécie plusieurs indices, dont l’enjeu. La période comprend les recours préalables obligatoires, le procès et l’exécution.",
+      "page": 20
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-09",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur la collégialité sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle recule, faute de moyens, au profit du juge unique",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle n’a pas valeur constitutionnelle",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle protège les juges, car la décision est collective",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Elle permet aux juges français de publier une opinion dissidente",
+          "correcte": false
+        }
+      ],
+      "explication": "Les juges siègent en nombre impair, à trois au moins. L’opinion dissidente existe à la Cour suprême des États-Unis, pas en France.",
+      "page": 19
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-10",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur la neutralité religieuse de la justice sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une crèche est interdite dans tout bâtiment public, sans exception",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un juge unique peut porter un signe religieux ostentatoire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En Alsace-Moselle, la neutralité s’impose aussi aux personnels de justice",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les décors religieux antérieurs à la loi de 1905 peuvent rester en place",
+          "correcte": true
+        }
+      ],
+      "explication": "La loi de 1905 n’est pas rétroactive et ne s’applique pas en Alsace-Moselle, mais la neutralité du service public s’y impose. Une crèche temporaire, culturelle ou festive, peut être admise.",
+      "page": 17
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-11",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Que retenir des réformes de la carte judiciaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La réforme de 2007-2011 a réduit le nombre de juridictions",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Depuis 2020, des chambres de proximité prennent le relais des tribunaux d’instance",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Chaque réforme oppose la proximité à la concentration des moyens",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La réforme de 2019 a rétabli un tribunal par district",
+          "correcte": false
+        }
+      ],
+      "explication": "Un tribunal par district, c’était la carte de 1790. La mutabilité justifie ces réorganisations, au risque d’éloigner la justice.",
+      "page": 17
+    },
+    {
+      "id": "inst-p1-ch1-service-public-qcm-moyen-12",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur l’aide juridictionnelle sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle peut bénéficier à un étranger qui réside habituellement et régulièrement en France",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle peut être accordée à celui qui se défend comme à celui qui attaque",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle est réservée aux affaires pénales",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle est due dès que les conditions sont remplies",
+          "correcte": true
+        }
+      ],
+      "explication": "Elle vaut « en demande ou en défense, devant toute juridiction ». Le bureau d’aide juridictionnelle vérifie les ressources et écarte les demandes manifestement irrecevables ou sans fondement.",
+      "page": 19
+    }
+  ]
+}

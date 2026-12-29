@@ -1,0 +1,91 @@
+{
+  "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch2-ordres-juridictionnels",
+    "nom": "Les ordres juridictionnels",
+    "chapitre": "Partie I, chapitre 2"
+  },
+  "titre": "Flashcards, lot 1 : Les ordres juridictionnels",
+  "lot": 1,
+  "theme": "Le dualisme juridictionnel",
+  "nombreCartes": 12,
+  "cartes": [
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-01",
+      "recto": "Qu’est-ce qu’un ordre juridictionnel ?",
+      "verso": "Un ensemble organisé et hiérarchisé de juridictions, avec une juridiction suprême à son sommet.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-02",
+      "recto": "Quels sont les deux ordres français, et quelle juridiction les domine ?",
+      "verso": "L’ordre judiciaire (Cour de cassation) et l’ordre administratif (Conseil d’État).",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-03",
+      "recto": "Monisme ou dualisme ?",
+      "verso": "Monisme : un seul ordre, coiffé d’une cour suprême (États-Unis, Royaume-Uni). Dualisme : deux ordres, surtout en France et dans les pays qui s’en inspirent.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-04",
+      "recto": "Quelles juridictions se situent hors des deux ordres ?",
+      "verso": "Le Conseil constitutionnel et le Tribunal des conflits.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-05",
+      "recto": "D’où vient le dualisme français ?",
+      "verso": "De la séparation des pouvoirs vue par la Révolution : juger l’administration, ce serait encore administrer. Le juge ordinaire doit donc s’en abstenir.",
+      "page": 23
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-06",
+      "recto": "Que décide le Conseil constitutionnel le 23 janvier 1987 ?",
+      "verso": "Un PFRLR réserve à la juridiction administrative l’annulation et la réformation des actes de puissance publique. La loi de 1790 n’a pas, elle-même, valeur constitutionnelle.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-07",
+      "recto": "Quels sont les trois arguments en faveur du monisme ?",
+      "verso": "La simplicité, l’égalité (même solution pour le même dommage) et la rapidité.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-08",
+      "recto": "Quels sont les arguments en faveur du dualisme ?",
+      "verso": "Il a permis la formation d’un droit administratif autonome et offre un juge spécialiste de l’action publique.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-09",
+      "recto": "Que juge la CEDH dans l’arrêt Vallar (2007) ?",
+      "verso": "Le temps passé à trouver l’ordre compétent compte dans le délai raisonnable. Elle ne condamne pas le dualisme en lui-même.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-10",
+      "recto": "Quel est l’apport de l’arrêt Blanco (1873) ?",
+      "verso": "La responsabilité de l’État ne peut pas être régie par les règles du Code civil : c’est l’acte de naissance de l’autonomie du droit administratif.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-11",
+      "recto": "Qu’est-ce qui distingue le droit appliqué par chaque ordre ?",
+      "verso": "Ordre judiciaire : droit privé et droit pénal, largement codifiés. Ordre administratif : droit administratif, largement jurisprudentiel.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-1-12",
+      "recto": "Quelles sont les trois questions à se poser pour trouver le bon juge ?",
+      "verso": "Quel ordre ? Quelle juridiction dans cet ordre ? Quel tribunal sur le territoire (le ressort) ?",
+      "page": 25
+    }
+  ]
+}

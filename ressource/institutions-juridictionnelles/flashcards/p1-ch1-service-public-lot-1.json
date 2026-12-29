@@ -1,0 +1,115 @@
+{
+  "id": "inst-p1-ch1-service-public-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch1-service-public",
+    "nom": "Le service public de la Justice",
+    "chapitre": "Partie I, chapitre 1"
+  },
+  "titre": "Flashcards, lot 1 : Le service public de la Justice",
+  "lot": 1,
+  "theme": "Organisation et principes du service public",
+  "nombreCartes": 16,
+  "cartes": [
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-01",
+      "recto": "Quelles sont les deux obligations nées du monopole de l’État sur la justice ?",
+      "verso": "Juger quand on le lui demande (sinon, déni de justice) et juger dans un délai raisonnable.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-02",
+      "recto": "Qu’est-ce que le double degré de juridiction ?",
+      "verso": "Une affaire jugée en première instance peut être rejugée, en fait et en droit, par une juridiction supérieure : c’est l’appel.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-03",
+      "recto": "La Cour de cassation est-elle un troisième degré de juridiction ?",
+      "verso": "Non. Elle ne rejuge pas les faits, elle vérifie l’application du droit.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-04",
+      "recto": "La hiérarchie des juridictions subordonne-t-elle les juges ?",
+      "verso": "Non. Le juge du premier degré n’est pas tenu de suivre l’avis de la cour d’appel, il juge en conscience.",
+      "page": 14
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-05",
+      "recto": "Voie de rétractation ou de réformation ?",
+      "verso": "Rétractation : la même juridiction rejuge (recours en révision). Réformation : une juridiction supérieure rejuge (appel).",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-06",
+      "recto": "Voie de recours ordinaire ou extraordinaire ?",
+      "verso": "Ordinaire : ouverte sans texte particulier (appel). Extraordinaire : ouverte seulement dans les cas prévus par un texte (pourvoi en cassation).",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-07",
+      "recto": "Quels sont les deux effets de l’appel ?",
+      "verso": "Suspensif, en principe, et dévolutif : l’affaire est rejugée en fait et en droit. Depuis 2020, les jugements civils de première instance sont toutefois exécutoires à titre provisoire, en principe.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-08",
+      "recto": "Juridiction de droit commun ou spécialisée ?",
+      "verso": "Droit commun : compétente par défaut (tribunal judiciaire, tribunal administratif). Spécialisée, dite « d’exception » : compétente seulement si un texte le prévoit.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-09",
+      "recto": "Quelles sont les lois de Rolland ?",
+      "verso": "Égalité, continuité et mutabilité du service public.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-10",
+      "recto": "Les juridictions spécialisées violent-elles l’égalité devant la justice ?",
+      "verso": "Non. L’égalité interdit de distinguer selon une qualité de la personne (sexe, origine), pas selon la matière du litige.",
+      "page": 15
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-11",
+      "recto": "Quels obstacles freinent l’égal accès à la justice, et quelles réponses ?",
+      "verso": "Économique : l’aide juridictionnelle. Social : la justice de proximité et l’open data des décisions.",
+      "page": 16
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-12",
+      "recto": "Quelles juridictions siègent par sessions, par exception à la continuité ?",
+      "verso": "La cour d’assises et le tribunal paritaire des baux ruraux.",
+      "page": 16
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-13",
+      "recto": "Qui peut faire grève dans la justice ?",
+      "verso": "Les avocats, les greffiers et les magistrats administratifs. Les textes l’interdisent aux magistrats judiciaires.",
+      "page": 16
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-14",
+      "recto": "Que change la loi du 23 mars 2019 dans la carte judiciaire ?",
+      "verso": "Les TGI et les TI fusionnent en tribunaux judiciaires au 1er janvier 2020. Des chambres de proximité prennent le relais des TI.",
+      "page": 17
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-15",
+      "recto": "Que doit faire un juge en situation de conflit d’intérêts ?",
+      "verso": "Le déclarer et se déporter. Il doit respecter jusqu’à l’apparence de neutralité.",
+      "page": 17
+    },
+    {
+      "id": "inst-p1-ch1-service-public-flashcards-1-16",
+      "recto": "La collégialité a-t-elle valeur constitutionnelle ?",
+      "verso": "Non. C’est pourquoi le juge unique est possible. En principe, on juge à trois au moins et en nombre impair.",
+      "page": 19
+    }
+  ]
+}

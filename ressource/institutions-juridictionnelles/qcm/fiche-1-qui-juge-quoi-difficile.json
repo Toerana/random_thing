@@ -1,0 +1,380 @@
+{
+  "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-1-qui-juge-quoi",
+    "nom": "Qui juge quoi ?",
+    "chapitre": "Annexes, fiche 1"
+  },
+  "titre": "QCM difficile : Qui juge quoi ?",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-01",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Cinq personnes viennent de rendre une décision. Aucune n’a été élue ni tirée au sort. De quelles juridictions peut-il s’agir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La cour d’assises, en appel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La cour criminelle départementale",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil de prud’hommes, en départage",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": true
+        }
+      ],
+      "explication": "Cour criminelle départementale : cinq magistrats. Baux ruraux : un magistrat, deux bailleurs et deux preneurs désignés. Prud’hommes en départage : quatre conseillers désignés et un juge départiteur. La cour d’assises d’appel réunit douze personnes, dont neuf jurés tirés au sort.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-02",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Une société de Lille, condamnée par trois juges consulaires, proteste : « Aucun magistrat professionnel ne m’a jugée. » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est normal devant un tribunal de commerce",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il aurait fallu appeler un juge départiteur",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En Alsace-Moselle non plus, aucun magistrat professionnel n’aurait siégé",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La décision est irrégulière, car l’échevinage est obligatoire partout",
+          "correcte": false
+        }
+      ],
+      "explication": "Le tribunal de commerce ne compte que des commerçants élus. L’Alsace-Moselle fait exception : un magistrat professionnel y préside. Le départage n’existe qu’au conseil de prud’hommes.",
+      "page": 35
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-03",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Deux amis de 15 et 17 ans commettent ensemble un crime. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le plus jeune relève du tribunal pour enfants",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le plus âgé relève de la cour criminelle départementale",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le plus âgé relève de la cour d’assises des mineurs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Tous deux relèvent de la même juridiction, car ils ont agi ensemble",
+          "correcte": false
+        }
+      ],
+      "explication": "Le seuil est fixé à 16 ans. La cour criminelle départementale ne juge que des majeurs.",
+      "page": 40
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-04",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Dans un devoir, un étudiant cite « TC, 8 février 1873 » et parle d’une décision « du tribunal de commerce ». Quelles corrections apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il s’agit du tribunal correctionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il s’agit bien du tribunal de commerce",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il s’agit du Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il s’agit de l’arrêt Blanco",
+          "correcte": true
+        }
+      ],
+      "explication": "Le sigle « TC » désigne deux juridictions : tout dépend du contexte. Un tribunal de commerce ne se prononce pas sur la responsabilité de l’État.",
+      "page": 24
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-05",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Sans réciter les chiffres exacts, quelles comparaisons sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il y a plus de tribunaux administratifs que de tribunaux judiciaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il y a moins de cours administratives d’appel que de cours d’appel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il y a autant de tribunaux de commerce que de conseils de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il y a plus de conseils de prud’hommes que de tribunaux judiciaires",
+          "correcte": true
+        }
+      ],
+      "explication": "210 conseils de prud’hommes, 164 tribunaux judiciaires, 134 tribunaux de commerce, 42 tribunaux administratifs, 36 cours d’appel et 9 cours administratives d’appel.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-06",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "On apprend qu’un magistrat professionnel a siégé au conseil de prud’hommes pour trancher une affaire. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les conseillers s’étaient partagés à égalité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Ce magistrat vient du tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil de prud’hommes est toujours présidé par un magistrat",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’affaire portait sur une grève",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est le juge départiteur. En temps normal, la présidence alterne entre employeurs et salariés. Un conflit collectif irait devant le tribunal judiciaire.",
+      "page": 36
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-07",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelles juridictions peuvent rendre une décision sans qu’aucun magistrat professionnel n’y ait siégé ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le conseil de prud’hommes, hors départage",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le pôle social",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de commerce, hors Alsace-Moselle",
+          "correcte": true
+        }
+      ],
+      "explication": "Le pôle social et le tribunal paritaire des baux ruraux sont toujours présidés par un magistrat du tribunal judiciaire.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-08",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un majeur risque 20 ans pour un crime. Il demande si des citoyens participeront à son jugement. Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Oui, s’il fait appel",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Oui, dès le premier ressort",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Non, en premier ressort",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Non, même en appel",
+          "correcte": false
+        }
+      ],
+      "explication": "Premier ressort : cour criminelle départementale, 5 magistrats sans jury. Appel : cour d’assises, avec 9 jurés.",
+      "page": 39
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-09",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Le même homme est poursuivi pour un excès de vitesse, un vol et un meurtre puni de trente ans. Chaque affaire est jugée séparément. Quelles associations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le meurtre : la cour d’assises",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’excès de vitesse : le tribunal de police",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le meurtre : la cour criminelle départementale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le vol : le tribunal correctionnel",
+          "correcte": true
+        }
+      ],
+      "explication": "Contravention, délit, crime. La cour criminelle départementale s’arrête aux crimes punis de 20 ans.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-10",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Chaque décision suit son propre chemin d’appel. Quelles associations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Cour criminelle départementale : cour d’assises",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Tribunal correctionnel : cour d’assises",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Tribunal administratif : cour administrative d’appel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Tribunal de commerce : cour d’appel",
+          "correcte": true
+        }
+      ],
+      "explication": "L’appel d’un jugement correctionnel va devant la chambre des appels correctionnels de la cour d’appel.",
+      "page": 41
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-11",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Élu ou désigné, quatre ans ou six ans : quelles affirmations sont fausses ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les membres du Tribunal des conflits sont élus pour trois ans",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les conseillers prud’homaux sont élus pour quatre ans",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les assesseurs des baux ruraux sont désignés pour six ans",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les juges consulaires sont bénévoles",
+          "correcte": false
+        }
+      ],
+      "explication": "Il fallait cocher l’erreur. Les conseillers prud’homaux siègent bien quatre ans, mais ils sont désignés, et non plus élus.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-difficile-12",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "probleme",
+      "question": "Un locataire saisit le « tribunal de proximité » de sa ville. Il pense avoir affaire à une juridiction indépendante du tribunal judiciaire. Que faut-il lui expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est une juridiction paritaire, composée de bailleurs et de locataires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est une juridiction dont les juges sont élus par les habitants",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "C’est une chambre du tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "C’est l’ancien tribunal d’instance, qui a seulement changé de nom",
+          "correcte": false
+        }
+      ],
+      "explication": "Le tribunal d’instance était une juridiction à part entière. Le tribunal de proximité dépend du tribunal judiciaire, avec ses magistrats et son greffe.",
+      "page": 34
+    }
+  ]
+}

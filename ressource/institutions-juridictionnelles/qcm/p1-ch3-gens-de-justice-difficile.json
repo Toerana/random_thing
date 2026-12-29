@@ -1,0 +1,380 @@
+{
+  "id": "inst-p1-ch3-gens-de-justice-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch3-gens-de-justice",
+    "nom": "Les gens de justice",
+    "chapitre": "Partie I, chapitre 3"
+  },
+  "titre": "QCM difficile : Les gens de justice",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-01",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Le jour de son entrée à l’ENM, un lauréat du premier concours se présente comme « magistrat ». Quelles corrections apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il ne sera magistrat qu’après un décret du président de la République",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le CSM donnera un avis avant sa nomination",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il est auditeur de justice, pour 31 mois",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il est déjà magistrat, mais seulement au parquet",
+          "correcte": false
+        }
+      ],
+      "explication": "La nomination intervient à la fin de la formation, par décret du président de la République, après avis du CSM.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-02",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "On réduit souvent le parquet à son rôle pénal. Dans quelles matières civiles intervient-il pourtant ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La rectification d’actes d’état civil erronés",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La contestation d’une nationalité",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La fixation des honoraires d’avocat",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La nullité d’un mariage contraire à l’ordre public",
+          "correcte": true
+        }
+      ],
+      "explication": "La contestation des honoraires relève du bâtonnier. Le parquet défend l’ordre public, au procès comme hors procès.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-03",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "« Le rapporteur public est le procureur du juge administratif », écrit un étudiant. Quelles critiques sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’expression était exacte jusqu’en 2009",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le rapporteur public poursuit seulement les agents publics",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il n’existe pas de parquet dans l’ordre administratif",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le rapporteur public est un membre de la juridiction",
+          "correcte": true
+        }
+      ],
+      "explication": "Son ancien nom, « commissaire du gouvernement », prêtait à confusion. Mais il n’a jamais représenté le Gouvernement ni exercé de poursuites.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-04",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Une formation de jugement réunit un magistrat professionnel, deux bailleurs et deux fermiers. Comment la qualifier ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Ni paritaire ni échevinée",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Échevinée, mais pas paritaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Paritaire, mais pas échevinée",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À la fois paritaire et échevinée",
+          "correcte": true
+        }
+      ],
+      "explication": "Deux camps à égalité : c’est la parité. Un juge professionnel siège avec des non-professionnels : c’est l’échevinage. Il s’agit du tribunal paritaire des baux ruraux.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-05",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Le conseil de l’ordre refuse d’inscrire une avocate au tableau. Son confrère lui explique que ce refus est un jugement, revêtu de l’autorité de la chose jugée. Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est faux : le refus est un acte administratif",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "C’est vrai : un ordre professionnel juge ses membres",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le raisonnement serait plus juste pour un bâtonnier qui tranche un litige d’honoraires",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "C’est vrai : tout organe élu par ses pairs est une juridiction",
+          "correcte": false
+        }
+      ],
+      "explication": "Le conseil de l’ordre administre le barreau. Seul le bâtonnier, quand il tranche un litige, exerce une vraie fonction juridictionnelle.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-06",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quels professionnels de la justice ne sont pas des officiers ministériels ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le greffier d’un tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’avocate inscrite à un barreau",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le commissaire de justice",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La notaire",
+          "correcte": false
+        }
+      ],
+      "explication": "L’avocat exerce une profession libérale, le greffier est fonctionnaire. Attention, les greffiers des tribunaux de commerce et les avocats aux Conseils sont, eux, des officiers ministériels.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-07",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Un premier créancier possède un acte notarié de prêt, un second une simple reconnaissance de dette signée. Le débiteur ne paie ni l’un ni l’autre. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’acte du premier fait foi",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le premier peut agir directement en exécution",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le second doit d’abord obtenir un jugement",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le second peut faire saisir les biens du débiteur sans passer par un juge",
+          "correcte": false
+        }
+      ],
+      "explication": "L’acte authentique a une double force, probante et exécutoire. Une simple signature entre particuliers n’offre pas les mêmes garanties.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-08",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Une avocate aux Conseils plaide devant un tribunal judiciaire. Le même jour, un avocat du barreau veut représenter son client devant la Cour de cassation. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le second le peut, si son client est d’accord",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La première en a le droit",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La première n’en a pas le droit : son monopole l’enferme devant les Conseils",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le second ne le peut pas, en principe",
+          "correcte": true
+        }
+      ],
+      "explication": "Le monopole protège les avocats aux Conseils sans les enfermer : ils peuvent plaider ailleurs. L’inverse n’est pas vrai pour les avocats du barreau.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-09",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Une notaire italienne veut s’installer en France. « Impossible, lui dit-on, un notaire exerce la puissance publique : il doit être français. » Que répond le droit de l’Union européenne ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Chaque État fixe librement la nationalité de ses officiers ministériels",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’argument est exact, car le notaire reçoit des actes authentiques",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le notaire ne participe pas directement à l’exercice de la puissance publique",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La profession est ouverte aux ressortissants des autres États membres",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est la solution de la CJUE du 24 mai 2011. Recevoir des actes authentiques ne suffit pas à justifier une condition de nationalité.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-10",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles professions n’ont pas été absorbées par la profession d’avocat ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Agréé près le tribunal de commerce",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Avocat aux Conseils",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Avoué près la cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Conseil juridique",
+          "correcte": false
+        }
+      ],
+      "explication": "Les avoués près les TGI et les agréés ont fusionné en 1971, les conseils juridiques en 1990 et les avoués près les cours d’appel en 2012.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-11",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles conditions du premier concours de la magistrature la réforme de 2023 a-t-elle fait disparaître ou assouplies ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’âge maximal de 31 ans",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La nationalité française",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’exigence d’un diplôme",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La limite de trois tentatives",
+          "correcte": true
+        }
+      ],
+      "explication": "Le nombre de tentatives n’est plus limité et l’âge maximal passe à 50 ans et 5 mois. Il faut toujours un diplôme de niveau bac + 4 au moins et la nationalité française.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-difficile-12",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Un avocat affirme : « Le greffier qui a signé cette décision du tribunal de commerce est un fonctionnaire, comme tous les greffiers. » Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est exact : tous les greffiers sont fonctionnaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est faux : aucun greffier n’est fonctionnaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "C’est faux pour le greffier d’un tribunal de commerce",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "C’est faux : tous les greffiers sont officiers ministériels",
+          "correcte": false
+        }
+      ],
+      "explication": "En principe, les greffiers sont fonctionnaires de l’État. Ceux des tribunaux de commerce font exception : ce sont des officiers publics et ministériels.",
+      "page": 29
+    }
+  ]
+}

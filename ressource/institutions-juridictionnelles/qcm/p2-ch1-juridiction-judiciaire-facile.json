@@ -1,0 +1,470 @@
+{
+  "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p2-ch1-juridiction-judiciaire",
+    "nom": "La juridiction judiciaire",
+    "chapitre": "Partie II, chapitre 1"
+  },
+  "titre": "QCM facile : La juridiction judiciaire",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 15,
+  "questions": [
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-01",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quelles juridictions ont fusionné pour former le tribunal judiciaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal d’instance",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de commerce",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de grande instance",
+          "correcte": true
+        }
+      ],
+      "explication": "La fusion date du 1er janvier 2020. Tribunaux de commerce et conseils de prud’hommes existent toujours.",
+      "page": 32
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-02",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "En matière civile, quel tribunal est en principe compétent sur le territoire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Celui du domicile du défendeur",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Celui du domicile du demandeur",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Celui du lieu de naissance du défendeur",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Celui que choisit le demandeur",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est au demandeur de se déplacer : il prend l’initiative du procès.",
+      "page": 33
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-03",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quel juge s’occupe des divorces et de l’autorité parentale ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge de la mise en état",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le juge des contentieux de la protection",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge aux affaires familiales",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le juge de l’exécution",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge de l’exécution s’occupe des saisies et le juge des contentieux de la protection, par exemple, des baux d’habitation.",
+      "page": 34
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-04",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Comment devient-on juge dans un tribunal de commerce ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Par arrêté du ministre de la Justice",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Par élection",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Par tirage au sort",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Par concours",
+          "correcte": false
+        }
+      ],
+      "explication": "Les juges consulaires sont des commerçants élus pour quatre ans. Ils sont bénévoles.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-05",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quels litiges relèvent du conseil de prud’hommes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les litiges individuels nés d’un contrat d’apprentissage",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les litiges avec la Sécurité sociale",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les litiges collectifs, comme une grève",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les litiges individuels nés d’un contrat de travail",
+          "correcte": true
+        }
+      ],
+      "explication": "Les litiges collectifs relèvent du tribunal judiciaire et la sécurité sociale de son pôle social.",
+      "page": 35
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-06",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Qui siège au tribunal paritaire des baux ruraux ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Des bailleurs",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un juge du tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Des preneurs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Des jurés tirés au sort",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge préside, entouré de deux bailleurs et de deux preneurs.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-07",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "À partir de quel montant demandé l’appel est-il ouvert en matière civile ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Au-dessus de 10 000 €",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Au-dessus de 50 000 €",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Au-dessus de 5 000 €",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Au-dessus de 1 000 €",
+          "correcte": false
+        }
+      ],
+      "explication": "Jusqu’à 5 000 €, le jugement est rendu en premier et dernier ressort. Le seuil de 10 000 € concerne l’avocat obligatoire.",
+      "page": 36
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-08",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Comment la cour d’appel statue-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "En fait seulement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sans entendre les parties",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En droit seulement",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "En fait et en droit",
+          "correcte": true
+        }
+      ],
+      "explication": "Elle rejuge l’affaire dans les limites de l’appel. Seule la Cour de cassation se limite au droit.",
+      "page": 37
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-09",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Pour quelles infractions l’instruction est-elle obligatoire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les délits",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les contraventions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Toutes les infractions",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les crimes",
+          "correcte": true
+        }
+      ],
+      "explication": "Elle est facultative pour les délits et exceptionnelle pour les contraventions.",
+      "page": 38
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-10",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Qui décide du placement en détention provisoire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge d’instruction",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le juge de l’application des peines",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge des libertés et de la détention",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le procureur de la République",
+          "correcte": false
+        }
+      ],
+      "explication": "Ce juge a été créé en 2000 pour séparer l’enquête de la décision de détenir.",
+      "page": 38
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-11",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quelle juridiction juge les délits ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La cour d’assises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal correctionnel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La cour criminelle départementale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de police",
+          "correcte": false
+        }
+      ],
+      "explication": "Vol, escroquerie et violences en sont des exemples. Le tribunal de police juge les contraventions.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-12",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Combien de jurés siègent à la cour d’assises en premier ressort ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "6",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "9",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "12",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Aucun",
+          "correcte": false
+        }
+      ],
+      "explication": "Ils siègent avec 3 magistrats. En appel, ils sont 9.",
+      "page": 39
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-13",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quel juge suit les condamnés et accorde les permissions de sortir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge d’instruction",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le juge de l’exécution",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge de l’application des peines",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le juge des libertés et de la détention",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge de l’exécution intervient en matière civile, pour les saisies et l’exécution des jugements.",
+      "page": 40
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-14",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Que juge la Cour de cassation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les faits et le droit",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le droit, et non les faits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La personnalité des parties",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les faits, et non le droit",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle tient les faits pour établis : elle n’est pas un troisième degré de juridiction.",
+      "page": 42
+    },
+    {
+      "id": "inst-p2-ch1-juridiction-judiciaire-qcm-facile-15",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Quelles missions la Cour de cassation exerce-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Juger les pourvois",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Déclarer une loi contraire à la Constitution",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Filtrer les questions prioritaires de constitutionnalité",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Rendre des avis",
+          "correcte": true
+        }
+      ],
+      "explication": "Le Conseil constitutionnel est seul juge de la constitutionnalité de la loi.",
+      "page": 43
+    }
+  ]
+}

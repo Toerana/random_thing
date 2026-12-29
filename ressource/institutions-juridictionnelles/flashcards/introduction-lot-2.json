@@ -1,0 +1,115 @@
+{
+  "id": "inst-introduction-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "introduction",
+    "nom": "Qu’est-ce que juger ?",
+    "chapitre": "Introduction générale"
+  },
+  "titre": "Flashcards, lot 2 : Qu’est-ce que juger ?",
+  "lot": 2,
+  "theme": "Le pouvoir de juger et l’indépendance",
+  "nombreCartes": 16,
+  "cartes": [
+    {
+      "id": "inst-introduction-flashcards-2-01",
+      "recto": "Pourquoi la Constitution de 1958 parle-t-elle d’« autorité judiciaire » ?",
+      "verso": "Ses auteurs redoutaient un « gouvernement des juges ». Le mot cantonne le juge, sans changer la nature de sa fonction.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-flashcards-2-02",
+      "recto": "Indépendance ou impartialité ?",
+      "verso": "Indépendance : n’être subordonné à personne, ne recevoir ni pression ni instruction. Impartialité : n’avoir ni préjugé ni parti pris à l’égard des parties.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-flashcards-2-03",
+      "recto": "Qu’est-ce qu’un arrêt de règlement ?",
+      "verso": "Une décision par laquelle un juge édicterait une règle générale. C’est interdit : sa décision ne vaut que pour le litige.",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-flashcards-2-04",
+      "recto": "Que risque le juge qui refuse de juger parce que la loi est obscure ou silencieuse ?",
+      "verso": "Il commet un déni de justice. Interpréter la loi est un devoir.",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-flashcards-2-05",
+      "recto": "Qui contrôle la loi par rapport à la Constitution, et par rapport aux traités ?",
+      "verso": "Constitution : le Conseil constitutionnel. Traités : les juges ordinaires, judiciaires (Jacques Vabre, 1975) et administratifs (Nicolo, 1989).",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-flashcards-2-06",
+      "recto": "Qu’est-ce qu’une loi de validation ?",
+      "verso": "Une loi qui régularise après coup un acte dont la légalité est contestée.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-flashcards-2-07",
+      "recto": "À quelles conditions une loi de validation est-elle admise ?",
+      "verso": "Un motif impérieux d’intérêt général, le respect des décisions passées en force de chose jugée, la non-rétroactivité des peines plus sévères et une portée strictement définie.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-flashcards-2-08",
+      "recto": "Amnistie ou grâce ?",
+      "verso": "Amnistie : votée par le Parlement, elle efface la condamnation. Grâce : accordée par le président de la République, elle dispense d’exécuter la peine, mais la condamnation demeure.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-flashcards-2-09",
+      "recto": "Qu’est-ce qu’un acte de gouvernement ?",
+      "verso": "Un acte qui échappe à tout juge en raison de sa teneur politique : actes diplomatiques, promulgation d’une loi, nomination de ministres.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-flashcards-2-10",
+      "recto": "Référé-suspension ou référé-liberté ?",
+      "verso": "Suspension : urgence et doute sérieux sur la légalité de la décision. Liberté : urgence et atteinte grave et manifestement illégale à une liberté fondamentale.",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-flashcards-2-11",
+      "recto": "Que signifie l’inamovibilité, et qui protège-t-elle ?",
+      "verso": "Le magistrat ne peut pas recevoir une nouvelle affectation sans son accord, même en avancement. Elle protège le siège, pas le parquet.",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-flashcards-2-12",
+      "recto": "Quelles instructions le garde des Sceaux peut-il donner au parquet ?",
+      "verso": "Des instructions générales de politique pénale seulement, jamais dans une affaire individuelle (loi du 25 juillet 2013).",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-flashcards-2-13",
+      "recto": "Quel est le rôle du CSM dans la nomination des magistrats ?",
+      "verso": "Siège : avis conforme, ou proposition pour les plus hauts postes. Parquet : avis simple.",
+      "page": 12
+    },
+    {
+      "id": "inst-introduction-flashcards-2-14",
+      "recto": "Quel est le rôle du CSM en matière disciplinaire ?",
+      "verso": "Siège : il décide lui-même, comme une juridiction. Parquet : il donne un avis, puis le ministre décide.",
+      "page": 12
+    },
+    {
+      "id": "inst-introduction-flashcards-2-15",
+      "recto": "Que retient l’arrêt Medvedyev (2010) à propos du parquet ?",
+      "verso": "Le magistrat qui contrôle une détention doit être indépendant de l’exécutif et des parties, ce qui exclut celui qui peut ensuite poursuivre l’intéressé.",
+      "page": 12
+    },
+    {
+      "id": "inst-introduction-flashcards-2-16",
+      "recto": "Sur quoi repose l’indépendance du juge administratif ?",
+      "verso": "Sur un principe fondamental reconnu par les lois de la République (Conseil constitutionnel, 22 juillet 1980), et non sur l’article 64 de la Constitution.",
+      "page": 13
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "inst-fiche-2-dates-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-2-dates",
+    "nom": "Les dates à connaître",
+    "chapitre": "Annexes, fiche 2"
+  },
+  "titre": "Flashcards, lot 2 : Les dates à connaître",
+  "lot": 2,
+  "theme": "De 1993 à 2023",
+  "nombreCartes": 12,
+  "cartes": [
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-01",
+      "recto": "Quand le Conseil supérieur de la magistrature a-t-il été réformé ?",
+      "verso": "En 1993 et en 2008.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-02",
+      "recto": "Que crée la loi du 15 juin 2000 ?",
+      "verso": "Le juge des libertés et de la détention et l’appel en matière criminelle.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-03",
+      "recto": "Quand a eu lieu la réforme de la carte judiciaire menée par Rachida Dati ?",
+      "verso": "En 2007-2011.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-04",
+      "recto": "Depuis quand le garde des Sceaux ne peut-il plus donner d’instructions individuelles au parquet ?",
+      "verso": "Depuis la loi du 25 juillet 2013.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-05",
+      "recto": "Depuis quand le ministre ne préside-t-il plus le Tribunal des conflits ?",
+      "verso": "Depuis la loi du 16 février 2015.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-06",
+      "recto": "Quelle loi supprime les tribunaux des affaires de sécurité sociale (TASS) ?",
+      "verso": "La loi « Justice du XXIe siècle » du 18 novembre 2016.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-07",
+      "recto": "Quand les tribunaux judiciaires sont-ils nés, et de quelle loi ?",
+      "verso": "Le 1er janvier 2020, en application de la loi du 23 mars 2019.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-08",
+      "recto": "Quand les commissaires de justice apparaissent-ils ?",
+      "verso": "Le 1er juillet 2022.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-09",
+      "recto": "Quand les cours criminelles départementales sont-elles généralisées ?",
+      "verso": "Le 1er janvier 2023.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-10",
+      "recto": "Que prévoit la loi du 20 novembre 2023 ?",
+      "verso": "La programmation des moyens de la justice et la réforme du recrutement des magistrats.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-11",
+      "recto": "Que change la révision de 2008 pour la présidence du CSM ?",
+      "verso": "Le chef de l’État ne le préside plus.",
+      "page": 12
+    },
+    {
+      "id": "inst-fiche-2-dates-flashcards-2-12",
+      "recto": "Quand la suppression des TASS, votée en 2016, prend-elle effet ?",
+      "verso": "Au 1er janvier 2019, au profit du pôle social.",
+      "page": 34
+    }
+  ]
+}

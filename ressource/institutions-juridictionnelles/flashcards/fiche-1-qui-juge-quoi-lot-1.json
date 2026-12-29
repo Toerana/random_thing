@@ -1,0 +1,115 @@
+{
+  "id": "inst-fiche-1-qui-juge-quoi-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-1-qui-juge-quoi",
+    "nom": "Qui juge quoi ?",
+    "chapitre": "Annexes, fiche 1"
+  },
+  "titre": "Flashcards, lot 1 : Qui juge quoi ?",
+  "lot": 1,
+  "theme": "Quelle juridiction pour quel litige ?",
+  "nombreCartes": 16,
+  "cartes": [
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-01",
+      "recto": "Un litige civil qu’aucun texte n’attribue à une autre juridiction : qui juge ?",
+      "verso": "Le tribunal judiciaire (164 en France), juridiction de droit commun.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-02",
+      "recto": "Un petit litige du quotidien, loin du siège du tribunal judiciaire : qui juge ?",
+      "verso": "Le tribunal de proximité (124), qui est une chambre du tribunal judiciaire.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-03",
+      "recto": "Un refus de prestation de sécurité sociale : qui juge ?",
+      "verso": "Le pôle social du tribunal judiciaire.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-04",
+      "recto": "Un litige entre deux sociétés commerciales : qui juge ?",
+      "verso": "Le tribunal de commerce (134).",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-05",
+      "recto": "Un salarié conteste son licenciement : qui juge ?",
+      "verso": "Le conseil de prud’hommes (210).",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-06",
+      "recto": "Un propriétaire de terres et son fermier s’opposent sur le bail : qui juge ?",
+      "verso": "Le tribunal paritaire des baux ruraux.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-07",
+      "recto": "Une contravention : qui juge ?",
+      "verso": "Le tribunal de police.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-08",
+      "recto": "Un vol ou une escroquerie : qui juge ?",
+      "verso": "Le tribunal correctionnel.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-09",
+      "recto": "Un crime puni de 15 à 20 ans, commis par un majeur : qui juge ?",
+      "verso": "La cour criminelle départementale.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-10",
+      "recto": "Un crime puni de plus de 20 ans : qui juge ?",
+      "verso": "La cour d’assises.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-11",
+      "recto": "Un crime commis par un mineur de moins de 16 ans : qui juge ?",
+      "verso": "Le tribunal pour enfants.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-12",
+      "recto": "L’appel d’un jugement du tribunal judiciaire : qui juge ?",
+      "verso": "La cour d’appel (36).",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-13",
+      "recto": "Un pourvoi contre un arrêt de cour d’appel : qui juge ?",
+      "verso": "La Cour de cassation.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-14",
+      "recto": "Un recours contre une décision de l’administration, en premier ressort : qui juge ?",
+      "verso": "Le tribunal administratif (42), juge de droit commun.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-15",
+      "recto": "L’appel d’un jugement de tribunal administratif : qui juge ?",
+      "verso": "La cour administrative d’appel (9).",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-1-16",
+      "recto": "Un désaccord sur l’ordre compétent : qui tranche ?",
+      "verso": "Le Tribunal des conflits.",
+      "page": 48
+    }
+  ]
+}

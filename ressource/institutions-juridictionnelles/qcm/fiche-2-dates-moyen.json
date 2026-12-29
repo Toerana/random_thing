@@ -1,0 +1,320 @@
+{
+  "id": "inst-fiche-2-dates-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-2-dates",
+    "nom": "Les dates à connaître",
+    "chapitre": "Annexes, fiche 2"
+  },
+  "titre": "QCM moyen : Les dates à connaître",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-01",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 1998, un homme est condamné par une cour d’assises. Il veut que les faits soient rejugés. Quelles affirmations sont exactes à cette date ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il peut faire appel devant la cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il peut faire appel devant une autre cour d’assises",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il peut seulement former un pourvoi en cassation",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il ne peut pas faire appel",
+          "correcte": true
+        }
+      ],
+      "explication": "L’appel criminel n’existe que depuis la loi du 15 juin 2000. On considérait que la décision du jury, donc du peuple, ne pouvait pas être rejugée.",
+      "page": 39
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-02",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 2010, un salarié conteste un refus de la Sécurité sociale. Quelle juridiction saisit-il à cette date ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal des affaires de sécurité sociale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le pôle social du tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        }
+      ],
+      "explication": "Les TASS n’ont été supprimés que par la loi du 18 novembre 2016, effective en 2019. Le tribunal judiciaire n’existe que depuis 2020.",
+      "page": 34
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-03",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 2018, un locataire et son bailleur se disputent pour une petite somme. Quelle juridiction du quotidien est compétente à cette date ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La chambre de proximité du tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal d’instance",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de district",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": false
+        }
+      ],
+      "explication": "Le tribunal d’instance, créé en 1958, a vécu jusqu’à la fin de 2019. Le tribunal de district est celui de 1790.",
+      "page": 17
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-04",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 2012, le ministre de la Justice ordonne à un procureur de poursuivre une personne précise. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "En 2014, une telle instruction serait illégale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La pratique est interdite depuis la Constitution de 1958",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La loi qui interdit ces instructions n’existe pas encore",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La pratique est encore autorisée aujourd’hui",
+          "correcte": false
+        }
+      ],
+      "explication": "La loi du 25 juillet 2013 met fin aux instructions dans les affaires individuelles. Seules les instructions générales demeurent.",
+      "page": 11
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-05",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 1960, une habitante attaque une décision du préfet et perd en première instance. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle avait saisi un conseil de préfecture",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle ne peut pas saisir une cour administrative d’appel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle peut saisir le Tribunal des conflits en appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle avait saisi un tribunal administratif",
+          "correcte": true
+        }
+      ],
+      "explication": "Les tribunaux administratifs existent depuis 1953, mais les cours administratives d’appel seulement depuis la loi du 31 décembre 1987.",
+      "page": 45
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-06",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 2014, les membres du Tribunal des conflits se partagent à égalité. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le ministre a perdu ce rôle en 1872",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le garde des Sceaux peut encore venir présider",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le ministre perd tout rôle au Tribunal l’année suivante",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Un président élu parmi les membres dirige déjà le Tribunal",
+          "correcte": false
+        }
+      ],
+      "explication": "Depuis 1872, le ministre ne siégeait plus qu’en cas de partage. La loi du 16 février 2015 supprime cette présidence.",
+      "page": 25
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-07",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles institutions existaient déjà en 1900 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil d’État",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le Tribunal des conflits",
+          "correcte": true
+        }
+      ],
+      "explication": "Conseil d’État : 1799. Prud’hommes : rétablis en 1806. Tribunal des conflits : 1848, puis 1872. Les tribunaux administratifs datent de 1953.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-08",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Qu’apporte l’année 1958 à la justice française ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une ordonnance sur le statut de la magistrature",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les tribunaux de grande instance et d’instance",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les cours administratives d’appel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les articles 64 et 65 de la Constitution",
+          "correcte": true
+        }
+      ],
+      "explication": "L’ordonnance du 22 décembre 1958 porte statut des magistrats. Les cours administratives d’appel datent de 1987.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-09",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Que se passe-t-il le 24 mai 1872 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Tribunal des conflits renaît",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil d’État reçoit la justice déléguée",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La théorie du ministre-juge disparaît",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les tribunaux administratifs sont créés",
+          "correcte": false
+        }
+      ],
+      "explication": "La même loi concerne les deux institutions. La théorie du ministre-juge ne disparaît qu’avec l’arrêt Cadot, en 1889.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-2-dates-qcm-moyen-10",
+      "notionId": "fiche-2-dates",
+      "format": "connaissance",
+      "question": "Quelles dates marquent un recul de l’influence de l’exécutif sur la justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "2020, pour la création des tribunaux judiciaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "2008, pour la présidence du CSM",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "2015, pour la présidence du Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "2013, pour les instructions au parquet",
+          "correcte": true
+        }
+      ],
+      "explication": "Le chef de l’État ne préside plus le CSM, le ministre ne donne plus d’instructions individuelles et ne préside plus le Tribunal des conflits. La réforme de 2020 porte sur la carte judiciaire.",
+      "page": 49
+    }
+  ]
+}

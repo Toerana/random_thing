@@ -1,0 +1,91 @@
+{
+  "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch2-ordres-juridictionnels",
+    "nom": "Les ordres juridictionnels",
+    "chapitre": "Partie I, chapitre 2"
+  },
+  "titre": "Flashcards, lot 2 : Les ordres juridictionnels",
+  "lot": 2,
+  "theme": "Blocs de compétences et Tribunal des conflits",
+  "nombreCartes": 12,
+  "cartes": [
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-01",
+      "recto": "Quels indices orientent vers le juge administratif ?",
+      "verso": "Une personne publique est en cause (organique), elle exerce des prérogatives de puissance publique (matériel), dans un but d’intérêt général (finaliste).",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-02",
+      "recto": "Qu’est-ce qu’un bloc de compétences ?",
+      "verso": "Un contentieux attribué en entier à un seul juge, par simplicité.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-03",
+      "recto": "Qui juge un accident causé par un véhicule de l’administration ?",
+      "verso": "Toujours le juge judiciaire (loi du 31 décembre 1957).",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-04",
+      "recto": "Qu’est-ce que la voie de fait, et qui en juge ?",
+      "verso": "L’administration porte une atteinte grave et irrégulière à la liberté individuelle ou éteint un droit de propriété. Le juge judiciaire est compétent.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-05",
+      "recto": "Contrat entre deux entreprises ou marché public de l’État : quel juge ?",
+      "verso": "Contrat entre entreprises : le juge judiciaire. Marché public : le juge administratif.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-06",
+      "recto": "Que change la loi du 24 mai 1872 pour le Tribunal des conflits ?",
+      "verso": "Il renaît et devient une véritable juridiction. Le ministre ne siège plus qu’en cas de partage des voix.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-07",
+      "recto": "Que change la loi du 16 février 2015 pour le Tribunal des conflits ?",
+      "verso": "Le ministre de la Justice ne le préside plus. Le président est élu parmi les membres, en alternance entre les deux ordres.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-08",
+      "recto": "Comment se compose la formation ordinaire du Tribunal des conflits ?",
+      "verso": "Huit membres, quatre de chaque ordre, élus par leurs pairs pour trois ans et rééligibles deux fois.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-09",
+      "recto": "Quand le Tribunal des conflits siège-t-il à douze ?",
+      "verso": "Pour les affaires délicates ou en cas de partage des voix : c’est la formation élargie.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-10",
+      "recto": "Qu’est-ce qu’un conflit positif ?",
+      "verso": "Les deux ordres veulent juger. Le préfet adresse un déclinatoire de compétence, puis élève le conflit si le juge refuse de se dessaisir.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-11",
+      "recto": "Qu’est-ce qu’un conflit négatif ?",
+      "verso": "Aucun ordre ne veut juger. Le second juge doit saisir le Tribunal des conflits ; à défaut, le justiciable le saisit lui-même.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-flashcards-2-12",
+      "recto": "Le Tribunal des conflits juge-t-il le fond de l’affaire ?",
+      "verso": "Non, il désigne l’ordre compétent. Il répare toutefois le préjudice né de la durée totale des procédures engagées devant les deux ordres.",
+      "page": 26
+    }
+  ]
+}

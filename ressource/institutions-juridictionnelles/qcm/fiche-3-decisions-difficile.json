@@ -1,0 +1,320 @@
+{
+  "id": "inst-fiche-3-decisions-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-3-decisions",
+    "nom": "Les décisions à connaître",
+    "chapitre": "Annexes, fiche 3"
+  },
+  "titre": "QCM difficile : Les décisions à connaître",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-01",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "« En 1987, le Conseil constitutionnel a donné valeur constitutionnelle à la loi des 16 et 24 août 1790 », affirme un candidat. Quelles corrections apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La loi de 1790 n’a pas, en elle-même, valeur constitutionnelle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La décision réserve au juge administratif l’annulation des actes de puissance publique",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La décision date de 1980, et non de 1987",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est un principe fondamental reconnu par les lois de la République qui a cette valeur",
+          "correcte": true
+        }
+      ],
+      "explication": "La nuance est classique : le Conseil constitutionnel s’appuie sur la « conception française de la séparation des pouvoirs », pas sur la loi de 1790 elle-même.",
+      "page": 24
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-02",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Le Conseil constitutionnel vient de valider une loi rétroactive. Un avocat renonce alors à saisir la CEDH, « puisque la question est tranchée ». Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il a raison, car la CEDH ne contrôle pas les lois rétroactives",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il a tort, comme le montre l’affaire Zielinski",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les deux juridictions n’appliquent pas le même texte",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il a raison, car la CEDH est liée par le Conseil constitutionnel",
+          "correcte": false
+        }
+      ],
+      "explication": "Dans l’affaire Zielinski, la loi avait été validée par le Conseil constitutionnel, et la France a pourtant été condamnée au nom de l’article 6 de la Convention.",
+      "page": 10
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-03",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "« Dans l’arrêt Medvedyev, la CEDH a jugé que le juge d’instruction français n’était pas indépendant », lit-on dans des notes de cours. Quelles corrections apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt porte sur la durée du procès, pas sur l’indépendance",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est le juge des libertés et de la détention qui est visé",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Selon l’arrêt, un juge d’instruction peut être qualifié de juge au sens de la Convention",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "C’est le parquet qui est visé",
+          "correcte": true
+        }
+      ],
+      "explication": "L’erreur est fréquente. On reproche au juge d’instruction de cumuler enquête et décision, mais ce n’est pas l’objet de cet arrêt.",
+      "page": 12
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-04",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Dans un exposé, une étudiante cite la décision du 9 novembre 2016 comme « l’affaire de la crèche installée dans un tribunal ». Quelles remarques sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les affaires jugées concernaient des collectivités territoriales",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La décision interdit toute crèche dans un bâtiment public",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La décision vient du Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le raisonnement ne peut pas être étendu à d’autres bâtiments publics",
+          "correcte": false
+        }
+      ],
+      "explication": "Il s’agissait d’une mairie et d’un conseil départemental. On peut s’en inspirer pour un palais de justice, à condition de ne pas inventer les faits.",
+      "page": 17
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-05",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions n’ont pas été rendues par la CEDH ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Zielinski, en 1999",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La décision sur la faute lourde, en 2001",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La décision sur les crèches de Noël, en 2016",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Commission contre Pologne, en 2019",
+          "correcte": true
+        }
+      ],
+      "explication": "L’arrêt contre la Pologne vient de la CJUE, l’arrêt sur la faute lourde de l’assemblée plénière de la Cour de cassation, la décision sur les crèches du Conseil d’État.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-06",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Au nom de la publicité des débats, un accusé conteste le huis clos obtenu par la victime d’un viol. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le huis clos protège la vie privée des victimes et les encourage à dénoncer les faits",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La publicité du procès pénal a bien valeur constitutionnelle",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le Conseil constitutionnel a validé ce type de huis clos en 2017",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’accord de l’accusé est nécessaire au huis clos",
+          "correcte": false
+        }
+      ],
+      "explication": "L’accusé part d’un principe exact, mais ce principe a des limites. Pour les faits les plus graves, la demande d’une seule victime partie civile suffit.",
+      "page": 18
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-07",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions sont antérieures à la Constitution de 1958 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Blanco",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La décision sur l’indépendance de la juridiction administrative",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt des « semoules »",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Cadot",
+          "correcte": true
+        }
+      ],
+      "explication": "Blanco date de 1873 et Cadot de 1889. L’arrêt des « semoules » est de 1968 et la décision du Conseil constitutionnel de 1980.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-08",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Un justiciable se plaint d’un procès de quatre ans, dans une affaire très complexe qu’il a lui-même retardée. Il cite l’arrêt Suty et exige une condamnation automatique de l’État. Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il a tort : le délai raisonnable ne vaut que devant le juge administratif",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La complexité de l’affaire et son propre comportement comptent aussi",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt Suty tient à l’enjeu exceptionnel pour un malade",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il a raison : au-delà de trois ans, tout délai est déraisonnable",
+          "correcte": false
+        }
+      ],
+      "explication": "La CEDH raisonne par faisceau d’indices : complexité, comportement du demandeur, comportement des autorités, enjeu. Rien n’est automatique.",
+      "page": 20
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-09",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Deux décisions parlent d’indépendance ou d’annulation à propos du juge administratif. Comment ne pas les confondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "1980 : l’indépendance de la juridiction administrative",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "1980 : la création des cours administratives d’appel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "1987 : la fin du ministre-juge",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "1987 : la compétence réservée au juge administratif pour annuler les actes de puissance publique",
+          "correcte": true
+        }
+      ],
+      "explication": "Les deux décisions viennent du Conseil constitutionnel et s’appuient sur un PFRLR. Celle de 1980 protège le juge, celle de 1987 protège sa compétence.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-qcm-difficile-10",
+      "notionId": "fiche-3-decisions",
+      "format": "probleme",
+      "question": "Un plaideur perd son procès, puis la Cour de cassation lui donne raison. Il invoque l’arrêt du 23 février 2001 pour faire condamner l’État. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt de 2001 rend l’État responsable de toute décision cassée",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une interprétation différente du droit n’est pas, en principe, une faute lourde",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt de 2001 ne vise que les fautes des greffiers",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt de 2001 supprime l’exigence d’une faute lourde",
+          "correcte": false
+        }
+      ],
+      "explication": "L’arrêt élargit la définition de la faute lourde, mais ne la fait pas disparaître. Une cassation est le fonctionnement normal des voies de recours.",
+      "page": 21
+    }
+  ]
+}

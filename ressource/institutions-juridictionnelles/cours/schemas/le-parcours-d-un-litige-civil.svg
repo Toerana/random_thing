@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9072 2656" role="img" aria-label="Le parcours d’un litige civil"><path class="fa1 sa" stroke-width="15" d="M146 930h1355c36 0 66 36 66 66v664c0 36-30 66-66 66h-1355c-36 0-66-36-66-66v-664c0-37 30-66 66-66z"/>
+<path class="fa2 sa" stroke-width="15" d="M4023 346h1460c37 0 67 36 67 66v611c0 36-30 66-67 66h-1460c-37 0-66-37-66-66v-611c0-37 29-66 66-66z"/>
+<path class="ft sa" stroke-width="20" d="M1567 1142l2290-411"/>
+<path class="fa" d="M3930 717l-76 55-13-80z"/>
+<path class="fa sa" stroke-width="15" d="M6386 930h1142c36 0 66 36 66 66v664c0 36-30 66-66 66h-1142c-37 0-66-36-66-66v-664c0-37 29-66 66-66z"/>
+<path class="sa" stroke-width="20" d="M80 80M1567 1514l504 265h3319"/>
+<path class="ft sa" stroke-width="20" d="M5390 1779l845-244"/>
+<path class="fa" d="M6306 1514l-69 62-22-78z"/>
+<path class="ft sa" stroke-width="20" d="M5550 823l687 290"/>
+<path class="fa" d="M6306 1142l-93 5 32-75z"/>
+<path class="ft sv" stroke-width="17" d="M7594 1116l359-575"/>
+<path class="fv" d="M7992 478l-10 93-68-44z"/>
+<path class="ft sr" stroke-width="17" d="M7594 1328h324"/>
+<path class="fr" d="M7992 1328l-83 40v-80z"/>
+<path class="ft sr" stroke-width="17" d="M7594 1540l343 296"/>
+<path class="fr" d="M7992 1885l-90-23 53-61z"/>
+<path class="sr" stroke-width="16" stroke-dasharray="53 40" d="M80 80M8417 2324v252h-3664v-1460"/>
+<path class="ft sr" stroke-width="16" d="M4753 1275v-85"/>
+<path class="fr" d="M4753 1116l40 83h-80z"/>
+<text class="ft gras" x="823" y="1280" font-size="166" text-anchor="middle">Jugement</text>
+<text class="ft" x="823" y="1493" font-size="156" text-anchor="middle">TJ, TC, CPH</text>
+<text class="ft gras" x="2815" y="611" font-size="136" text-anchor="middle">demande de plus de 5 000 €</text>
+<text class="ft gras" x="2815" y="2071" font-size="136" text-anchor="middle">demande jusqu’à 5 000 €</text>
+<text class="ft gras" x="4753" y="669" font-size="166" text-anchor="middle">Cour d’appel</text>
+<text class="ft" x="4753" y="882" font-size="156" text-anchor="middle">fait et droit</text>
+<text class="fd" x="2815" y="2257" font-size="128" text-anchor="middle">premier et dernier ressort : pas d’appel</text>
+<text class="fn gras" x="6957" y="1179" font-size="160" text-anchor="middle">Cour de</text>
+<text class="fn gras" x="6957" y="1384" font-size="160" text-anchor="middle">cassation</text>
+<text class="fn" x="6957" y="1588" font-size="148" text-anchor="middle">droit seul</text>
+<text class="fd" x="6229" y="823" font-size="130" text-anchor="middle">pourvoi</text>
+<text class="fd" x="5884" y="1965" font-size="130" text-anchor="middle">pourvoi</text>
+<text class="fv gras" x="8045" y="346" font-size="152">Rejet</text>
+<text class="fd" x="8045" y="518" font-size="128">l’affaire est finie</text>
+<text class="fr gras" x="8045" y="1248" font-size="152">Cassation</text>
+<text class="ft" x="8045" y="1421" font-size="132">sans renvoi</text>
+<text class="fr gras" x="8045" y="1912" font-size="152">Cassation</text>
+<text class="ft" x="8045" y="2085" font-size="132">avec renvoi</text>
+<text class="fd" x="8045" y="2244" font-size="124">(9 fois sur 10)</text>
+<text class="fr" x="6452" y="2509" font-size="130" text-anchor="middle">renvoi devant une autre cour d’appel</text></svg>

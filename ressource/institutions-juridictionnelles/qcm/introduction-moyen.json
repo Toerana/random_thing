@@ -1,0 +1,380 @@
+{
+  "id": "inst-introduction-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "introduction",
+    "nom": "Qu’est-ce que juger ?",
+    "chapitre": "Introduction générale"
+  },
+  "titre": "QCM moyen : Qu’est-ce que juger ?",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-introduction-qcm-moyen-01",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Une caisse refuse une allocation à Mme Roux. Elle conteste ce refus devant un tribunal. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal exerce une fonction juridictionnelle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La caisse a tranché un litige en tant que tiers",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En refusant l’allocation, la caisse n’a pas agi comme une juridiction",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le jugement du tribunal aura l’autorité de la chose jugée",
+          "correcte": true
+        }
+      ],
+      "explication": "La caisse constate une situation et applique une règle : c’est administrer. Le tribunal tranche une contestation entre deux parties : c’est juger.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-02",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Deux sociétés ont prévu dans leur contrat de confier leurs litiges à un arbitre. L’arbitre condamne l’une d’elles, qui refuse de payer. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La sentence a force exécutoire dès qu’elle est rendue",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La société gagnante doit obtenir l’exequatur pour faire exécuter la sentence",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La clause du contrat s’appelle une clause compromissoire",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’arbitre pouvait écarter les règles d’ordre public avec l’accord des parties",
+          "correcte": false
+        }
+      ],
+      "explication": "La sentence arbitrale n’a pas de force exécutoire par elle-même : il faut le contrôle du juge étatique. L’arbitrage ne permet pas d’écarter l’ordre public.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-03",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "M. Petit perd son procès contre sa voisine à propos d’une clôture. Un an plus tard, il l’assigne de nouveau, avec la même demande et le même fondement. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’obstacle serait le même s’il agissait contre un autre voisin",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sa demande se heurte à l’autorité de la chose jugée",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il peut recommencer devant un autre tribunal du même degré",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il peut recommencer, car une décision ne vaut qu’un an",
+          "correcte": false
+        }
+      ],
+      "explication": "Même chose, même cause, mêmes parties en la même qualité : la triple identité est réunie. Contre un autre voisin, les parties ne seraient plus les mêmes.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-04",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Une juge estime qu’une loi sur les loyers est injuste et l’écarte au nom de ses convictions. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle aurait pu écarter cette loi si celle-ci avait été contraire à un traité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle rend un arrêt de règlement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Son indépendance lui permet d’écarter une loi injuste",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle méconnaît la séparation des pouvoirs",
+          "correcte": true
+        }
+      ],
+      "explication": "Le juge ne peut pas écarter une loi parce qu’elle lui déplaît. Il peut en revanche contrôler sa conformité aux traités, ce qui revient à faire respecter la hiérarchie des normes.",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-05",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un tribunal écrit dans son jugement : « Désormais, tout bailleur de la ville devra accorder un mois de préavis supplémentaire. » Comment qualifier cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est un déni de justice",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est un arrêt de règlement, interdit au juge",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "C’est une interprétation normale de la loi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est un précédent obligatoire, reconnu en droit français",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge pose ici une règle générale pour l’avenir. Sa décision ne peut valoir que pour le litige. La règle du précédent obligatoire est anglo-saxonne.",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-06",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Des salariés réclament une prime en justice. En cours de procès, une loi rétroactive réduit cette prime pour alléger les dépenses publiques. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La CEDH peut y voir une atteinte au droit à un procès équitable",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La loi est à l’abri de toute critique si le Conseil constitutionnel l’a validée",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un simple intérêt financier ne suffit pas, en principe, à justifier une telle loi",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une loi rétroactive est toujours une loi de validation",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est la situation de l’arrêt Zielinski (1999) : le Conseil constitutionnel avait validé la loi, la CEDH a pourtant condamné la France, faute d’impérieux motif d’intérêt général.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-07",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Une préfecture interdit, sans motif sérieux, une manifestation prévue le lendemain. Que peuvent faire les organisateurs ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Rien, car l’interdiction est un acte de gouvernement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Rien, car le juge ne peut jamais donner d’ordre à l’administration",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Saisir le Conseil supérieur de la magistrature",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Saisir le juge administratif d’un référé-liberté",
+          "correcte": true
+        }
+      ],
+      "explication": "Il y a urgence et atteinte grave et manifestement illégale à une liberté fondamentale. Les référés font partie des exceptions à l’interdiction des injonctions.",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-08",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Le garde des Sceaux demande par écrit à un procureur de classer une affaire qui vise un élu. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le procureur doit obéir, car le parquet est hiérarchisé",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un juge du siège, lui, ne reçoit aucune instruction",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Cette instruction individuelle est interdite depuis 2013",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le ministre peut donner au parquet des instructions générales de politique pénale",
+          "correcte": true
+        }
+      ],
+      "explication": "La hiérarchie du parquet demeure, mais la loi du 25 juillet 2013 exclut toute instruction dans une affaire individuelle. Seul le siège est inamovible.",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-09",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur le Conseil supérieur de la magistrature sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Chacune de ses deux formations compte 15 membres",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il sanctionne lui-même les magistrats du siège",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il est présidé par le garde des Sceaux",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Huit personnalités siègent dans les deux formations",
+          "correcte": true
+        }
+      ],
+      "explication": "Chaque formation réunit sept magistrats et huit personnalités communes. En matière disciplinaire, il statue comme une juridiction pour le siège et donne un simple avis pour le parquet.",
+      "page": 12
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-10",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Sur quoi repose l’indépendance des magistrats administratifs ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un principe fondamental reconnu par les lois de la République",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le Conseil supérieur de la magistrature",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le Code de justice administrative",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’article 64 de la Constitution",
+          "correcte": false
+        }
+      ],
+      "explication": "L’article 64 et le CSM ne concernent que l’autorité judiciaire. Les magistrats administratifs ont leurs propres organes, présidés par le vice-président du Conseil d’État.",
+      "page": 13
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-11",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Quels traits de la justice actuelle viennent de l’héritage utilitariste ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les objectifs chiffrés",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’unification des juridictions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’abolition des privilèges de juridiction",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La recherche de délais plus courts",
+          "correcte": true
+        }
+      ],
+      "explication": "L’utilitarisme de Bentham mesure la justice à son efficacité. L’abolition des privilèges et l’unification des juridictions viennent du courant républicain.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-qcm-moyen-12",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un suspect est retenu plusieurs jours, sous le seul contrôle du procureur qui pourra ensuite le poursuivre. Que dirait la CEDH, d’après l’affaire Medvedyev ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le procureur suffit, puisqu’il est magistrat",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le procureur n’offre pas l’indépendance requise pour contrôler la détention",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un juge d’instruction pourrait, lui, être qualifié de juge au sens de la Convention",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Ni le procureur ni le juge d’instruction ne sont assez indépendants",
+          "correcte": false
+        }
+      ],
+      "explication": "Le contrôleur de la détention doit être indépendant de l’exécutif et des parties. L’arrêt vise le parquet, pas le juge d’instruction.",
+      "page": 12
+    }
+  ]
+}

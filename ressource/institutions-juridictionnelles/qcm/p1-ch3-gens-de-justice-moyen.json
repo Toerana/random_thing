@@ -1,0 +1,380 @@
+{
+  "id": "inst-p1-ch3-gens-de-justice-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch3-gens-de-justice",
+    "nom": "Les gens de justice",
+    "chapitre": "Partie I, chapitre 3"
+  },
+  "titre": "QCM moyen : Les gens de justice",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-01",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Julie, avocate de 45 ans, titulaire d’un master, a déjà échoué trois fois au premier concours de la magistrature. Que peut-elle faire en 2026 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Demander une intégration directe, sur simple dossier",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Rien, car elle a épuisé ses trois tentatives",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Se présenter au concours professionnel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Repasser le premier concours",
+          "correcte": true
+        }
+      ],
+      "explication": "Il n’y a plus de limite au nombre de tentatives, et l’âge maximal du premier concours est de 50 ans et 5 mois. L’accès sur titre a disparu.",
+      "page": 27
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-02",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "En plein procès pénal, le substitut du procureur tombe malade et une collègue le remplace. Le même jour, l’un des trois juges s’absente et un autre juge prend sa place. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le remplacement du substitut est régulier",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le remplacement du juge est irrégulier",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les deux remplacements sont réguliers",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les deux remplacements sont irréguliers",
+          "correcte": false
+        }
+      ],
+      "explication": "Le parquet est indivisible : ses membres sont interchangeables au cours d’une même affaire. Un juge du siège, lui, ne peut pas être remplacé en cours d’affaire.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-03",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Un homme déjà marié se remarie en France, sans avoir divorcé. Qui peut agir, au nom de l’ordre public, pour faire annuler cette union ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le procureur de la République",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Personne d’autre que les époux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le rapporteur public",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le bâtonnier",
+          "correcte": false
+        }
+      ],
+      "explication": "Le parquet a aussi une fonction civile : il peut demander la nullité d’un mariage, notamment en cas de polygamie.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-04",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Un client conteste le montant des honoraires de son avocate. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil de l’ordre rend un jugement sur la question",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le conseil régional de discipline fixe le montant dû",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le bâtonnier peut trancher ce litige",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "En tranchant ce litige, le bâtonnier exerce une fonction juridictionnelle",
+          "correcte": true
+        }
+      ],
+      "explication": "Le conseil de l’ordre administre le barreau : ses décisions sont des actes administratifs. Le conseil régional de discipline, lui, sanctionne les fautes.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-05",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Des parents veulent donner un appartement à leur fille par un simple écrit, signé entre eux. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un avocat peut donner à cet écrit la valeur d’un acte authentique",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Cette donation n’est pas valable sous cette forme",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La donation est valable, mais n’a pas force exécutoire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il faut un acte reçu par un notaire",
+          "correcte": true
+        }
+      ],
+      "explication": "La donation est un acte solennel : elle n’est valable que par acte authentique, comme le contrat de mariage ou le testament authentique.",
+      "page": 31
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-06",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Une habitante attaque l’État devant le tribunal administratif. À l’audience, le rapporteur public propose de lui donner raison. Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il commet une faute, car il représente l’État",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il est dans son rôle",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal est obligé de suivre sa proposition",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il aurait dû laisser la parole au procureur",
+          "correcte": false
+        }
+      ],
+      "explication": "Le rapporteur public expose une analyse juridique indépendante, qui peut être défavorable à l’administration. Il propose, la formation de jugement décide.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-07",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Une notaire part à la retraite et souhaite céder son office à une consœur. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le titre reste conféré par l’État",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle peut vendre son titre au plus offrant, sans contrôle",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle peut présenter la personne qui lui succédera, moyennant finance",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Son office n’a aucune valeur patrimoniale",
+          "correcte": false
+        }
+      ],
+      "explication": "On distingue le titre, qui n’est pas dans le commerce, et la finance : la possibilité de présenter un successeur donne à l’office une valeur patrimoniale.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-08",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles affirmations décrivent la profession d’avocat ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle est libérale et indépendante",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle concourt au service public de la justice",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle est un organe du service public de la justice",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle est tenue au secret professionnel",
+          "correcte": true
+        }
+      ],
+      "explication": "L’avocat participe à la justice sans en être un organe. Ses devoirs sont le conseil, l’information, la diligence et le secret professionnel.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-09",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles juridictions sont associées à la bonne caractéristique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal pour enfants : la parité",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal paritaire des baux ruraux : la parité et l’échevinage",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le pôle social : l’échevinage",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le conseil de prud’hommes : la parité",
+          "correcte": true
+        }
+      ],
+      "explication": "Le tribunal pour enfants pratique l’échevinage : un juge des enfants y siège avec deux assesseurs. Il n’y a pas deux camps à représenter.",
+      "page": 29
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-10",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Comment devient-on membre du Conseil d’État ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "En service extraordinaire, à titre temporaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Par une nomination du Gouvernement, au tour extérieur",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Par l’INSP, après une expérience dans l’administration",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Par l’École nationale de la magistrature",
+          "correcte": false
+        }
+      ],
+      "explication": "Depuis la réforme de 2021, on n’y entre plus directement à la sortie de l’école. L’ENM ne forme que les magistrats judiciaires.",
+      "page": 28
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-11",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur la discipline des avocats sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le procureur de la République prononce les sanctions",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le bâtonnier prononce seul les sanctions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le conseil régional de discipline prononce les sanctions",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil national des barreaux prononce les sanctions",
+          "correcte": false
+        }
+      ],
+      "explication": "Il y a un conseil régional de discipline par ressort de cour d’appel. Le bâtonnier instruit les réclamations et le Conseil national des barreaux unifie les règles de la profession.",
+      "page": 30
+    },
+    {
+      "id": "inst-p1-ch3-gens-de-justice-qcm-moyen-12",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Un tribunal judiciaire vient de rendre un jugement. Quelles tâches reviennent au greffier ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Attester la régularité de la procédure",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Notifier le jugement aux parties",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Réformer le jugement s’il contient une erreur de droit",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Authentifier le jugement",
+          "correcte": true
+        }
+      ],
+      "explication": "Le greffier assiste le magistrat, mais il ne juge pas : seule une cour d’appel peut réformer le jugement.",
+      "page": 29
+    }
+  ]
+}

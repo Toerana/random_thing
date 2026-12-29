@@ -1,0 +1,103 @@
+{
+  "id": "inst-fiche-3-decisions-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-3-decisions",
+    "nom": "Les décisions à connaître",
+    "chapitre": "Annexes, fiche 3"
+  },
+  "titre": "Flashcards, lot 1 : Les décisions à connaître",
+  "lot": 1,
+  "theme": "De la décision à son apport",
+  "nombreCartes": 14,
+  "cartes": [
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-01",
+      "recto": "Tribunal des conflits, 8 février 1873, Blanco",
+      "verso": "Autonomie du droit administratif : la responsabilité de l’État ne relève pas du Code civil.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-02",
+      "recto": "Conseil d’État, 13 décembre 1889, Cadot",
+      "verso": "Fin de la théorie du ministre-juge : on peut saisir directement le Conseil d’État.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-03",
+      "recto": "Conseil d’État, 1er mars 1968, dit des « semoules »",
+      "verso": "Le juge administratif ne peut ni censurer ni méconnaître la loi.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-04",
+      "recto": "Conseil constitutionnel, 22 juillet 1980",
+      "verso": "L’indépendance de la juridiction administrative est un PFRLR.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-05",
+      "recto": "Conseil constitutionnel, 23 janvier 1987",
+      "verso": "Le dualisme juridictionnel a une valeur constitutionnelle.",
+      "page": 49
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-06",
+      "recto": "CEDH, 28 octobre 1999, Zielinski",
+      "verso": "Encadrement des lois de validation : il faut un impérieux motif d’intérêt général.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-07",
+      "recto": "Assemblée plénière, 23 février 2001",
+      "verso": "Définition élargie de la faute lourde du service public de la justice.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-08",
+      "recto": "CEDH, 4 octobre 2007, Vallar",
+      "verso": "Le délai excessif causé par la recherche du bon ordre viole le droit à un procès dans un délai raisonnable.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-09",
+      "recto": "CEDH, 10 juillet 2008 et 29 mars 2010, Medvedyev",
+      "verso": "Le parquet français n’offre pas l’indépendance requise pour contrôler une détention.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-10",
+      "recto": "Conseil d’État, 9 novembre 2016",
+      "verso": "Une crèche de Noël temporaire peut être admise dans un bâtiment public, si elle est culturelle ou festive.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-11",
+      "recto": "Conseil constitutionnel, 21 juillet 2017",
+      "verso": "La publicité du procès pénal a valeur constitutionnelle ; le huis clos demandé par la victime est validé.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-12",
+      "recto": "CJUE, 5 novembre 2019, Commission contre Pologne",
+      "verso": "L’indépendance et l’inamovibilité des juges s’imposent aux États membres.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-13",
+      "recto": "CEDH, 11 janvier 2024, Suty",
+      "verso": "Délai raisonnable : l’enjeu pour un malade impose une diligence exceptionnelle.",
+      "page": 50
+    },
+    {
+      "id": "inst-fiche-3-decisions-flashcards-1-14",
+      "recto": "Chambre criminelle, 25 février 2025",
+      "verso": "L’interdiction d’enregistrer couvre aussi les suspensions d’audience.",
+      "page": 50
+    }
+  ]
+}

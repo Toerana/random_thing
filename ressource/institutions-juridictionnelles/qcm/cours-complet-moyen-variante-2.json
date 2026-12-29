@@ -1,0 +1,917 @@
+{
+  "id": "inst-cours-complet-2",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": null,
+  "titre": "QCM cours complet, variante 2",
+  "variante": 2,
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 30,
+  "questions": [
+    {
+      "id": "inst-cours-complet-2-01",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un ministre téléphone à une juge du siège pour lui suggérer la solution d’une affaire en cours. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il porte atteinte à l’indépendance de la juge",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il en a le droit, à condition de le faire par écrit",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une juge du siège ne reçoit aucune instruction",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il en a le droit, car il dirige l’administration de la justice",
+          "correcte": false
+        }
+      ],
+      "explication": "L’administration de la justice (moyens, budget) relève en partie de l’exécutif. L’exercice de la fonction de juger doit lui échapper.",
+      "page": 8
+    },
+    {
+      "id": "inst-cours-complet-2-02",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Que reprochent les Lumières à la justice d’Ancien Régime ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les privilèges",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’enchevêtrement des juridictions",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La publicité des procès",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La vénalité des charges",
+          "correcte": true
+        }
+      ],
+      "explication": "Voltaire dénonce aussi ses erreurs, avec l’affaire Calas. La publicité, à l’inverse, est une conquête de 1790.",
+      "page": 8
+    },
+    {
+      "id": "inst-cours-complet-2-03",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Exclue définitivement de son lycée à deux semaines du baccalauréat, une élève conteste la décision. Elle fait valoir un doute sérieux sur sa légalité. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le référé est impossible contre une décision de l’administration",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Aucune urgence n’est exigée pour un référé-suspension",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La proximité de l’examen aide à démontrer l’urgence",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le référé-suspension est adapté à sa demande",
+          "correcte": true
+        }
+      ],
+      "explication": "Deux conditions : l’urgence et un doute sérieux sur la légalité. Le référé-liberté exige davantage : une atteinte grave et manifestement illégale à une liberté fondamentale.",
+      "page": 11
+    },
+    {
+      "id": "inst-cours-complet-2-04",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Devant un tribunal administratif, une société soutient qu’une loi est contraire à un traité. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt Nicolo du Conseil d’État fonde ce contrôle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal peut examiner lui-même cet argument",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal doit renvoyer la question au Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal ne peut jamais écarter l’application d’une loi",
+          "correcte": false
+        }
+      ],
+      "explication": "Tous les juges ordinaires contrôlent la conformité des lois aux traités : Jacques Vabre (1975) pour le juge judiciaire, Nicolo (1989) pour le juge administratif.",
+      "page": 9
+    },
+    {
+      "id": "inst-cours-complet-2-05",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Siège ou parquet : quelles différences de statut sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le CSM rend un avis conforme pour nommer les magistrats du parquet",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le CSM sanctionne lui-même les magistrats du siège",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Seuls les magistrats du siège sont inamovibles",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le ministre décide des sanctions contre les magistrats du parquet, après avis du CSM",
+          "correcte": true
+        }
+      ],
+      "explication": "Avis conforme et inamovibilité protègent le siège. Pour le parquet, l’avis est simple, à la nomination comme en matière disciplinaire.",
+      "page": 11
+    },
+    {
+      "id": "inst-cours-complet-2-06",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "À Metz, un juge porte un signe religieux bien visible pendant l’audience. Il rappelle que la loi de 1905 ne s’applique pas en Alsace-Moselle. Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le signe est permis si toutes les parties sont d’accord",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La neutralité du service public s’impose à lui",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Son argument est exact : le droit local l’autorise",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le signe est permis si le juge siège seul",
+          "correcte": false
+        }
+      ],
+      "explication": "La loi de 1905 ne s’applique pas dans ces départements, mais la neutralité du service public s’y impose aux personnels de justice.",
+      "page": 17
+    },
+    {
+      "id": "inst-cours-complet-2-07",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Un magistrat écrit à ses jeunes collègues : « Faites pencher la balance vers les plus faibles. » Quelles remarques sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Ce texte rappelle la « harangue de Baudot » de 1974",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’auteur de la harangue de 1974 a été révoqué",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Ce texte défend l’idée d’un juge « bouche de la loi »",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le principe de mutabilité impose ce type de partialité",
+          "correcte": false
+        }
+      ],
+      "explication": "Oswald Baudot a été poursuivi pour manquement à l’obligation de réserve, mais n’a finalement pas été sanctionné. Son texte défend un juge acteur social et heurte l’exigence d’impartialité.",
+      "page": 18
+    },
+    {
+      "id": "inst-cours-complet-2-08",
+      "notionId": "p1-ch1-service-public",
+      "format": "connaissance",
+      "question": "Quelles juridictions ne siègent pas toute l’année, par exception à la continuité ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal paritaire des baux ruraux",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La cour d’assises",
+          "correcte": true
+        }
+      ],
+      "explication": "Elles siègent par sessions. Le reste de la justice française fonctionne sans interruption, à la différence du Royaume-Uni.",
+      "page": 16
+    },
+    {
+      "id": "inst-cours-complet-2-09",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "M. Traoré, étranger qui réside habituellement et régulièrement en France, est assigné en justice. Il n’a presque aucune ressource. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’aide est réservée à celui qui engage le procès",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un bureau d’aide juridictionnelle examine sa demande",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’aide est réservée aux Français et aux citoyens de l’Union européenne",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il peut demander l’aide juridictionnelle, bien qu’il soit défendeur",
+          "correcte": true
+        }
+      ],
+      "explication": "L’aide vaut en demande comme en défense. Le bureau siège au tribunal judiciaire et l’aide est due dès que les conditions sont remplies.",
+      "page": 19
+    },
+    {
+      "id": "inst-cours-complet-2-10",
+      "notionId": "p1-ch1-service-public",
+      "format": "probleme",
+      "question": "Une affaire est prête à être jugée, mais la juridiction la laisse dormir pendant six ans. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La responsabilité de l’État peut être engagée",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le plaideur ne peut rien faire avant le jugement définitif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le délai déraisonnable constitue un déni de justice",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le plaideur doit prouver que le juge voulait lui nuire",
+          "correcte": false
+        }
+      ],
+      "explication": "Négliger une affaire en état d’être jugée, c’est manquer au devoir de statuer. L’État répond du déni de justice comme de la faute lourde.",
+      "page": 20
+    },
+    {
+      "id": "inst-cours-complet-2-11",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Un passant est blessé à cause d’un service public de l’État, sans qu’aucun véhicule soit en cause. Il veut être indemnisé. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les règles du Code civil s’appliquent, comme entre particuliers",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’État ne peut jamais être condamné à indemniser une victime",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Des règles propres au droit administratif s’appliquent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le juge administratif est compétent",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est la logique de l’arrêt Blanco : la responsabilité de l’État ne peut pas être régie par les règles faites pour les rapports entre particuliers.",
+      "page": 24
+    },
+    {
+      "id": "inst-cours-complet-2-12",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quelles affirmations comparent correctement le monisme et le dualisme ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Dans le dualisme, chaque ordre a sa propre juridiction suprême",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le monisme est le modèle le plus répandu dans le monde",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le dualisme a été condamné par la CEDH",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Dans le monisme, une seule cour suprême unifie tout le contentieux",
+          "correcte": true
+        }
+      ],
+      "explication": "La CEDH ne sanctionne que les délais excessifs, pas le dualisme. Dans un système moniste, l’administration est jugée comme les particuliers.",
+      "page": 23
+    },
+    {
+      "id": "inst-cours-complet-2-13",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Un conseil de prud’hommes, puis un tribunal judiciaire se déclarent tous deux incompétents dans la même affaire. Faut-il saisir le Tribunal des conflits ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Oui, mais seul le préfet peut le faire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Oui, car c’est un conflit négatif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Non, car les deux juridictions appartiennent au même ordre",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Oui, car c’est un conflit positif",
+          "correcte": false
+        }
+      ],
+      "explication": "Le Tribunal des conflits règle les conflits entre l’ordre judiciaire et l’ordre administratif. Un désaccord interne à l’ordre judiciaire se règle dans cet ordre.",
+      "page": 26
+    },
+    {
+      "id": "inst-cours-complet-2-14",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Karim travaille dans une préfecture depuis six ans et veut devenir magistrat judiciaire. Quelle voie lui correspond le mieux ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le concours interne",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tour extérieur",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’accès sur titre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’élection par les justiciables",
+          "correcte": false
+        }
+      ],
+      "explication": "Le concours interne s’adresse aux agents publics ayant quatre ans de service. L’accès sur titre a disparu et le tour extérieur concerne le Conseil d’État.",
+      "page": 27
+    },
+    {
+      "id": "inst-cours-complet-2-15",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur les greffiers d’un tribunal judiciaire sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Ils accueillent et informent les justiciables",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Ils sont fonctionnaires de l’État",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Ils authentifient les actes de la juridiction",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Ils rendent les jugements les plus simples",
+          "correcte": false
+        }
+      ],
+      "explication": "Le greffier assiste le magistrat, il ne juge pas. Le service d’accueil unique du justiciable illustre sa mission d’information.",
+      "page": 29
+    },
+    {
+      "id": "inst-cours-complet-2-16",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "probleme",
+      "question": "Un client accuse son avocate d’avoir révélé des informations confidentielles. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil régional de discipline peut la sanctionner",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Une faute de sa part engage sa responsabilité",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Seul le procureur de la République peut la sanctionner",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le secret professionnel fait partie de ses devoirs",
+          "correcte": true
+        }
+      ],
+      "explication": "L’indépendance de l’avocat ne supprime ni la discipline ni la responsabilité. Le procureur ne sanctionne pas les avocats.",
+      "page": 30
+    },
+    {
+      "id": "inst-cours-complet-2-17",
+      "notionId": "p1-ch3-gens-de-justice",
+      "format": "connaissance",
+      "question": "Qu’est-ce qui caractérise les officiers ministériels ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une élection par leurs clients",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une charge conférée par l’État",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un monopole pour accomplir certains actes",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Des tarifs réglementés",
+          "correcte": true
+        }
+      ],
+      "explication": "Notaires, commissaires de justice et avocats aux Conseils en font partie. Leur office a aussi une valeur patrimoniale.",
+      "page": 30
+    },
+    {
+      "id": "inst-cours-complet-2-18",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Un tribunal de proximité tient une audience dans la salle des fêtes d’une petite commune de son ressort. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La décision émane du tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "C’est une audience foraine, permise par les textes",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de proximité est une juridiction autonome",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’audience est irrégulière, car on ne juge que dans un palais de justice",
+          "correcte": false
+        }
+      ],
+      "explication": "Le tribunal de proximité est une chambre du tribunal judiciaire, avec ses magistrats et son greffe. L’audience foraine rapproche la justice des habitants.",
+      "page": 34
+    },
+    {
+      "id": "inst-cours-complet-2-19",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Licenciée, Mme Costa saisit le conseil de prud’hommes. La tentative de conciliation échoue. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’affaire est terminée, faute d’accord",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’affaire est transmise au tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’affaire est renvoyée au bureau de jugement",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cette étape était en principe obligatoire",
+          "correcte": true
+        }
+      ],
+      "explication": "Le bureau de conciliation et d’orientation réunit un conseiller de chaque camp. En cas d’échec, le bureau de jugement prend le relais, à deux contre deux.",
+      "page": 36
+    },
+    {
+      "id": "inst-cours-complet-2-20",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Condamnée à payer 300 000 €, une petite société fait appel. Payer tout de suite la conduirait à la faillite. Que peut-elle faire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Ne rien faire, car l’appel bloque toujours le paiement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Saisir le juge des libertés et de la détention",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Demander au premier président de la cour d’appel d’arrêter l’exécution provisoire",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Présenter un moyen sérieux d’annulation ou de réformation",
+          "correcte": true
+        }
+      ],
+      "explication": "Deux conditions sont réunies ou à réunir : des conséquences manifestement excessives et un moyen sérieux. Depuis 2020, le jugement civil est en principe exécutoire malgré l’appel.",
+      "page": 37
+    },
+    {
+      "id": "inst-cours-complet-2-21",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Un juge d’instruction met un suspect en examen et voudrait qu’il attende son procès en prison. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il faut un objectif prévu par la loi, comme empêcher la fuite",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le juge des libertés et de la détention doit en décider",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La gravité des faits suffit, sans autre justification",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le juge d’instruction peut en décider seul",
+          "correcte": false
+        }
+      ],
+      "explication": "La détention provisoire n’est possible que pour des objectifs fixés par la loi : conserver les preuves, protéger les témoins, empêcher la fuite, etc.",
+      "page": 38
+    },
+    {
+      "id": "inst-cours-complet-2-22",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Un prévenu poursuivi pour un délit s’étonne : un seul juge l’a condamné, au lieu de trois. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le jugement est irrégulier, car un délit exige toujours trois juges",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "En principe, le tribunal correctionnel siège avec un président et deux assesseurs",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La loi permet le juge unique pour certains délits",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le jugement a été rendu par le tribunal de police",
+          "correcte": false
+        }
+      ],
+      "explication": "La collégialité n’a pas valeur constitutionnelle : la loi peut prévoir un juge unique pour une liste de délits.",
+      "page": 39
+    },
+    {
+      "id": "inst-cours-complet-2-23",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "connaissance",
+      "question": "Que peut-il se passer après un pourvoi en cassation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La décision est cassée et l’affaire est renvoyée, le plus souvent, devant une autre juridiction",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La décision est cassée sans renvoi, s’il ne reste rien à juger",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La Cour entend les témoins, puis tranche les faits",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le pourvoi est rejeté et la décision attaquée devient irrévocable",
+          "correcte": true
+        }
+      ],
+      "explication": "La Cour peut aussi casser sans renvoi pour régler elle-même l’affaire. Dans tous les cas, elle tient les faits pour établis.",
+      "page": 43
+    },
+    {
+      "id": "inst-cours-complet-2-24",
+      "notionId": "p2-ch1-juridiction-judiciaire",
+      "format": "probleme",
+      "question": "Après une première cassation, la cour d’appel de renvoi reprend la solution censurée. Un second pourvoi est formé. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le Conseil constitutionnel doit trancher",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La chambre mixte est seule compétente pour ce cas",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’affaire peut aller devant l’assemblée plénière",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’affaire doit revenir devant la chambre qui a déjà jugé",
+          "correcte": false
+        }
+      ],
+      "explication": "La résistance des juges du fond est, avec les questions de principe, un cas typique d’assemblée plénière. La chambre mixte sert quand plusieurs chambres sont concernées.",
+      "page": 42
+    },
+    {
+      "id": "inst-cours-complet-2-25",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Un syndicat veut faire annuler un arrêté réglementaire du ministre du Travail. Quelle juridiction saisir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La chambre sociale de la Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil d’État",
+          "correcte": true
+        }
+      ],
+      "explication": "Les actes réglementaires des ministres se contestent devant le Conseil d’État, en premier et dernier ressort. Le thème du travail ne change rien : c’est un acte administratif.",
+      "page": 45
+    },
+    {
+      "id": "inst-cours-complet-2-26",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "connaissance",
+      "question": "Quelles étapes de l’histoire du Conseil d’État sont correctement décrites ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "1872 : il juge au nom du peuple français",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "1889 : on peut le saisir sans décision préalable du ministre-juge",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "1799 : il propose des solutions au chef de l’État",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "1953 : il perd toute fonction de juge",
+          "correcte": false
+        }
+      ],
+      "explication": "Justice retenue, puis justice déléguée, puis fin du ministre-juge. En 1953, les tribunaux administratifs le déchargent, mais il reste juge.",
+      "page": 44
+    },
+    {
+      "id": "inst-cours-complet-2-27",
+      "notionId": "p2-ch2-juridiction-administrative",
+      "format": "probleme",
+      "question": "Une habitante estime que l’administration a mal calculé une somme qui lui est due. Elle veut que le juge corrige lui-même le montant. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge administratif ne peut jamais fixer une somme d’argent",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle doit former un recours pour excès de pouvoir, seul recours possible",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle doit saisir directement le Conseil d’État",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle doit former un recours de plein contentieux",
+          "correcte": true
+        }
+      ],
+      "explication": "L’excès de pouvoir ne permet que d’annuler. Le plein contentieux donne au juge des pouvoirs plus larges : modifier l’acte ou condamner à payer.",
+      "page": 45
+    },
+    {
+      "id": "inst-cours-complet-2-28",
+      "notionId": "fiche-2-dates",
+      "format": "probleme",
+      "question": "En 1975, un litige civil important oppose deux particuliers. Quelle juridiction du premier degré le juge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal de grande instance",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal de district",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal d’instance",
+          "correcte": false
+        }
+      ],
+      "explication": "De 1958 à la fin de 2019, les affaires importantes vont au tribunal de grande instance et les litiges du quotidien au tribunal d’instance.",
+      "page": 17
+    },
+    {
+      "id": "inst-cours-complet-2-29",
+      "notionId": "fiche-3-decisions",
+      "format": "connaissance",
+      "question": "Quelles décisions aident un plaideur à se plaindre du mauvais fonctionnement ou de la lenteur de la justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’arrêt d’assemblée plénière du 23 février 2001",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt des « semoules »",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt Suty",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’arrêt Vallar",
+          "correcte": true
+        }
+      ],
+      "explication": "Faute lourde, délai dû au dualisme, délai déraisonnable pour un malade. L’arrêt des « semoules » interdit au juge administratif de censurer la loi.",
+      "page": 50
+    },
+    {
+      "id": "inst-cours-complet-2-30",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Certaines notions se confondent facilement. Quelles distinctions sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Avis simple : il faut le suivre ; avis conforme : on peut passer outre",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Seuil de l’appel : 5 000 € ; seuil de l’avocat obligatoire : 10 000 €",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Parité : égalité entre deux camps ; échevinage : mélange de professionnels et de non-professionnels",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Dépens : à la charge de chacun ; honoraires d’avocat : à la charge du perdant",
+          "correcte": false
+        }
+      ],
+      "explication": "Les paires sur les avis et sur les dépens sont inversées. On peut passer outre un avis simple, et ce sont les dépens que le perdant paie en principe.",
+      "page": 50
+    }
+  ]
+}

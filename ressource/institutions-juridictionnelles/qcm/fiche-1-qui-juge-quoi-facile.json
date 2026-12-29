@@ -1,0 +1,380 @@
+{
+  "id": "inst-fiche-1-qui-juge-quoi-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-1-qui-juge-quoi",
+    "nom": "Qui juge quoi ?",
+    "chapitre": "Annexes, fiche 1"
+  },
+  "titre": "QCM facile : Qui juge quoi ?",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-01",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelle juridiction tranche le litige entre un salarié licencié et son ancien employeur ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal de commerce",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le pôle social",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": true
+        }
+      ],
+      "explication": "Il juge les litiges individuels du travail.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-02",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelle juridiction juge les contraventions ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal correctionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La cour criminelle départementale",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le tribunal de police",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La cour d’assises",
+          "correcte": false
+        }
+      ],
+      "explication": "À chaque catégorie d’infraction sa juridiction : contravention, délit, crime.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-03",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "À qui s’adresser pour contester une décision de la Sécurité sociale ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Au pôle social du tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "À la cour d’appel, directement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Au Tribunal des conflits",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Au conseil de prud’hommes",
+          "correcte": false
+        }
+      ],
+      "explication": "Le pôle social est une formation échevinée du tribunal judiciaire.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-04",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Combien de magistrats siègent à la cour criminelle départementale ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "3",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "5",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "9",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "7",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle siège sans jury. La cour d’assises, elle, réunit 3 magistrats et des jurés.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-05",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Combien de jurés siègent en appel devant la cour d’assises ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "3",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "12",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "9",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "6",
+          "correcte": false
+        }
+      ],
+      "explication": "Ils sont 6 en premier ressort et 9 en appel, toujours avec 3 magistrats.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-06",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Comment les jurés d’assises sont-ils désignés ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Par le ministre de la Justice",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Par tirage au sort",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Par élection",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Par le président de la cour d’assises",
+          "correcte": false
+        }
+      ],
+      "explication": "Ce sont des citoyens, qui délibèrent avec les magistrats.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-07",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Pour combien de temps les assesseurs du tribunal paritaire des baux ruraux sont-ils désignés ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "4 ans",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "3 ans",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "2 ans",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "6 ans",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est plus long que pour les juges consulaires et les conseillers prud’homaux, qui siègent 4 ans.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-08",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "De qui se compose le conseil de prud’hommes quand il juge une affaire ordinaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Deux conseillers employeurs et deux conseillers salariés",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Quatre conseillers salariés",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un magistrat professionnel et deux salariés",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Trois magistrats professionnels",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est une juridiction paritaire. Un magistrat ne vient qu’en cas de partage des voix.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-09",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Combien la France compte-t-elle de cours administratives d’appel ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "36",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "164",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "42",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "9",
+          "correcte": true
+        }
+      ],
+      "explication": "Il y a 36 cours d’appel, 42 tribunaux administratifs et 164 tribunaux judiciaires.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-10",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Qui tranche quand les deux ordres se disputent une affaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le Conseil d’État",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal judiciaire",
+          "correcte": false
+        }
+      ],
+      "explication": "Il se compose à parts égales de membres des deux ordres.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-11",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelles juridictions comprennent des juges non professionnels ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le conseil de prud’hommes",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La cour d’appel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le pôle social",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal de commerce",
+          "correcte": true
+        }
+      ],
+      "explication": "Juges consulaires, conseillers prud’homaux et assesseurs ne sont pas des magistrats de carrière.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-qcm-facile-12",
+      "notionId": "fiche-1-qui-juge-quoi",
+      "format": "connaissance",
+      "question": "Quelles juridictions peuvent siéger à juge unique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le tribunal judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le tribunal correctionnel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La cour criminelle départementale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tribunal administratif",
+          "correcte": true
+        }
+      ],
+      "explication": "Le juge unique est possible quand un texte le prévoit. La cour criminelle départementale compte toujours cinq magistrats.",
+      "page": 48
+    }
+  ]
+}

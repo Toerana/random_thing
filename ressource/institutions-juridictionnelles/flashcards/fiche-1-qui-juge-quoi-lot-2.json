@@ -1,0 +1,109 @@
+{
+  "id": "inst-fiche-1-qui-juge-quoi-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "fiche-1-qui-juge-quoi",
+    "nom": "Qui juge quoi ?",
+    "chapitre": "Annexes, fiche 1"
+  },
+  "titre": "Flashcards, lot 2 : Qui juge quoi ?",
+  "lot": 2,
+  "theme": "Composition et mandat des juges",
+  "nombreCartes": 15,
+  "cartes": [
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-01",
+      "recto": "Comment se compose le tribunal judiciaire ?",
+      "verso": "Trois magistrats professionnels. Un juge unique est possible.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-02",
+      "recto": "Comment se compose le pôle social ?",
+      "verso": "Un magistrat et deux assesseurs désignés : c’est l’échevinage.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-03",
+      "recto": "Comment se compose le tribunal de commerce ?",
+      "verso": "Trois juges consulaires, élus pour 4 ans et bénévoles. En Alsace-Moselle, la formation est échevinée.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-04",
+      "recto": "Comment se compose le conseil de prud’hommes ?",
+      "verso": "Deux conseillers employeurs et deux conseillers salariés, désignés pour 4 ans. Un juge départiteur intervient en cas d’égalité.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-05",
+      "recto": "Comment se compose le tribunal paritaire des baux ruraux ?",
+      "verso": "Un magistrat, deux bailleurs et deux preneurs. Les assesseurs sont désignés pour 6 ans.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-06",
+      "recto": "Comment se compose la cour d’appel ?",
+      "verso": "Trois magistrats professionnels.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-07",
+      "recto": "Comment se compose le tribunal de police ?",
+      "verso": "Un juge unique, professionnel.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-08",
+      "recto": "Comment se compose le tribunal correctionnel ?",
+      "verso": "Trois magistrats, ou un juge unique pour certains délits.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-09",
+      "recto": "Comment se compose la cour criminelle départementale ?",
+      "verso": "Cinq magistrats, sans jury.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-10",
+      "recto": "Comment se compose la cour d’assises ?",
+      "verso": "Trois magistrats et six jurés tirés au sort. En appel, neuf jurés.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-11",
+      "recto": "Comment se compose le tribunal pour enfants ?",
+      "verso": "Un juge des enfants et deux assesseurs nommés pour 4 ans : c’est l’échevinage.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-12",
+      "recto": "Combien la Cour de cassation compte-t-elle de chambres ?",
+      "verso": "Six.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-13",
+      "recto": "Comment siège une cour administrative d’appel ?",
+      "verso": "En formation collégiale, avec des magistrats professionnels.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-14",
+      "recto": "Combien le Conseil d’État compte-t-il de chambres au contentieux ?",
+      "verso": "Dix.",
+      "page": 48
+    },
+    {
+      "id": "inst-fiche-1-qui-juge-quoi-flashcards-2-15",
+      "recto": "Comment se compose le Tribunal des conflits ?",
+      "verso": "Quatre membres de chaque ordre, ou douze membres en formation élargie, élus par leurs pairs pour 3 ans.",
+      "page": 48
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9051 4093" role="img" aria-label="Comment le Tribunal des conflits est saisi"><path class="fa1 sa" stroke-width="15" d="M147 645h3907c37 0 67 37 67 68v269c0 37-30 67-67 67h-3907c-37 0-67-37-67-67v-269c0-38 30-68 67-68z"/>
+<path class="ft sa" stroke-width="18" d="M2101 1049v73"/>
+<path class="fa" d="M2101 1197l-41-84h81z"/>
+<path class="fa1 sa" stroke-width="15" d="M147 1211h3907c37 0 67 37 67 67v378c0 37-30 67-67 67h-3907c-37 0-67-37-67-67v-378c0-37 30-67 67-67z"/>
+<path class="ft sa" stroke-width="18" d="M2101 1723v73"/>
+<path class="fa" d="M2101 1871l-41-85h81z"/>
+<path class="fa1 sa" stroke-width="15" d="M147 1885h3907c37 0 67 37 67 67v269c0 37-30 68-67 68h-3907c-37 0-67-38-67-68v-269c0-37 30-67 67-67z"/>
+<path class="ft sa" stroke-width="18" d="M2101 2289v72"/>
+<path class="fa" d="M2101 2437l-41-85h81z"/>
+<path class="fp sa" stroke-width="15" d="M147 2450h3907c37 0 67 37 67 68v431c0 37-30 67-67 67h-3907c-37 0-67-37-67-67v-431c0-38 30-68 67-68z"/>
+<path class="fb1 sb" stroke-width="15" d="M4997 645h3906c38 0 68 37 68 68v269c0 37-30 67-68 67h-3906c-37 0-67-37-67-67v-269c0-38 30-68 67-68z"/>
+<path class="ft sb" stroke-width="18" d="M6950 1049v73"/>
+<path class="fb" d="M6950 1197l-40-84h81z"/>
+<path class="fb1 sb" stroke-width="15" d="M4997 1211h3906c38 0 68 37 68 67v378c0 37-30 67-68 67h-3906c-37 0-67-37-67-67v-378c0-37 30-67 67-67z"/>
+<path class="ft sb" stroke-width="18" d="M6950 1723v73"/>
+<path class="fb" d="M6950 1871l-40-85h81z"/>
+<path class="fb1 sb" stroke-width="15" d="M4997 1885h3906c38 0 68 37 68 67v269c0 37-30 68-68 68h-3906c-37 0-67-38-67-68v-269c0-37 30-67 67-67z"/>
+<path class="ft sb" stroke-width="18" d="M6950 2289v72"/>
+<path class="fb" d="M6950 2437l-40-85h81z"/>
+<path class="fp sb" stroke-width="15" d="M4997 2450h3906c38 0 68 37 68 68v431c0 37-30 67-68 67h-3906c-37 0-67-37-67-67v-431c0-38 30-68 67-68z"/>
+<path class="fg sd" stroke-width="15" d="M2572 3420h3907c37 0 67 37 67 68v458c0 37-30 67-67 67h-3907c-37 0-67-37-67-67v-458c0-38 30-68 67-68z"/>
+<path class="ft sd" stroke-width="20" d="M2639 3016l873 362"/>
+<path class="fd" d="M3582 3407l-94 5 31-75z"/>
+<path class="ft sd" stroke-width="20" d="M6411 3016l-873 362"/>
+<path class="fd" d="M5468 3407l64-70 31 75z"/>
+<text class="fa gras" x="2101" y="268" font-size="188" text-anchor="middle">Conflit positif</text>
+<text class="fd" x="2101" y="484" font-size="142" text-anchor="middle">les deux ordres veulent juger</text>
+<text class="fb gras" x="6950" y="268" font-size="188" text-anchor="middle">Conflit négatif</text>
+<text class="fd" x="6950" y="484" font-size="142" text-anchor="middle">aucun ordre ne veut juger</text>
+<text class="ft gras" x="2101" y="901" font-size="152" text-anchor="middle">Le juge judiciaire se dit compétent</text>
+<text class="ft gras" x="2101" y="1422" font-size="152" text-anchor="middle">Le préfet lui demande de décliner</text>
+<text class="ft" x="2101" y="1618" font-size="142" text-anchor="middle">déclinatoire de compétence</text>
+<text class="ft gras" x="2101" y="2140" font-size="152" text-anchor="middle">Le juge refuse</text>
+<text class="ft gras" x="2101" y="2689" font-size="152" text-anchor="middle">Le préfet élève le conflit</text>
+<text class="ft" x="2101" y="2884" font-size="142" text-anchor="middle">arrêté de conflit ; la juridiction saisit aussi le Tribunal</text>
+<text class="ft gras" x="6950" y="901" font-size="152" text-anchor="middle">Le premier juge se dit incompétent</text>
+<text class="ft gras" x="6950" y="1521" font-size="152" text-anchor="middle">Le justiciable saisit l’autre ordre</text>
+<text class="ft gras" x="6950" y="2140" font-size="152" text-anchor="middle">Le second juge s’estime aussi incompétent</text>
+<text class="ft gras" x="6950" y="2689" font-size="152" text-anchor="middle">Il doit saisir le Tribunal</text>
+<text class="ft" x="6950" y="2884" font-size="142" text-anchor="middle">à défaut, le justiciable le saisit lui-même</text>
+<text class="fn gras" x="4525" y="3665" font-size="176" text-anchor="middle">Tribunal des conflits</text>
+<text class="fn" x="4525" y="3890" font-size="164" text-anchor="middle">désigne l’ordre compétent, sans juger le fond</text></svg>

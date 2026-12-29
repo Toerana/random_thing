@@ -1,0 +1,380 @@
+{
+  "id": "inst-introduction-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "introduction",
+    "nom": "Qu’est-ce que juger ?",
+    "chapitre": "Introduction générale"
+  },
+  "titre": "QCM facile : Qu’est-ce que juger ?",
+  "difficulte": "facile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-introduction-qcm-facile-01",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "D’après son étymologie, que fait une juridiction ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle fait la loi",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle conseille le Gouvernement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle punit les coupables",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle dit le droit",
+          "correcte": true
+        }
+      ],
+      "explication": "Le mot vient du latin jus (le droit) et dicere (dire).",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-qcm-facile-02",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Comment s’appelle la décision rendue par un arbitre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une sentence arbitrale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un arrêt",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une ordonnance",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un jugement",
+          "correcte": false
+        }
+      ],
+      "explication": "L’arbitrage est un mode privé de règlement des litiges. La décision n’est pas un jugement et n’a pas de force exécutoire par elle-même.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-facile-03",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Lequel de ces organismes est une juridiction ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un ministère",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un tribunal",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une caisse d’allocations familiales",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un médiateur",
+          "correcte": false
+        }
+      ],
+      "explication": "Le tribunal tranche un litige en disant le droit. Le médiateur rapproche les parties, la caisse applique une règle.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-facile-04",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Quelles règles font partie du procès équitable ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le contradictoire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La publicité",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’impartialité",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’élection des juges",
+          "correcte": false
+        }
+      ],
+      "explication": "S’y ajoutent la collégialité et la célérité. L’élection des juges, prévue en 1790, n’est pas une condition du procès équitable.",
+      "page": 5
+    },
+    {
+      "id": "inst-introduction-qcm-facile-05",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Chez Aristote, répartir les biens et les honneurs selon le mérite relève de la justice :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "retenue",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "déléguée",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "commutative",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "distributive",
+          "correcte": true
+        }
+      ],
+      "explication": "La justice commutative équilibre les échanges : le prix correspond à la chose, la réparation au dommage.",
+      "page": 7
+    },
+    {
+      "id": "inst-introduction-qcm-facile-06",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Sous l’Ancien Régime, comment appelle-t-on la justice que le roi exerce lui-même ou par son Conseil ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La justice consulaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La justice seigneuriale",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La justice retenue",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La justice déléguée",
+          "correcte": false
+        }
+      ],
+      "explication": "La justice déléguée est rendue par d’autres au nom du roi, notamment par les parlements.",
+      "page": 7
+    },
+    {
+      "id": "inst-introduction-qcm-facile-07",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Que prévoit la loi des 16 et 24 août 1790 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’élection des juges",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La publicité des procès",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La gratuité de la justice",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La création du Conseil d’État",
+          "correcte": false
+        }
+      ],
+      "explication": "Le Conseil d’État naît en 1799, avec la Constitution de l’an VIII.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-qcm-facile-08",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Quelle expression la Constitution de 1958 emploie-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Pouvoir judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Puissance de juger",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Ordre judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Autorité judiciaire",
+          "correcte": true
+        }
+      ],
+      "explication": "Les constitutions de 1791 et 1793 parlaient de pouvoir, la Charte de 1814 d’ordre judiciaire.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-qcm-facile-09",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Un juge refuse de juger parce que la loi est silencieuse. Que commet-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un acte de gouvernement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un déni de justice",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une simple erreur matérielle",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un arrêt de règlement",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge doit interpréter la loi, même obscure ou silencieuse. L’arrêt de règlement, lui, consiste à poser une règle générale.",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-qcm-facile-10",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Qui accorde la grâce ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le garde des Sceaux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le Parlement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le président de la République",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le Conseil constitutionnel",
+          "correcte": false
+        }
+      ],
+      "explication": "La grâce est individuelle. L’amnistie, elle, est votée par le Parlement.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-qcm-facile-11",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Quels magistrats sont inamovibles ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Tous les magistrats judiciaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les membres du Gouvernement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les magistrats du parquet",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les magistrats du siège",
+          "correcte": true
+        }
+      ],
+      "explication": "Les magistrats du siège ne peuvent pas être affectés ailleurs sans leur accord. Le parquet est hiérarchisé et n’a pas cette protection.",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-qcm-facile-12",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Qui préside la formation du CSM compétente pour les magistrats du siège ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le premier président de la Cour de cassation",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le procureur général près la Cour de cassation",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le garde des Sceaux",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le président de la République",
+          "correcte": false
+        }
+      ],
+      "explication": "Le procureur général préside la formation du parquet. Le président de la République ne préside plus le CSM depuis 2008.",
+      "page": 12
+    }
+  ]
+}

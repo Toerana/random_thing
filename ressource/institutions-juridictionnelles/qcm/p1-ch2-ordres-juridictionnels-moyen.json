@@ -1,0 +1,320 @@
+{
+  "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "p1-ch2-ordres-juridictionnels",
+    "nom": "Les ordres juridictionnels",
+    "chapitre": "Partie I, chapitre 2"
+  },
+  "titre": "QCM moyen : Les ordres juridictionnels",
+  "difficulte": "moyen",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-01",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "L’ambulance d’un hôpital public renverse un cycliste. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le juge administratif est compétent, car l’hôpital est public",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt Blanco impose le juge administratif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le juge judiciaire est compétent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La loi écarte ici les indices habituels de compétence",
+          "correcte": true
+        }
+      ],
+      "explication": "Les accidents de véhicules forment un bloc de compétences judiciaire, même quand une personne publique est en cause.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-02",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Une entreprise écartée d’un marché de travaux passé par l’État veut contester cette décision. Devant quel juge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Devant le tribunal de commerce, car elle est commerçante",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Devant le juge administratif",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Devant le Tribunal des conflits, car deux ordres pourraient être compétents",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Devant le tribunal judiciaire, car un contrat relève du droit privé",
+          "correcte": false
+        }
+      ],
+      "explication": "Un marché public passé par l’État relève du juge administratif. Un marché entre deux entreprises relèverait du juge judiciaire.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-03",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Un particulier assigne une préfecture devant le tribunal judiciaire. Le préfet conteste la compétence de ce tribunal, qui veut garder l’affaire. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le préfet commence par un déclinatoire de compétence",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "C’est un conflit négatif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Si le juge refuse de décliner, le préfet peut élever le conflit",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le préfet saisit directement la Cour de cassation",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est un conflit positif. Après l’arrêté de conflit, le Tribunal des conflits désigne l’ordre compétent.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-04",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Le tribunal administratif s’est déclaré incompétent. Le tribunal judiciaire, saisi à son tour, s’apprête à faire de même. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le second juge doit saisir le Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "À défaut, le justiciable peut saisir lui-même le Tribunal des conflits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le justiciable n’a plus aucun recours",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le préfet doit élever le conflit",
+          "correcte": false
+        }
+      ],
+      "explication": "Le mécanisme évite que personne ne juge l’affaire. Le justiciable agit avec l’assistance d’un avocat aux Conseils. L’élévation par le préfet concerne le conflit positif.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-05",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Une affaire a erré neuf ans entre les deux ordres. Le justiciable demande réparation pour la durée totale des procédures. À qui doit-il s’adresser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Au tribunal administratif",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Au Conseil constitutionnel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Au tribunal judiciaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Au Tribunal des conflits",
+          "correcte": true
+        }
+      ],
+      "explication": "Lui seul peut apprécier la durée totale des procédures engagées devant les deux ordres.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-06",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Sans titre ni expropriation, une administration fait raser la maison d’un particulier. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est un acte de gouvernement, qui échappe à tout juge",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Seul le juge administratif peut être saisi, car l’auteur est public",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le propriétaire peut saisir le juge judiciaire",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "C’est une voie de fait",
+          "correcte": true
+        }
+      ],
+      "explication": "L’administration éteint irrégulièrement un droit de propriété. Le juge judiciaire en est le protecteur, même contre l’administration.",
+      "page": 25
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-07",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Que retenir de la décision du Conseil constitutionnel du 23 janvier 1987 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle se fonde sur un principe fondamental reconnu par les lois de la République",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle s’appuie sur « la conception française de la séparation des pouvoirs »",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle donne valeur constitutionnelle à la loi de 1790 elle-même",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle réserve au juge administratif l’annulation des actes de puissance publique",
+          "correcte": true
+        }
+      ],
+      "explication": "La loi de 1790 n’a pas, en elle-même, valeur constitutionnelle. C’est le principe dégagé par le Conseil constitutionnel qui a cette valeur.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-08",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Quels arguments les partisans du monisme avancent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’égalité, car un même dommage reçoit la même solution",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La rapidité, car on ne perd pas de temps à chercher le bon juge",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La simplicité, car il n’y a pas de question de compétence entre ordres",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La présence d’un juge spécialiste de l’action publique",
+          "correcte": false
+        }
+      ],
+      "explication": "Le juge spécialiste de l’action publique est un argument en faveur du dualisme.",
+      "page": 24
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-09",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "connaissance",
+      "question": "Qu’a changé la loi du 16 février 2015 pour le Tribunal des conflits ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il juge désormais le fond de toutes les affaires qu’il reçoit",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Toute juridiction des deux ordres peut le saisir en cas de difficulté sérieuse",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le garde des Sceaux départage les voix",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Son président est élu parmi ses membres",
+          "correcte": true
+        }
+      ],
+      "explication": "Avant 2015, le ministre le présidait et seules les juridictions suprêmes pouvaient le saisir à titre préventif.",
+      "page": 26
+    },
+    {
+      "id": "inst-p1-ch2-ordres-juridictionnels-qcm-moyen-10",
+      "notionId": "p1-ch2-ordres-juridictionnels",
+      "format": "probleme",
+      "question": "Dans un pays moniste, un livreur privé et un agent public causent le même dommage à deux passants. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le second passant ne peut saisir aucun juge",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le second passant doit d’abord saisir un tribunal des conflits",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les deux passants s’adressent aux juridictions d’un même ordre",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le second passant relève d’un juge spécialisé dans l’action publique",
+          "correcte": false
+        }
+      ],
+      "explication": "Un seul ordre traite tout le contentieux, coiffé d’une cour suprême. Les victimes ont donc plus de chances d’obtenir la même solution, quel que soit l’auteur du dommage.",
+      "page": 24
+    }
+  ]
+}

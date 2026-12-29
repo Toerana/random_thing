@@ -1,0 +1,380 @@
+{
+  "id": "inst-introduction-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "institutions-juridictionnelles",
+    "nom": "Institutions juridictionnelles"
+  },
+  "notion": {
+    "id": "introduction",
+    "nom": "Qu’est-ce que juger ?",
+    "chapitre": "Introduction générale"
+  },
+  "titre": "QCM difficile : Qu’est-ce que juger ?",
+  "difficulte": "difficile",
+  "consigne": "Une ou plusieurs réponses exactes par question.",
+  "reponsesParQuestion": null,
+  "nombreQuestions": 12,
+  "questions": [
+    {
+      "id": "inst-introduction-qcm-difficile-01",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un organisme créé par l’État reçoit les plaintes des usagers. Il leur propose une solution amiable, qu’ils restent libres de refuser. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est une juridiction, puisqu’il est institué par l’État",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Ce n’est pas une juridiction",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le critère organique est rempli, mais pas le critère matériel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il ressemble à un médiateur, qui rapproche les parties sans trancher",
+          "correcte": true
+        }
+      ],
+      "explication": "Être un organe public ne suffit pas : il faut trancher un litige en disant le droit. Cet organisme ne fait que rapprocher les parties.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-02",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un homme perd un procès engagé en son nom. Il recommence avec la même demande et la même cause, mais cette fois comme tuteur de son frère. Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’autorité de la chose jugée ne lui est pas opposable",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il ne peut plus agir, car un jugement s’impose à tous, parties ou non",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’autorité de la chose jugée s’y oppose, car la demande est identique",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’autorité de la chose jugée s’y oppose, car c’est physiquement la même personne",
+          "correcte": false
+        }
+      ],
+      "explication": "Il faut trois identités, dont celle des parties « agissant en la même qualité ». Agir pour soi et agir au nom d’un autre, ce n’est pas la même qualité.",
+      "page": 6
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-03",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "« La loi est obscure, écrit un juge. Je suspends l’affaire jusqu’à ce que le Parlement l’interprète. » Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il applique correctement l’interdiction des arrêts de règlement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il aurait respecté la règle posée en 1790",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il devait demander au Conseil constitutionnel d’interpréter la loi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il commet un déni de justice",
+          "correcte": true
+        }
+      ],
+      "explication": "En 1790, le juge devait interroger le législateur en cas de doute. Cette pratique a été abandonnée : aujourd’hui, interpréter est un devoir.",
+      "page": 9
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-04",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Personne n’a donné d’instruction à ce juge, et nul ne fait pression sur lui. Il s’apprête pourtant à juger l’affaire de sa propre sœur. Quel principe est menacé ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Son inamovibilité",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’autorité de la chose jugée",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Son impartialité",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Son indépendance",
+          "correcte": false
+        }
+      ],
+      "explication": "L’indépendance regarde vers l’extérieur : pressions, subordination. L’impartialité regarde vers le procès : ici, un parti pris est à craindre à l’égard d’une partie.",
+      "page": 8
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-05",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un condamné vient d’être gracié. Il affirme qu’il n’a donc « jamais été condamné ». Quelles réponses sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il confond la grâce et l’amnistie",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il a raison, car la grâce efface la condamnation",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il aurait raison si la grâce avait été accordée par décret",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Sa condamnation demeure, il est seulement dispensé d’exécuter sa peine",
+          "correcte": true
+        }
+      ],
+      "explication": "Seule l’amnistie, votée par le Parlement, efface la condamnation. La grâce, accordée à titre individuel par le président de la République, laisse la condamnation intacte.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-06",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Lois rétroactives et lois de validation : quelles affirmations sont inexactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Toute loi de validation est interdite",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Toute loi rétroactive est une loi de validation",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une loi de validation doit respecter les décisions passées en force de chose jugée",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une loi de validation doit avoir une portée strictement définie",
+          "correcte": false
+        }
+      ],
+      "explication": "Il fallait cocher les erreurs. La loi rétroactive modifie la règle applicable au passé ; la loi de validation régularise un acte contesté. Celle-ci est admise sous conditions.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-07",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Quatre personnes veulent contester une décision publique devant un juge. Lesquelles se heurteront à la théorie des actes de gouvernement ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Celle qui conteste la fermeture de son restaurant par le préfet",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Celle qui conteste la promulgation d’une loi par le président de la République",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Celle qui conteste le refus de la France d’engager des négociations avec un autre État",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Celle qui conteste le refus de son permis de construire par le maire",
+          "correcte": false
+        }
+      ],
+      "explication": "Les actes diplomatiques et la promulgation des lois échappent à tout juge, même administratif, en raison de leur teneur politique. Les décisions d’un préfet ou d’un maire relèvent du juge administratif.",
+      "page": 10
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-08",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "On propose à une juge du siège un poste plus prestigieux et mieux payé dans une autre ville. Elle refuse, mais on l’y nomme d’office. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’inamovibilité est violée, même s’il s’agit d’une promotion",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La nomination est valable, car l’inamovibilité protège seulement des sanctions",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La nomination est valable, car le CSM ne donne qu’un avis simple pour le siège",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une procureure bénéficierait exactement de la même protection",
+          "correcte": false
+        }
+      ],
+      "explication": "Un magistrat du siège ne peut recevoir une nouvelle affectation sans son accord, même en avancement. Le parquet n’est pas inamovible, et l’avis simple du CSM le concerne lui, pas le siège.",
+      "page": 11
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-09",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Dans quels cas le garde des Sceaux peut-il, en droit, ne pas suivre la position du CSM ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Pour sanctionner un juge du siège",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Pour nommer un juge du siège",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Pour nommer un procureur de la République",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Pour sanctionner un magistrat du parquet",
+          "correcte": true
+        }
+      ],
+      "explication": "Pour le parquet, le CSM ne rend que des avis simples. Pour le siège, il faut un avis conforme à la nomination, et le CSM décide lui-même des sanctions. En pratique, les ministres suivent aussi les avis sur le parquet.",
+      "page": 12
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-10",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "« Depuis l’affaire Medvedyev, le parquet français ne peut plus diriger d’enquête. » Quelles corrections apporter à cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le parquet a gardé la direction des enquêtes",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’arrêt porte sur le contrôle de la détention, pas sur la conduite des enquêtes",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’arrêt a rendu les magistrats du parquet inamovibles",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le reproche tient au fait que le procureur peut ensuite poursuivre la personne détenue",
+          "correcte": true
+        }
+      ],
+      "explication": "La Cour exige que celui qui contrôle une détention soit indépendant de l’exécutif et des parties. Elle ne retire pas au parquet la direction des enquêtes, et le statut du parquet reste débattu.",
+      "page": 12
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-11",
+      "notionId": "introduction",
+      "format": "probleme",
+      "question": "Un État de l’Union abaisse l’âge de la retraite des juges à 60 ans pour les femmes et 65 ans pour les hommes. Le ministre choisit ceux qui pourront rester. Que retient la CJUE dans l’affaire polonaise de 2019 ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une discrimination fondée sur le sexe",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Aucun manquement, car l’organisation de la justice échappe au droit de l’Union",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une atteinte à l’indépendance et à l’inamovibilité des juges",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une violation du principe de gratuité de la justice",
+          "correcte": false
+        }
+      ],
+      "explication": "Double manquement : un juge dont le maintien dépend du ministre n’est plus indépendant, et l’âge diffère selon le sexe.",
+      "page": 13
+    },
+    {
+      "id": "inst-introduction-qcm-difficile-12",
+      "notionId": "introduction",
+      "format": "connaissance",
+      "question": "Quelles affirmations évitent les faux amis de l’histoire de la justice ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La justice retenue est celle que le roi exerce lui-même ou par son Conseil",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les parlements d’Ancien Régime sont des cours de justice",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "À Rome, le judex est le magistrat qui dit le droit",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Au sens strict, « judiciaire » ne couvre pas le Conseil d’État",
+          "correcte": true
+        }
+      ],
+      "explication": "À Rome, le magistrat dit le droit et le judex examine les preuves. Les parlements n’ont rien à voir avec le Parlement actuel, qui vote la loi.",
+      "page": 7
+    }
+  ]
+}
