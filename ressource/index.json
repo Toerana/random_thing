@@ -1,0 +1,276 @@
+{
+  "matieres": [
+    {
+      "id": "economie-politique",
+      "nom": "Économie politique",
+      "notions": [
+        {
+          "id": "ch1-1-menages",
+          "nom": "Les ménages",
+          "chapitre": "Chapitre 1. Les acteurs de l’économie",
+          "flashcards": [
+            "economie-politique/flashcards/ch1-1-menages-lot-1.json",
+            "economie-politique/flashcards/ch1-1-menages-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch1-1-menages-facile.json",
+            "moyen": "economie-politique/qcm/ch1-1-menages-moyen.json",
+            "difficile": "economie-politique/qcm/ch1-1-menages-difficile.json"
+          }
+        },
+        {
+          "id": "ch1-2-entreprises",
+          "nom": "Les entreprises",
+          "chapitre": "Chapitre 1. Les acteurs de l’économie",
+          "flashcards": [
+            "economie-politique/flashcards/ch1-2-entreprises-lot-1.json",
+            "economie-politique/flashcards/ch1-2-entreprises-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch1-2-entreprises-facile.json",
+            "moyen": "economie-politique/qcm/ch1-2-entreprises-moyen.json",
+            "difficile": "economie-politique/qcm/ch1-2-entreprises-difficile.json"
+          }
+        },
+        {
+          "id": "ch1-3-offre-et-demande",
+          "nom": "Offre et demande",
+          "chapitre": "Chapitre 1. Les acteurs de l’économie",
+          "flashcards": [
+            "economie-politique/flashcards/ch1-3-offre-et-demande-lot-1.json",
+            "economie-politique/flashcards/ch1-3-offre-et-demande-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch1-3-offre-et-demande-facile.json",
+            "moyen": "economie-politique/qcm/ch1-3-offre-et-demande-moyen.json",
+            "difficile": "economie-politique/qcm/ch1-3-offre-et-demande-difficile.json"
+          }
+        },
+        {
+          "id": "ch1-4-etat",
+          "nom": "L’État",
+          "chapitre": "Chapitre 1. Les acteurs de l’économie",
+          "flashcards": [
+            "economie-politique/flashcards/ch1-4-etat-lot-1.json",
+            "economie-politique/flashcards/ch1-4-etat-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch1-4-etat-facile.json",
+            "moyen": "economie-politique/qcm/ch1-4-etat-moyen.json",
+            "difficile": "economie-politique/qcm/ch1-4-etat-difficile.json"
+          }
+        },
+        {
+          "id": "ch2-1-definitions-et-mesures",
+          "nom": "Définitions et mesures",
+          "chapitre": "Chapitre 2. Le chômage",
+          "flashcards": [
+            "economie-politique/flashcards/ch2-1-definitions-et-mesures-lot-1.json",
+            "economie-politique/flashcards/ch2-1-definitions-et-mesures-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch2-1-definitions-et-mesures-facile.json",
+            "moyen": "economie-politique/qcm/ch2-1-definitions-et-mesures-moyen.json",
+            "difficile": "economie-politique/qcm/ch2-1-definitions-et-mesures-difficile.json"
+          }
+        },
+        {
+          "id": "ch2-2-analyses-theoriques",
+          "nom": "Les analyses théoriques",
+          "chapitre": "Chapitre 2. Le chômage",
+          "flashcards": [
+            "economie-politique/flashcards/ch2-2-analyses-theoriques-lot-1.json",
+            "economie-politique/flashcards/ch2-2-analyses-theoriques-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch2-2-analyses-theoriques-facile.json",
+            "moyen": "economie-politique/qcm/ch2-2-analyses-theoriques-moyen.json",
+            "difficile": "economie-politique/qcm/ch2-2-analyses-theoriques-difficile.json"
+          }
+        },
+        {
+          "id": "ch2-3-politiques-emploi",
+          "nom": "Les politiques d’emploi",
+          "chapitre": "Chapitre 2. Le chômage",
+          "flashcards": [
+            "economie-politique/flashcards/ch2-3-politiques-emploi-lot-1.json",
+            "economie-politique/flashcards/ch2-3-politiques-emploi-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/ch2-3-politiques-emploi-facile.json",
+            "moyen": "economie-politique/qcm/ch2-3-politiques-emploi-moyen.json",
+            "difficile": "economie-politique/qcm/ch2-3-politiques-emploi-difficile.json"
+          }
+        },
+        {
+          "id": "revision-1-auteurs",
+          "nom": "Les auteurs à connaître",
+          "chapitre": "Révision",
+          "flashcards": [
+            "economie-politique/flashcards/revision-1-auteurs-lot-1.json",
+            "economie-politique/flashcards/revision-1-auteurs-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/revision-1-auteurs-facile.json",
+            "moyen": "economie-politique/qcm/revision-1-auteurs-moyen.json",
+            "difficile": "economie-politique/qcm/revision-1-auteurs-difficile.json"
+          }
+        },
+        {
+          "id": "revision-2-confusions",
+          "nom": "Les confusions fréquentes",
+          "chapitre": "Révision",
+          "flashcards": [
+            "economie-politique/flashcards/revision-2-confusions-lot-1.json",
+            "economie-politique/flashcards/revision-2-confusions-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "economie-politique/qcm/revision-2-confusions-facile.json",
+            "moyen": "economie-politique/qcm/revision-2-confusions-moyen.json",
+            "difficile": "economie-politique/qcm/revision-2-confusions-difficile.json"
+          }
+        }
+      ],
+      "coursComplet": [
+        "economie-politique/qcm/cours-complet-moyen-variante-1.json",
+        "economie-politique/qcm/cours-complet-moyen-variante-2.json"
+      ]
+    },
+    {
+      "id": "institutions-juridictionnelles",
+      "nom": "Institutions juridictionnelles",
+      "notions": [
+        {
+          "id": "introduction",
+          "nom": "Qu’est-ce que juger ?",
+          "chapitre": "Introduction générale",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/introduction-lot-1.json",
+            "institutions-juridictionnelles/flashcards/introduction-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/introduction-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/introduction-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/introduction-difficile.json"
+          }
+        },
+        {
+          "id": "p1-ch1-service-public",
+          "nom": "Le service public de la Justice",
+          "chapitre": "Partie I, chapitre 1",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/p1-ch1-service-public-lot-1.json",
+            "institutions-juridictionnelles/flashcards/p1-ch1-service-public-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/p1-ch1-service-public-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/p1-ch1-service-public-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/p1-ch1-service-public-difficile.json"
+          }
+        },
+        {
+          "id": "p1-ch2-ordres-juridictionnels",
+          "nom": "Les ordres juridictionnels",
+          "chapitre": "Partie I, chapitre 2",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/p1-ch2-ordres-juridictionnels-lot-1.json",
+            "institutions-juridictionnelles/flashcards/p1-ch2-ordres-juridictionnels-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/p1-ch2-ordres-juridictionnels-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/p1-ch2-ordres-juridictionnels-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/p1-ch2-ordres-juridictionnels-difficile.json"
+          }
+        },
+        {
+          "id": "p1-ch3-gens-de-justice",
+          "nom": "Les gens de justice",
+          "chapitre": "Partie I, chapitre 3",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/p1-ch3-gens-de-justice-lot-1.json",
+            "institutions-juridictionnelles/flashcards/p1-ch3-gens-de-justice-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/p1-ch3-gens-de-justice-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/p1-ch3-gens-de-justice-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/p1-ch3-gens-de-justice-difficile.json"
+          }
+        },
+        {
+          "id": "p2-ch1-juridiction-judiciaire",
+          "nom": "La juridiction judiciaire",
+          "chapitre": "Partie II, chapitre 1",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/p2-ch1-juridiction-judiciaire-lot-1.json",
+            "institutions-juridictionnelles/flashcards/p2-ch1-juridiction-judiciaire-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/p2-ch1-juridiction-judiciaire-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/p2-ch1-juridiction-judiciaire-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/p2-ch1-juridiction-judiciaire-difficile.json"
+          }
+        },
+        {
+          "id": "p2-ch2-juridiction-administrative",
+          "nom": "La juridiction administrative",
+          "chapitre": "Partie II, chapitre 2",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/p2-ch2-juridiction-administrative-lot-1.json",
+            "institutions-juridictionnelles/flashcards/p2-ch2-juridiction-administrative-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/p2-ch2-juridiction-administrative-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/p2-ch2-juridiction-administrative-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/p2-ch2-juridiction-administrative-difficile.json"
+          }
+        },
+        {
+          "id": "fiche-1-qui-juge-quoi",
+          "nom": "Qui juge quoi ?",
+          "chapitre": "Annexes, fiche 1",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/fiche-1-qui-juge-quoi-lot-1.json",
+            "institutions-juridictionnelles/flashcards/fiche-1-qui-juge-quoi-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/fiche-1-qui-juge-quoi-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/fiche-1-qui-juge-quoi-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/fiche-1-qui-juge-quoi-difficile.json"
+          }
+        },
+        {
+          "id": "fiche-2-dates",
+          "nom": "Les dates à connaître",
+          "chapitre": "Annexes, fiche 2",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/fiche-2-dates-lot-1.json",
+            "institutions-juridictionnelles/flashcards/fiche-2-dates-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/fiche-2-dates-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/fiche-2-dates-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/fiche-2-dates-difficile.json"
+          }
+        },
+        {
+          "id": "fiche-3-decisions",
+          "nom": "Les décisions à connaître",
+          "chapitre": "Annexes, fiche 3",
+          "flashcards": [
+            "institutions-juridictionnelles/flashcards/fiche-3-decisions-lot-1.json",
+            "institutions-juridictionnelles/flashcards/fiche-3-decisions-lot-2.json"
+          ],
+          "qcm": {
+            "facile": "institutions-juridictionnelles/qcm/fiche-3-decisions-facile.json",
+            "moyen": "institutions-juridictionnelles/qcm/fiche-3-decisions-moyen.json",
+            "difficile": "institutions-juridictionnelles/qcm/fiche-3-decisions-difficile.json"
+          }
+        }
+      ],
+      "coursComplet": [
+        "institutions-juridictionnelles/qcm/cours-complet-moyen-variante-1.json",
+        "institutions-juridictionnelles/qcm/cours-complet-moyen-variante-2.json"
+      ]
+    }
+  ]
+}
