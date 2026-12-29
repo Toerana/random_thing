@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch2-3-politiques-emploi-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-3-politiques-emploi",
+    "nom": "Les politiques d’emploi",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "Flashcards, lot 2 : Les politiques d’emploi",
+  "lot": 2,
+  "theme": "Partage du travail et politiques macroéconomiques",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-01",
+      "recto": "Que signifie Y = P·d·N dans l’analyse du partage du travail ?",
+      "verso": "Production = productivité horaire × durée du travail × nombre de travailleurs.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-02",
+      "recto": "Comment calcule-t-on la variation de l’emploi à partir des taux de croissance ?",
+      "verso": "Variation de l’emploi = variation de la production − variation de la productivité − variation de la durée du travail.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-03",
+      "recto": "À quelle condition le partage du travail crée-t-il des emplois ?",
+      "verso": "Que la productivité augmente peu. Moins fatigués, les salariés produisent plus par heure, ce qui réduit les embauches.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-04",
+      "recto": "Quelles politiques une relance keynésienne combine-t-elle ?",
+      "verso": "Une politique monétaire expansive (baisse des taux) et une politique budgétaire expansive (embauches et commandes publiques).",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-05",
+      "recto": "Quelle est la logique des politiques de l’offre ?",
+      "verso": "Maîtriser les prix et les dépenses publiques : moins d’inflation, plus de ventes, plus d’emploi.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-06",
+      "recto": "Qu’est-ce que l’effet d’éviction ?",
+      "verso": "L’État emprunte, les taux d’intérêt montent et l’investissement privé recule. La dépense publique remplace la dépense privée.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-07",
+      "recto": "Pourquoi le bilan des relances des années 1970 est-il médiocre ?",
+      "verso": "Notamment parce que chaque pays relançait seul.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-08",
+      "recto": "Qu’est-ce que l’effet d’aubaine ?",
+      "verso": "L’embauche aurait eu lieu même sans l’aide.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-09",
+      "recto": "Subventions à l’emploi : qu’est-ce que l’effet de substitution ?",
+      "verso": "Un salarié aidé en remplace un autre.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-2-10",
+      "recto": "Qu’est-ce que le tassement des salaires ?",
+      "verso": "L’employeur hésite à augmenter ses salariés pour ne pas perdre l’exonération de charges.",
+      "page": 37
+    }
+  ]
+}

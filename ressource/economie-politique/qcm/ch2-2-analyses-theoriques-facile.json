@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch2-2-analyses-theoriques-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-2-analyses-theoriques",
+    "nom": "Les analyses théoriques",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM facile : Les analyses théoriques",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-01",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Pour l’approche libérale, le chômage est avant tout :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "volontaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "involontaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "nécessaire au capitalisme",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "lié à deux marchés du travail cloisonnés",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour les libéraux, celui qui refuse le salaire du marché choisit de ne pas travailler. Le chômage involontaire est l’idée de Keynes.",
+      "page": 26
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-02",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Selon Say, pourquoi un chômage général et durable est-il impossible ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Parce que l’État embauche les chômeurs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Parce que produire crée des revenus qui servent à acheter d’autres produits",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Parce que la population augmente moins vite que la production",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Parce que les salaires sont fixés par la loi",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour Say, la production crée sa propre demande.",
+      "page": 26
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-03",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Qu’est-ce que le salaire réel ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le salaire minimum fixé par la loi",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le salaire inscrit sur le contrat",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le salaire après paiement de l’impôt",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le pouvoir d’achat du salaire",
+          "correcte": true
+        }
+      ],
+      "explication": "Le salaire réel rapporte le salaire aux prix (w/p). Le montant inscrit sur le contrat est le salaire nominal.",
+      "page": 27
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-04",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Dans la théorie du job search, comment appelle-t-on le chômage dû au temps de recherche ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le chômage structurel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le chômage keynésien",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage frictionnel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le chômage classique",
+          "correcte": false
+        }
+      ],
+      "explication": "Personne ne connaît d’emblée toutes les offres : chercher prend du temps, et ce temps est le chômage frictionnel.",
+      "page": 28
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-05",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Que réunit le chômage naturel de Friedman ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le chômage répétitif et le chômage d’exclusion",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le chômage frictionnel et le chômage structurel",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le sous-emploi et le halo du chômage",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le chômage classique et le chômage keynésien",
+          "correcte": false
+        }
+      ],
+      "explication": "Même avec des marchés équilibrés, un chômage subsiste à cause de l’information, de la mobilité et des compétences.",
+      "page": 29
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-06",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Que relie la courbe de Beveridge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux de chômage et le taux d’emplois vacants",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les dépenses publiques et le PIB",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le taux de chômage et le taux d’inflation",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le salaire réel et la quantité de travail",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle est décroissante : quand les emplois vacants sont nombreux, les chômeurs le sont moins.",
+      "page": 29
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-07",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Pour Keynes, de quoi dépend le niveau d’emploi ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Du montant du salaire minimum",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Du nombre de candidats à l’embauche",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Du temps passé à chercher un emploi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "De ce que l’entreprise pense vendre",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est la demande effective : l’entreprise embauche selon les ventes qu’elle anticipe.",
+      "page": 30
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-08",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Quelle est l’idée du salaire d’efficience ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un salaire plus élevé réduit toujours l’effort",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le salaire doit baisser dès que le chômage augmente",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un salaire plus élevé peut améliorer la productivité",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le salaire doit être fixé par l’État",
+          "correcte": false
+        }
+      ],
+      "explication": "Le salaire influence la productivité : mieux payé, le salarié travaille mieux, reste plus longtemps ou craint davantage de perdre sa place.",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-09",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Qu’est-ce que l’effet d’hystérèse ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un effet qui s’annule à long terme",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un effet qui persiste après la disparition de sa cause",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un effet qui touche seulement les salariés en poste",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un effet qui disparaît avant sa cause",
+          "correcte": false
+        }
+      ],
+      "explication": "Appliquée au chômage, l’hystérèse signifie qu’un choc temporaire peut le relever durablement.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-facile-10",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Chez Marx, que désigne l’armée de réserve ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les capitaux accumulés par les entreprises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les soldats démobilisés après une guerre",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les salariés les plus qualifiés",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les chômeurs, qui pèsent sur les salaires",
+          "correcte": true
+        }
+      ],
+      "explication": "La présence de chômeurs maintient des salaires bas, ce qui aide les capitalistes à préserver leur profit.",
+      "page": 33
+    }
+  ]
+}

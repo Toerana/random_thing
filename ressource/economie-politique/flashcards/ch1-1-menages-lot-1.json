@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-1-menages-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-1-menages",
+    "nom": "Les ménages",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 1 : Les ménages",
+  "lot": 1,
+  "theme": "Revenus, patrimoine et redistribution",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-01",
+      "recto": "Qu’est-ce qu’un ménage au sens économique ?",
+      "verso": "L’ensemble des personnes qui occupent un même logement à titre de résidence habituelle, avec ou sans lien de parenté. Une personne seule ou une colocation forment un ménage.",
+      "page": 4
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-02",
+      "recto": "Que rémunère le profit ?",
+      "verso": "Le capital engagé, la prise de risque et l’innovation.",
+      "page": 4
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-03",
+      "recto": "Qu’est-ce que le SMIC et sur quoi est-il indexé ?",
+      "verso": "Le salaire horaire en dessous duquel aucun salarié ne peut être rémunéré. Il est indexé sur l’inflation.",
+      "page": 5
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-04",
+      "recto": "Qu’est-ce que le capital humain (Becker) ?",
+      "verso": "L’ensemble des connaissances, compétences et qualifications, ainsi que l’état de santé, qui augmentent la capacité à produire.",
+      "page": 5
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-05",
+      "recto": "Selon Becker, jusqu’à quand un individu se forme-t-il ?",
+      "verso": "Tant que le gain marginal attendu (un salaire futur plus élevé) dépasse le coût marginal : frais directs et surtout salaire auquel il renonce pendant ses études.",
+      "page": 6
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-06",
+      "recto": "Quelles sont les trois limites de la théorie du capital humain ?",
+      "verso": "Le rôle des institutions (entreprises qui paient mieux, syndicats), la discrimination et l’accès inégal à la formation.",
+      "page": 6
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-07",
+      "recto": "Qu’est-ce que la discrimination statistique ?",
+      "verso": "Un préjugé appliqué à tout un groupe. Refuser de l’embaucher le laisse sans emploi et semble confirmer le préjugé : c’est une prophétie autoréalisatrice.",
+      "page": 6
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-08",
+      "recto": "Pourquoi le patrimoine moyen (446 000 €) dépasse-t-il largement le patrimoine médian (185 000 €) ?",
+      "verso": "La moyenne est tirée vers le haut par les plus riches : les 10 % les plus fortunés détiennent 54 % du total.",
+      "page": 6
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-09",
+      "recto": "Comment calcule-t-on le revenu disponible ?",
+      "verso": "Revenu primaire − prélèvements obligatoires + revenus de transfert. Il sert à consommer ou à épargner.",
+      "page": 7
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-1-10",
+      "recto": "Quel est l’effet de la redistribution élargie sur l’écart entre ménages pauvres et aisés ?",
+      "verso": "Avant transferts, l’écart est de 1 à 18. Après redistribution élargie, il n’est plus que de 1 à 3. On ajoute alors aux transferts monétaires la valeur des services publics (école, santé).",
+      "page": 7
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "eco-revision-2-confusions-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-2-confusions",
+    "nom": "Les confusions fréquentes",
+    "chapitre": "Révision"
+  },
+  "titre": "QCM difficile : Les confusions fréquentes",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-01",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "L’inflation est passée de 8 % à 3 %. Un client s’étonne : « Si l’inflation baisse, pourquoi les prix ne baissent-ils pas ? » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’inflation mesure la vitesse de hausse des prix, pas leur niveau",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les prix ont bien baissé, de 5 %, mais les commerçants ne le montrent pas",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le mot « désinflation » désigne justement la baisse des prix",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les prix finiront par baisser, car ils suivent l’inflation avec un an de retard",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Il s’agit d’une désinflation, et non d’une déflation",
+          "correcte": true
+        }
+      ],
+      "explication": "À 3 % d’inflation, les prix montent toujours. Ils ne baissent qu’en cas de déflation.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-02",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Un milliardaire consomme 1 % de son revenu. Un étudiant consomme 110 % du sien. Quelles conclusions ces deux chiffres permettent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’étudiant contredit Keynes, pour qui la propension à consommer est inférieure à 1",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Rien de certain sur la part que chacun consommerait d’un euro de plus",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le milliardaire dépense moins d’argent que l’étudiant",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La propension moyenne à consommer de l’étudiant est supérieure à 1",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La propension marginale à consommer du milliardaire est de 0,01",
+          "correcte": false
+        }
+      ],
+      "explication": "Ces chiffres sont des propensions moyennes. Chez Keynes, c’est la propension marginale qui est comprise entre 0 et 1. Un faible pourcentage d’un revenu énorme peut représenter une grosse dépense.",
+      "page": 9
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-03",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Dans une ville, le taux de chômage est de 8 %. Le maire en déduit que 92 % des habitants en âge de travailler ont un emploi. Quelles erreurs commet-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il oublie que le taux d’emploi est toujours inférieur au taux de chômage",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il aurait dû soustraire le taux d’activité, et non le taux de chômage",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il traite les deux taux comme s’ils avaient le même dénominateur",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il oublie les inactifs",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Aucune : les deux taux sont complémentaires",
+          "correcte": false
+        }
+      ],
+      "explication": "92 % des actifs ont un emploi, pas 92 % des habitants en âge de travailler. Étudiants, retraités et découragés ne sont ni en emploi ni au chômage.",
+      "page": 24
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-04",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Depuis dix ans, un pays réduit son déficit chaque année, sans jamais atteindre l’équilibre. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Sa dette a augmenté chaque année",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Sa dette est restée stable, puisque le déficit se réduit",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Sa dette augmente de moins en moins vite",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il est passé d’un déficit à un excédent",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Sa dette a diminué chaque année",
+          "correcte": false
+        }
+      ],
+      "explication": "Tant qu’il y a un déficit, on ajoute au stock. On en ajoute seulement de moins en moins. Le raisonnement est le même que pour l’inflation et le niveau des prix.",
+      "page": 20
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-05",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Le prix des masques double parce que tout le monde en veut. Les fabricants en produisent alors davantage, sans changer leurs méthodes. Que deviennent les courbes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Aucune courbe ne se déplace, seul le prix a changé",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Du côté de l’offre, on glisse le long de la courbe",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Du côté de la demande, on glisse seulement le long de la courbe",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La courbe d’offre se déplace vers la droite",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La courbe de demande se déplace",
+          "correcte": true
+        }
+      ],
+      "explication": "Le besoin de masques est un facteur autre que le prix : la demande se déplace. Les fabricants, eux, réagissent au prix du bien : ils glissent le long de leur courbe d’offre.",
+      "page": 16
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-06",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Une personne peut être à la fois très vulnérable et très employable. Que décrit cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle finit par connaître un chômage d’exclusion",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle perd souvent son emploi, mais en retrouve vite un autre",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle perd rarement son emploi, mais reste longtemps au chômage quand cela arrive",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle connaît plutôt des épisodes de chômage courts et répétés",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Rien : les deux notions s’excluent",
+          "correcte": false
+        }
+      ],
+      "explication": "Vulnérabilité forte : elle entre souvent au chômage. Employabilité forte : elle en sort vite. C’est le profil du chômage répétitif.",
+      "page": 25
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-07",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Le mot « substitution » apparaît à plusieurs endroits du cours. Quels sens y a-t-il vraiment ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Remplacer un salarié ordinaire par un salarié dont l’embauche est aidée",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Remplacer l’investissement privé par la dépense publique",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Embaucher grâce à une aide quelqu’un que l’on aurait embauché sans elle",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Épargner moins, parce que son épargne rapporte déjà assez",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Reporter sa consommation, parce qu’épargner rapporte plus",
+          "correcte": true
+        }
+      ],
+      "explication": "Les autres phrases décrivent l’effet d’éviction, l’effet de revenu et l’effet d’aubaine.",
+      "page": 37
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-08",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Pour faire reculer un chômage classique, un pays limite fortement les salaires. Un an plus tard, les magasins sont déserts et le chômage remonte. Comment l’expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les salaires plus bas ont réduit la consommation",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le premier diagnostic était forcément faux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage est devenu keynésien",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le chômage est resté classique : il fallait limiter encore plus les salaires",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Les entreprises manquent désormais de rentabilité, et non de clients",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours décrit ce passage : une politique de rigueur limite les salaires, la consommation chute et les débouchés manquent. D’où l’intérêt de combiner offre et demande.",
+      "page": 32
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-09",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "« Un bien est élastique ou il ne l’est pas, une fois pour toutes. » Que répond le cours ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La demande d’essence devient moins élastique avec le temps",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’élasticité est la même en tout point d’une même droite de demande",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La demande d’automobiles devient plus élastique avec le temps",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’élasticité dépend de la durabilité du bien",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’élasticité dépend du temps écoulé depuis la variation du prix",
+          "correcte": true
+        }
+      ],
+      "explication": "Essence : de plus en plus élastique. Automobile : de moins en moins. Et sur une même droite, l’élasticité change selon le point où l’on se trouve.",
+      "page": 19
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-difficile-10",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "« Les entreprises n’offrent pas assez de travail », déplore un journaliste. Comment le dire dans le vocabulaire des économistes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’offre de travail est insuffisante",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La demande de travail est insuffisante",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les ménages offrent plus de travail que les entreprises n’en demandent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La demande de travail dépasse l’offre de travail",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Les ménages ne demandent pas assez de travail",
+          "correcte": false
+        }
+      ],
+      "explication": "L’entreprise demande du travail, le ménage en offre. Le chômage correspond donc à une offre de travail supérieure à la demande.",
+      "page": 27
+    }
+  ]
+}

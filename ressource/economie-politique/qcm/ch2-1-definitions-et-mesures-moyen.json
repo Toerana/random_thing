@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-1-definitions-et-mesures",
+    "nom": "Définitions et mesures",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM moyen : Définitions et mesures",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-01",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Un pays compte 500 personnes en âge de travailler, dont 360 en emploi et 40 chômeurs. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le pays compte 140 inactifs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le taux de chômage est de 10 %",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le taux d’emploi est de 90 %",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le taux d’activité est de 80 %",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le taux de chômage est de 8 %",
+          "correcte": false
+        }
+      ],
+      "explication": "Population active : 360 + 40 = 400. Chômage : 40 ÷ 400 = 10 %. Activité : 400 ÷ 500 = 80 %. Emploi : 360 ÷ 500 = 72 %. Il y a 100 inactifs.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-02",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Marc a perdu son emploi il y a deux mois et cherche activement un CDI. Pendant la semaine de référence, il a donné deux heures de cours rémunérés. Comment le BIT le classe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Parmi les actifs occupés",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Parmi les inactifs, car deux heures de travail ne suffisent pas",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Parmi les chômeurs, puisqu’il cherche activement un emploi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Dans le halo du chômage, en attendant son CDI",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Dans la population active",
+          "correcte": true
+        }
+      ],
+      "explication": "Une heure de travail suffit pour être actif occupé, même si l’on cherche un autre emploi. Il fait donc partie de la population active, mais pas des chômeurs.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-03",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Le taux de chômage est de 8 % pour toute la population, de 20 % chez les jeunes et de 4 % chez les cadres. Quelles lectures sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un chômage relatif inférieur à 1 signale un groupe plus touché que la moyenne",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les cadres sont deux fois moins touchés que la moyenne",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage relatif des jeunes est de 2,5",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les jeunes sont cinq fois plus touchés que la moyenne",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le chômage relatif des cadres est de 2",
+          "correcte": false
+        }
+      ],
+      "explication": "Jeunes : 20 ÷ 8 = 2,5. Cadres : 4 ÷ 8 = 0,5. On compare toujours à la moyenne de la population, pas à un autre groupe.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-04",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Un pays compte 28 millions d’actifs et 2 millions de chômeurs, dont 700 000 cherchent un emploi depuis plus d’un an. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux de chômage de longue durée se calcule parmi les actifs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les 700 000 personnes concernées sont devenues inactives",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le taux de chômage est d’environ 7 %",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le taux de chômage de longue durée est de 2,5 %",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le taux de chômage de longue durée est de 35 %",
+          "correcte": true
+        }
+      ],
+      "explication": "Longue durée : 700 000 ÷ 2 000 000 = 35 %, car on calcule parmi les chômeurs. Chômage : 2 ÷ 28 ≈ 7,1 %.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-05",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Deux pays ont un taux de chômage de 9 %. Dans le premier, les chômeurs retrouvent un emploi en trois mois. Dans le second, il leur faut deux ans. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un même taux de chômage cache des réalités différentes",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Dans les deux pays, chaque actif a 9 % de risque d’être au chômage",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La situation sociale est la même, puisque les taux sont égaux",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’employabilité des chômeurs est plus faible dans le second pays",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le taux de sortie du chômage est plus élevé dans le second pays",
+          "correcte": false
+        }
+      ],
+      "explication": "Le taux de chômage est une moyenne : il masque la durée et les écarts entre groupes. Un chômage long révèle un faible taux de sortie, donc une faible employabilité.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-06",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Pourquoi les chiffres de l’INSEE et de France Travail diffèrent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les chiffres de France Travail dépendent aussi des règles d’inscription",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "France Travail applique les critères du BIT, contrairement à l’INSEE",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’un des deux mesure aussi le travail non déclaré",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’un vient d’une enquête, l’autre d’inscriptions administratives",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’INSEE compte seulement les chômeurs indemnisés",
+          "correcte": false
+        }
+      ],
+      "explication": "Les deux populations se recouvrent mal. Aucun des deux chiffres ne décrit toute la précarité, comme le travail non déclaré ou le découragement.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-07",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Quelles affirmations décrivent bien le chômage en France ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La courbe du chômage des cadres suit de près la conjoncture",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le taux de chômage des femmes a rejoint celui des hommes vers 2010",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage est resté proche de 3 % entre 1975 et 1995",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le taux de chômage des 50 ans ou plus est le plus élevé",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Les ouvriers et les employés subissent le plus la conjoncture",
+          "correcte": true
+        }
+      ],
+      "explication": "Le chômage est passé d’environ 3 % en 1975 à plus de 10 % au milieu des années 1990. La courbe des cadres reste basse et stable.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-08",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Nadia travaille 15 heures par semaine et voudrait un temps plein. Karim voudrait travailler, mais il a cessé de chercher. Comment les classer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Karim est compté dans le taux de chômage",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Nadia est en sous-emploi",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Karim fait partie du halo du chômage",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Karim est en sous-emploi, puisqu’il ne travaille pas assez",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Nadia compte pour une demi-chômeuse dans les statistiques",
+          "correcte": false
+        }
+      ],
+      "explication": "Nadia est une active occupée, Karim un inactif. Ces deux zones grises échappent au taux de chômage.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-09",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Comment lit-on la vulnérabilité et l’employabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’employabilité augmente avec la qualification",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La vulnérabilité est surtout élevée dans les emplois très qualifiés",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La vulnérabilité se lit dans le taux d’entrée au chômage",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La vulnérabilité mesure la chance de retrouver un emploi",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’employabilité se lit dans le taux d’entrée au chômage",
+          "correcte": false
+        }
+      ],
+      "explication": "Entrée au chômage : vulnérabilité, forte dans les emplois peu qualifiés. Sortie du chômage : employabilité.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-moyen-10",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Le taux de chômage des 50 ans ou plus est de 5 %, contre 8 % en moyenne. Peut-on dire que les seniors s’en sortent bien sur le marché du travail ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Non, car leur chômage relatif est supérieur à 1",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Oui, car leur chômage relatif est supérieur à 1",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Oui, car un faible taux de chômage signifie un taux d’emploi élevé",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Non, car beaucoup ont quitté le marché du travail et ne sont plus comptés comme chômeurs",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Non, car leur taux d’activité est lui aussi faible",
+          "correcte": true
+        }
+      ],
+      "explication": "Leur chômage relatif est de 5 ÷ 8, donc inférieur à 1. Mais leur problème est l’emploi : ceux qui ne cherchent plus disparaissent du taux de chômage.",
+      "page": 25
+    }
+  ]
+}

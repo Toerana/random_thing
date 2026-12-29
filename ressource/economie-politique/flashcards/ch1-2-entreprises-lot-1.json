@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-2-entreprises-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-2-entreprises",
+    "nom": "Les entreprises",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 1 : Les entreprises",
+  "lot": 1,
+  "theme": "Marchés, barrières et cartels",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-01",
+      "recto": "Oligopole ou oligopsone : qui est peu nombreux ?",
+      "verso": "Oligopole : quelques vendeurs face à de nombreux acheteurs. Oligopsone : quelques acheteurs face à de nombreux vendeurs.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-02",
+      "recto": "Qu’est-ce qu’un monopole bilatéral ? Donne un exemple.",
+      "verso": "Un seul vendeur face à un seul acheteur. Exemple : l’armement et l’État.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-03",
+      "recto": "De quoi dépend la concurrence selon la théorie des marchés contestables ?",
+      "verso": "De la possibilité d’entrer sur le marché et d’en sortir sans coûts irrécupérables, pas du nombre d’entreprises. La menace d’un entrant suffit à maintenir des prix bas.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-04",
+      "recto": "Déréglementer, est-ce supprimer les règles ?",
+      "verso": "Non. C’est ouvrir le marché avec les mêmes règles pour tous.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-05",
+      "recto": "Qu’est-ce qu’une économie d’échelle ?",
+      "verso": "Plus on produit, plus le coût unitaire baisse, car les coûts fixes se répartissent sur plus d’unités.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-06",
+      "recto": "Quelles sont les quatre barrières à l’entrée naturelles ?",
+      "verso": "Les normes juridiques, les économies d’échelle, l’avance technologique et la différenciation du produit. Elles ne sont pas condamnables.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-07",
+      "recto": "Différenciation objective ou subjective ?",
+      "verso": "Objective : la différence est réelle (Ferrari et Dacia). Subjective : elle vient du marketing (Nespresso, Nike, Coca-Cola).",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-08",
+      "recto": "Prix limite ou prix prédateur ?",
+      "verso": "Prix limite : assez bas pour dissuader les entrants. Prix prédateur : vendre à perte pour éliminer les concurrents, puis remonter les prix.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-09",
+      "recto": "À quelles conditions un cartel fonctionne-t-il ?",
+      "verso": "Peu d’acteurs, des produits homogènes et une demande peu élastique.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-1-10",
+      "recto": "Pourquoi « remboursé si vous trouvez moins cher » peut-il stabiliser un cartel ?",
+      "verso": "Le client qui réclame le remboursement signale, sans le savoir, l’entreprise qui triche sur le prix convenu.",
+      "page": 13
+    }
+  ]
+}

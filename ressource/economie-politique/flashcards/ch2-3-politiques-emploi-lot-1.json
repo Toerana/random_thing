@@ -1,0 +1,73 @@
+{
+  "id": "eco-ch2-3-politiques-emploi-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-3-politiques-emploi",
+    "nom": "Les politiques d’emploi",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "Flashcards, lot 1 : Les politiques d’emploi",
+  "lot": 1,
+  "theme": "Indemnisation, formation et politiques malthusiennes",
+  "nombreCartes": 9,
+  "cartes": [
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-01",
+      "recto": "Assurance ou assistance : qui finance, qui y a droit ?",
+      "verso": "Assurance : cotisations sur les salaires, il faut avoir cotisé assez longtemps. Assistance : impôt, il faut être dans le besoin.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-02",
+      "recto": "Quel système d’indemnisation la France applique-t-elle ?",
+      "verso": "Un système mixte, comme l’Allemagne et le Royaume-Uni.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-03",
+      "recto": "Pourquoi l’indemnisation pourrait-elle créer du chômage ?",
+      "verso": "La recherche d’emploi dure plus longtemps, le chômage fait moins peur (il faut payer plus pour motiver) et le salaire de réservation augmente.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-04",
+      "recto": "Quels sont les trois arguments des défenseurs de l’indemnisation ?",
+      "verso": "Un devoir moral, un stabilisateur automatique et une baisse du chômage structurel, car le chômeur a le temps de trouver un emploi adapté.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-05",
+      "recto": "Pourquoi les allocations chômage sont-elles un stabilisateur automatique ?",
+      "verso": "En récession, elles soutiennent la consommation, donc la production.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-06",
+      "recto": "Quels sont les deux volets de la formation et des aides à l’emploi ?",
+      "verso": "Les aides à l’emploi (contrats aidés, alternance) et la formation professionnelle, qui adapte les compétences aux secteurs qui recrutent.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-07",
+      "recto": "Quelle est la logique des politiques malthusiennes de l’emploi ?",
+      "verso": "L’emploi est limité : on réduit donc le nombre de personnes qui en cherchent, ou on le partage.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-08",
+      "recto": "Quels sont les trois moyens de réduire la population active ?",
+      "verso": "Limiter l’immigration, avancer l’âge de la retraite et retarder l’entrée des jeunes sur le marché du travail.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-flashcards-1-09",
+      "recto": "Quelle est la limite générale de la réduction de la population active ?",
+      "verso": "Moins d’actifs, c’est aussi moins de production. Les pays au taux d’activité élevé sont souvent ceux où le chômage est bas.",
+      "page": 36
+    }
+  ]
+}

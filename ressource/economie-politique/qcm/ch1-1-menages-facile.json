@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch1-1-menages-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-1-menages",
+    "nom": "Les ménages",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM facile : Les ménages",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-01",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Qu’est-ce qu’un ménage au sens économique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les membres d’une même famille, même s’ils vivent dans des logements séparés",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un couple marié ou pacsé qui vit avec ses enfants",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un groupe d’au moins deux personnes ayant un lien de parenté",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les personnes qui occupent un même logement à titre de résidence habituelle",
+          "correcte": true
+        }
+      ],
+      "explication": "Le lien de parenté ne compte pas : une personne seule ou une colocation forment aussi un ménage.",
+      "page": 4
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-02",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Pour Marx, d’où vient le profit ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Du talent d’innovation de l’entrepreneur",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "De la rémunération normale du risque",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "D’une valeur prise aux salariés",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Des intérêts versés par les banques",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour Marx, seul le travail crée de la valeur. Le profit est une plus-value prise aux salariés.",
+      "page": 4
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-03",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Sur quoi le SMIC est-il indexé ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Sur les bénéfices des entreprises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sur l’inflation",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Sur le nombre de salariés",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Sur le taux de chômage",
+          "correcte": false
+        }
+      ],
+      "explication": "Le SMIC suit l’inflation, afin de protéger le pouvoir d’achat des salariés les moins payés.",
+      "page": 5
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-04",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Comment Gary Becker nomme-t-il les connaissances et compétences qui augmentent la capacité à produire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le capital humain",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le capital culturel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La productivité marginale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le patrimoine",
+          "correcte": false
+        }
+      ],
+      "explication": "Le capital humain regroupe connaissances, compétences, qualifications et état de santé. Se former est un investissement.",
+      "page": 5
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-05",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Quelle formule donne le revenu disponible d’un ménage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Revenu primaire − consommation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Revenu primaire + prélèvements obligatoires − revenus de transfert",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Salaires + bénéfices + revenus du patrimoine",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Revenu primaire − prélèvements obligatoires + revenus de transfert",
+          "correcte": true
+        }
+      ],
+      "explication": "On retire du revenu primaire les impôts et cotisations, puis on ajoute les aides. La somme des salaires, bénéfices et revenus du patrimoine correspond au revenu primaire.",
+      "page": 7
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-06",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Une famille mange les légumes de son propre potager. De quel type de consommation s’agit-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "De l’autoconsommation",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "D’une consommation non marchande",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "D’une consommation marchande",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "D’une consommation intermédiaire",
+          "correcte": false
+        }
+      ],
+      "explication": "Le ménage consomme ce qu’il a lui-même produit : c’est la définition de l’autoconsommation.",
+      "page": 8
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-07",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "À quoi sert l’épargne de précaution ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À obtenir un gain",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "À se protéger d’un imprévu",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "À payer les impôts de l’année",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À rembourser un crédit immobilier",
+          "correcte": false
+        }
+      ],
+      "explication": "L’épargne de précaution protège d’un aléa. Chercher un gain relève de l’épargne de spéculation.",
+      "page": 8
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-08",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Dans la fonction keynésienne C = c·Y + C₀, que représente C₀ ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’épargne accumulée par le ménage",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La propension marginale à consommer",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La consommation incompressible, même sans revenu",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La consommation de l’année précédente",
+          "correcte": false
+        }
+      ],
+      "explication": "C₀ est la part de la consommation qui ne dépend pas du revenu. La propension marginale à consommer est le petit c.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-09",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Selon la théorie du cycle de vie, que fait un ménage à la retraite ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il emprunte pour la première fois",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il désépargne",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il réduit sa consommation autant que son revenu",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il épargne plus que pendant sa vie active",
+          "correcte": false
+        }
+      ],
+      "explication": "À la retraite, le revenu passe sous la consommation. Le ménage puise dans son épargne pour garder un niveau de consommation régulier.",
+      "page": 10
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-facile-10",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Pour Friedman, de quoi dépend la consommation d’un ménage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "De son revenu transitoire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "De son revenu du mois en cours",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "De son revenu permanent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "De son patrimoine immobilier",
+          "correcte": false
+        }
+      ],
+      "explication": "Le revenu permanent est le revenu moyen anticipé sur une longue période. Un gain ponctuel, dit transitoire, est surtout épargné.",
+      "page": 11
+    }
+  ]
+}

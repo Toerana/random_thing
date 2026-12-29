@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-3-offre-et-demande-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-3-offre-et-demande",
+    "nom": "Offre et demande",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 2 : Offre et demande",
+  "lot": 2,
+  "theme": "Les élasticités",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-01",
+      "recto": "Que mesure une élasticité ?",
+      "verso": "La variation, en pourcentage, d’une variable quand une autre augmente de 1 %. Les pourcentages évitent les problèmes d’unité et d’échelle.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-02",
+      "recto": "Quelle est la formule de l’élasticité-prix de la demande ?",
+      "verso": "Variation de la quantité en % ÷ variation du prix en %, soit (P/Q) × (ΔQ/ΔP). Elle est normalement négative.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-03",
+      "recto": "Demande élastique ou inélastique : quelle valeur, quelle courbe ?",
+      "verso": "Élastique : valeur absolue supérieure à 1, courbe plutôt plate. Inélastique : inférieure à 1, courbe plutôt verticale.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-04",
+      "recto": "À quoi ressemble une demande infiniment élastique ? Et complètement inélastique ?",
+      "verso": "Infiniment élastique : une droite horizontale. Complètement inélastique : une droite verticale.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-05",
+      "recto": "Le prix de l’essence augmente de 20 % et la quantité baisse de 8 %. Quelle est l’élasticité ?",
+      "verso": "−8 ÷ 20 = −0,4. La demande est inélastique.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-06",
+      "recto": "Quel lien entre élasticité-prix et pouvoir de marché ?",
+      "verso": "Une faible élasticité donne un fort pouvoir de marché : on peut augmenter ses prix sans perdre beaucoup de clients (tabac, médicaments, luxe).",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-07",
+      "recto": "Quel est le signe de l’élasticité-prix croisée ?",
+      "verso": "Positif pour des biens substituables, négatif pour des biens complémentaires.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-08",
+      "recto": "Quel est le signe de l’élasticité-revenu d’un bien inférieur ?",
+      "verso": "Négatif : quand le revenu augmente, la quantité demandée baisse.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-09",
+      "recto": "Essence : la demande est-elle plus sensible au prix à court ou à long terme ?",
+      "verso": "À long terme, car on trouve des substituts (covoiturage, train, voiture électrique). À court terme, on n’en a pas.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-2-10",
+      "recto": "Automobile : la demande est-elle plus sensible au prix à court ou à long terme ?",
+      "verso": "À court terme, car on peut reporter l’achat d’un bien durable. À long terme, il faut bien le remplacer.",
+      "page": 19
+    }
+  ]
+}

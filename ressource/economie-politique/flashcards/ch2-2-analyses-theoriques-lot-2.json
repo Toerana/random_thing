@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch2-2-analyses-theoriques-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-2-analyses-theoriques",
+    "nom": "Les analyses théoriques",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "Flashcards, lot 2 : Les analyses théoriques",
+  "lot": 2,
+  "theme": "Keynes, déséquilibre, hétérodoxes et inégalités",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-01",
+      "recto": "D’où vient le chômage selon Keynes, et pourquoi baisser les salaires l’aggrave-t-il ?",
+      "verso": "D’une demande insuffisante sur le marché des biens. Baisser les salaires réduit la consommation, donc la production et l’emploi.",
+      "page": 30
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-02",
+      "recto": "Quelle est l’idée centrale du salaire d’efficience ?",
+      "verso": "Le salaire influence la productivité. L’entreprise peut avoir intérêt à payer plus que le marché, ce qui rend les salaires rigides et crée du chômage.",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-03",
+      "recto": "Quels sont les quatre modèles du salaire d’efficience dans les pays riches ?",
+      "verso": "Le tire-au-flanc (aléa moral), l’antisélection, la rotation et le modèle sociologique (don et contre-don).",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-04",
+      "recto": "Qu’est-ce que le contrat implicite ?",
+      "verso": "L’employeur garantit un salaire stable au salarié, qui a une aversion pour le risque, et ajuste l’emploi. C’est une logique d’assurance.",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-05",
+      "recto": "Pourquoi les insiders obtiennent-ils un salaire élevé ?",
+      "verso": "Les remplacer coûte cher, et ils peuvent refuser de former les nouveaux. Les outsiders, qui cherchent un emploi, en paient le prix.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-06",
+      "recto": "Chômage keynésien ou classique chez Malinvaud : quelle cause, quel remède ?",
+      "verso": "Keynésien : on ne vend pas assez, il faut une politique de demande. Classique : produire n’est pas rentable, il faut une politique d’offre.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-07",
+      "recto": "Qu’est-ce que l’effet d’hystérèse ?",
+      "verso": "Un choc temporaire augmente le chômage, qui ne revient pas ensuite à son niveau initial. L’effet persiste après la disparition de sa cause.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-08",
+      "recto": "Quel rôle joue l’armée de réserve chez Marx ?",
+      "verso": "Les chômeurs pèsent sur les salaires, ce qui aide les capitalistes à maintenir leur profit.",
+      "page": 33
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-09",
+      "recto": "Marché primaire ou secondaire du travail ?",
+      "verso": "Primaire : emplois stables, bien payés, avec des promotions. Secondaire : emplois précaires, mal payés. Les deux sont hermétiques.",
+      "page": 33
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-2-10",
+      "recto": "Quand le progrès technique est-il biaisé ?",
+      "verso": "Quand il augmente surtout la productivité des travailleurs qualifiés. La demande de travail peu qualifié recule alors.",
+      "page": 35
+    }
+  ]
+}

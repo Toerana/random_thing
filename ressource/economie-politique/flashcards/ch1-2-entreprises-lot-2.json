@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-2-entreprises-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-2-entreprises",
+    "nom": "Les entreprises",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 2 : Les entreprises",
+  "lot": 2,
+  "theme": "Production, productivité et investissement",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-01",
+      "recto": "Que relie la fonction de production ?",
+      "verso": "Les quantités de facteurs utilisées, travail (L) et capital (K), à la quantité produite.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-02",
+      "recto": "Facteurs substituables ou complémentaires ?",
+      "verso": "Substituables : la machine remplace le travailleur. Complémentaires : il faut plus des deux à la fois (des camions et des chauffeurs).",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-03",
+      "recto": "Qu’est-ce que la polarisation des emplois ?",
+      "verso": "À long terme, l’IA détruirait surtout les emplois intermédiaires.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-04",
+      "recto": "Comment calcule-t-on la productivité apparente (moyenne) ?",
+      "verso": "Production ÷ quantité de facteur. 150 voitures pour 10 travailleurs : 15 voitures par travailleur.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-05",
+      "recto": "Qu’est-ce que la productivité marginale ?",
+      "verso": "La production supplémentaire obtenue avec une unité de facteur en plus. Elle est décroissante : la production totale augmente, mais de moins en moins.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-06",
+      "recto": "Quelle est la règle d’embauche de l’entreprise ?",
+      "verso": "Recruter tant que le travailleur supplémentaire rapporte au moins ce qu’il coûte.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-07",
+      "recto": "Comment mesure-t-on ce que rapporte un salarié supplémentaire ?",
+      "verso": "Sa productivité marginale multipliée par le prix de vente du produit.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-08",
+      "recto": "Four ou farine : lequel est un investissement pour le boulanger ?",
+      "verso": "Le four, bien durable compté dans la FBCF. La farine est une consommation intermédiaire, détruite pendant la production.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-09",
+      "recto": "Comment calcule-t-on l’investissement net ?",
+      "verso": "Investissement brut − amortissement, c’est-à-dire l’usure progressive du capital.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-flashcards-2-10",
+      "recto": "Quels sont les quatre déterminants de l’investissement ?",
+      "verso": "Le profit (autofinancement), le taux d’intérêt, le prix relatif des facteurs et la demande anticipée.",
+      "page": 15
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "eco-revision-2-confusions-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-2-confusions",
+    "nom": "Les confusions fréquentes",
+    "chapitre": "Révision"
+  },
+  "titre": "Flashcards, lot 1 : Les confusions fréquentes",
+  "lot": 1,
+  "theme": "Les différences à connaître",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-01",
+      "recto": "Offre et demande de travail : qui offre, qui demande ?",
+      "verso": "Les ménages offrent du travail, les entreprises en demandent.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-02",
+      "recto": "Propension marginale ou moyenne à consommer ?",
+      "verso": "Marginale : la part du revenu supplémentaire consommée. Moyenne : la part du revenu total consommée.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-03",
+      "recto": "Le taux d’intérêt monte : effet de substitution ou effet de revenu ?",
+      "verso": "Substitution : la consommation baisse. Revenu : la consommation augmente.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-04",
+      "recto": "Déficit ou dette ?",
+      "verso": "Le déficit est un flux annuel, la dette un stock accumulé.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-05",
+      "recto": "Taux de chômage et taux d’emploi : sur quelle population ?",
+      "verso": "Chômage : sur les actifs. Emploi : sur la population en âge de travailler.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-06",
+      "recto": "Désinflation ou déflation ?",
+      "verso": "Désinflation : les prix montent moins vite. Déflation : les prix baissent.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-07",
+      "recto": "Déplacement ou glissement d’une courbe ?",
+      "verso": "Déplacement : un autre facteur que le prix change. Glissement : le prix du bien lui-même change.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-08",
+      "recto": "Chômage classique ou keynésien ?",
+      "verso": "Classique : produire n’est pas rentable. Keynésien : les débouchés sont insuffisants.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-09",
+      "recto": "Vulnérabilité ou employabilité ?",
+      "verso": "Vulnérabilité : le risque de perdre un emploi. Employabilité : la chance d’en trouver un.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-1-10",
+      "recto": "Essence ou automobile : quand la demande est-elle la plus élastique ?",
+      "verso": "Essence : à long terme. Automobile : à court terme.",
+      "page": 52
+    }
+  ]
+}

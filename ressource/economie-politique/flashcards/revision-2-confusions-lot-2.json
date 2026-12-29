@@ -1,0 +1,79 @@
+{
+  "id": "eco-revision-2-confusions-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-2-confusions",
+    "nom": "Les confusions fréquentes",
+    "chapitre": "Révision"
+  },
+  "titre": "Flashcards, lot 2 : Les confusions fréquentes",
+  "lot": 2,
+  "theme": "Reconnaître la bonne notion",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-01",
+      "recto": "L’inflation passe de 6 % à 2 %. De quoi s’agit-il ?",
+      "verso": "D’une désinflation : les prix montent encore, mais moins vite.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-02",
+      "recto": "Une entreprise publie une annonce pour recruter. Offre-t-elle du travail au sens économique ?",
+      "verso": "Non, elle en demande. Ce sont les ménages qui offrent leur travail.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-03",
+      "recto": "Un ménage gagne 2 000 € et en consomme 1 600. Avec 100 € de plus, il consomme 60 € de plus. Quelles sont ses propensions à consommer ?",
+      "verso": "Moyenne : 1 600 ÷ 2 000 = 0,8. Marginale : 60 ÷ 100 = 0,6.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-04",
+      "recto": "Les taux montent et Julie épargne moins, car son épargne lui rapporte déjà assez. Quel effet joue ?",
+      "verso": "L’effet de revenu.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-05",
+      "recto": "Un État emprunte 80 milliards cette année et doit 2 080 milliards au total. Où sont le déficit et la dette ?",
+      "verso": "Déficit : 80 milliards (flux). Dette : 2 080 milliards (stock).",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-06",
+      "recto": "Une mode fait bondir les ventes de vélos, à prix inchangé. Glissement ou déplacement ?",
+      "verso": "Déplacement de la courbe de demande vers la droite : c’est un autre facteur que le prix qui a changé.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-07",
+      "recto": "Une usine ferme des lignes de production faute de clients. Quel chômage provoque-t-elle ?",
+      "verso": "Un chômage keynésien, dû à des débouchés insuffisants.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-08",
+      "recto": "Un comptable au chômage retrouve un poste en deux semaines. Que peut-on dire de lui ?",
+      "verso": "Il a une forte employabilité.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-09",
+      "recto": "45 personnes en emploi, 5 chômeurs, 100 personnes en âge de travailler : quels taux de chômage et d’emploi ?",
+      "verso": "Chômage : 5 ÷ 50 = 10 %. Emploi : 45 ÷ 100 = 45 %.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-flashcards-2-10",
+      "recto": "Le prix des voitures monte. Pourquoi les ventes chutent-elles surtout au début ?",
+      "verso": "On peut reporter l’achat d’un bien durable. Avec le temps, il faut remplacer le véhicule.",
+      "page": 52
+    }
+  ]
+}

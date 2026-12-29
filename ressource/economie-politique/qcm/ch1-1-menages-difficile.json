@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-1-menages-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-1-menages",
+    "nom": "Les ménages",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM difficile : Les ménages",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-01",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Dans un village de dix ménages, neuf possèdent chacun 100 000 € et le dixième possède 10 millions d’euros. Quelles phrases ne sont pas fausses ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Si le dixième ménage quitte le village, la moyenne change à peine",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La médiane est ici supérieure à la moyenne",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Si le dixième ménage double sa fortune, la médiane ne bouge pas",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le patrimoine moyen donne une bonne idée de la situation d’un ménage ordinaire",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le patrimoine médian est de 100 000 €",
+          "correcte": true
+        }
+      ],
+      "explication": "La moyenne atteint 1 090 000 €, tirée vers le haut par un seul ménage. La médiane partage la population en deux et reste à 100 000 €, quelle que soit la fortune du plus riche.",
+      "page": 6
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-02",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Un journal titre : « Les salaires ont augmenté de 4,2 %, et pourtant ils ont baissé. » Comment lire cette phrase sans la trahir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les prix ont augmenté de moins de 4,2 %",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le salaire a progressé en euros courants, mais son pouvoir d’achat a reculé",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le montant inscrit sur la fiche de paie a diminué",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les prix ont augmenté plus vite que les salaires",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La phrase est absurde, car un même salaire ne peut pas monter et baisser",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est la situation de 2022 : +4,2 % en euros courants, mais une baisse une fois l’inflation déduite (−1,2 % pour les cadres). Il faut distinguer valeur nominale et pouvoir d’achat.",
+      "page": 4
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-03",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Un étudiant sans revenu dépense 500 € par mois. Il décroche un emploi à 1 000 € et dépense alors 1 200 €. On applique la fonction de consommation keynésienne. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Sa propension moyenne à consommer est supérieure à 1",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le cas est impossible, car on ne peut pas consommer plus que son revenu",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Sa propension marginale à consommer est de 1,2",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Sa propension marginale à consommer est de 0,7",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Sa consommation incompressible est de 700 €",
+          "correcte": false
+        }
+      ],
+      "explication": "Propension marginale : 700 ÷ 1 000 = 0,7. Propension moyenne : 1 200 ÷ 1 000 = 1,2. Seule la propension marginale est comprise entre 0 et 1. La consommation incompressible est de 500 €.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-04",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Parmi ces phrases attribuées à Keynes, lesquelles ne le trahissent pas ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Quand le revenu augmente, la consommation augmente, mais moins que lui",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Quand le revenu augmente, la consommation finit par reculer",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La consommation d’un ménage dépend de son revenu courant",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La consommation dépend du revenu moyen attendu sur toute la vie",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Plus un pays s’enrichit, plus la part de son épargne diminue",
+          "correcte": false
+        }
+      ],
+      "explication": "La loi psychologique fondamentale dit que la consommation croît « mais non d’une quantité aussi grande ». La part de l’épargne devrait donc monter. L’idée d’un revenu attendu sur toute la vie évoque Friedman ou Modigliani.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-05",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Un étudiant en médecine presque sans revenu dépense plus qu’un salarié au SMIC. Quelles théories rendent ce fait logique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La loi psychologique de Keynes : la consommation suit le revenu courant",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le cycle de vie : les jeunes empruntent pour lisser leur consommation",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’effet d’encaisses réelles : il reconstitue son pouvoir d’achat",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’effet de cliquet : il garde les habitudes prises quand il gagnait davantage",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le revenu permanent : il anticipe un revenu futur élevé",
+          "correcte": true
+        }
+      ],
+      "explication": "Friedman et Modigliani relient la consommation au revenu attendu, pas au revenu du moment. L’effet de cliquet supposerait un ancien revenu plus élevé, qu’il n’a jamais eu.",
+      "page": 11
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-06",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "L’entrée d’un musée municipal coûte 6 €, alors que chaque visite revient à 15 €. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est une consommation intermédiaire, car elle dépend d’une subvention",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Pour le visiteur, c’est une consommation finale",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un billet à 7 € suffirait à en faire une consommation marchande",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est une consommation non marchande, bien que l’entrée soit payante",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "C’est une consommation marchande, puisqu’il faut payer",
+          "correcte": false
+        }
+      ],
+      "explication": "6 ÷ 15 = 40 % du coût, sous le seuil de 50 %. Il faudrait dépasser 7,50 € pour devenir marchand. Payer ne suffit donc pas à rendre une consommation marchande.",
+      "page": 8
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-07",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Deux ménages ont chacun 2 500 € de revenu primaire. A paie 500 € de prélèvements et ne reçoit aucune aide. B paie 400 € et touche 300 € d’APL. Deux de ces affirmations sont fausses : lesquelles ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "A et B ont le même revenu disponible, puisqu’ils gagnent autant",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le revenu disponible de A est de 2 000 €",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "B dispose de 400 € de plus que A",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "B peut épargner une partie de son revenu disponible",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’APL augmente le revenu primaire de B",
+          "correcte": true
+        }
+      ],
+      "explication": "Il fallait cocher les phrases fausses. A dispose de 2 000 €, B de 2 400 €. L’APL est un revenu de transfert : elle modifie le revenu disponible, pas le revenu primaire.",
+      "page": 7
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-08",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur la légitimité du profit et de l’intérêt sont exactes, au mot près ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Thomas d’Aquin défend le prêt à intérêt comme prix du temps",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Marx voit dans le profit la juste rémunération du risque pris",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Dans la vision actuelle, une grande partie du profit est réinvestie dans l’entreprise",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Marx considère que le capital crée de la valeur au même titre que le travail",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Aristote condamne la recherche du profit pour lui-même",
+          "correcte": true
+        }
+      ],
+      "explication": "Pour Marx, seul le travail crée de la valeur. Thomas d’Aquin condamnait tout prêt à intérêt, assimilé à l’usure. L’idée d’un taux d’intérêt « prix du temps » vient de l’analyse économique.",
+      "page": 4
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-09",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Persuadé que les habitants d’un quartier travaillent mal, un recruteur n’en embauche aucun. Cinq ans plus tard, il constate que beaucoup y sont au chômage et s’écrie : « J’avais raison ! » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il a jugé chaque candidat sur sa productivité réelle",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Son refus a contribué à créer la situation qu’il croit seulement observer",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage du quartier prouve que son jugement de départ était exact",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est une prophétie autoréalisatrice",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La théorie du capital humain suffit à justifier ses refus",
+          "correcte": false
+        }
+      ],
+      "explication": "La discrimination statistique applique un préjugé à tout un groupe. Faute d’embauches, le groupe reste sans emploi et semble confirmer le préjugé, sans que rien n’ait été mesuré.",
+      "page": 6
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-difficile-10",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Parmi ces limites adressées à la théorie de Becker, lesquelles ne sont pas inventées ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À capital humain égal, certaines entreprises paient mieux que d’autres",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un salaire futur élevé décourage de se former",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Pendant les études, le coût d’opportunité est nul",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’accès à la formation dépend du milieu social des parents",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La formation réduit la productivité des plus diplômés",
+          "correcte": false
+        }
+      ],
+      "explication": "Le cours retient trois limites : les institutions, la discrimination et l’accès inégal à la formation. Le coût d’opportunité est au contraire l’essentiel du coût des études.",
+      "page": 6
+    }
+  ]
+}

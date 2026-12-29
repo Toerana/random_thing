@@ -1,0 +1,320 @@
+{
+  "id": "eco-revision-1-auteurs-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-1-auteurs",
+    "nom": "Les auteurs à connaître",
+    "chapitre": "Révision"
+  },
+  "titre": "QCM facile : Les auteurs à connaître",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-01",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "À quel auteur associe-t-on le capital humain ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Becker",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Wagner",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Solow",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Friedman",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour Becker, se former est un investissement qui augmente la productivité et le salaire futur.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-02",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Qui a formulé la théorie du cycle de vie ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Brown",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Modigliani",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Kuznets",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Keynes",
+          "correcte": false
+        }
+      ],
+      "explication": "Les ménages lissent leur consommation : ils empruntent jeunes, épargnent actifs et désépargnent à la retraite.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-03",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "À qui doit-on le carré magique de la politique économique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Musgrave",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Wagner",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Kaldor",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Clark",
+          "correcte": false
+        }
+      ],
+      "explication": "Ses quatre sommets sont la croissance, les prix, l’emploi et le solde extérieur. Musgrave, lui, distingue trois fonctions de l’État.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-04",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quelle idée est associée à Stigler ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le salaire d’efficience",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’armée de réserve",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le don et contre-don",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le job search",
+          "correcte": true
+        }
+      ],
+      "explication": "Stigler étudie la durée de la recherche d’emploi comme un arbitrage entre bénéfice et coût.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-05",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Qui affirme que les dépenses publiques croissent plus vite que le PIB ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Rueff",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Wagner",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Say",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Malthus",
+          "correcte": false
+        }
+      ],
+      "explication": "Selon la loi de Wagner, une hausse du PIB de 1 % entraîne une hausse des dépenses publiques de plus de 1 %.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-06",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quel auteur parle d’armée de réserve ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Mauss",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Ricardo",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Malinvaud",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Marx",
+          "correcte": true
+        }
+      ],
+      "explication": "L’armée de réserve désigne les chômeurs, qui pèsent sur les salaires.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-07",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "À qui associe-t-on l’effet de cliquet de la consommation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Brown",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Friedman",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Kuznets",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Modigliani",
+          "correcte": false
+        }
+      ],
+      "explication": "Brown (1956) montre que la consommation résiste à la baisse du revenu, à cause des habitudes prises.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-08",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quelle phrase résume la pensée de Say ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La population croît plus vite que les ressources",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La demande crée sa propre production",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La production crée sa propre demande",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les dépenses publiques croissent plus vite que le PIB",
+          "correcte": false
+        }
+      ],
+      "explication": "Produire crée des revenus, qui servent à acheter d’autres produits.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-09",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quels auteurs ont proposé la théorie des marchés contestables ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Heckscher, Ohlin et Samuelson",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Card et Krueger",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Leibenstein et Solow",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Baumol, Panzar et Willig",
+          "correcte": true
+        }
+      ],
+      "explication": "Pour eux, la concurrence dépend de la possibilité d’entrer sur le marché, pas du nombre d’entreprises.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-facile-10",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Que retenir des travaux de Card et Krueger ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le salaire minimum détruit toujours l’emploi",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le salaire minimum ne détruit pas toujours l’emploi",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le salaire minimum crée toujours des emplois",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le salaire minimum n’existe que dans la restauration",
+          "correcte": false
+        }
+      ],
+      "explication": "Dans les fast-foods du New Jersey, l’emploi n’a pas baissé après la hausse de 1992. L’effet dépend du niveau de départ.",
+      "page": 51
+    }
+  ]
+}

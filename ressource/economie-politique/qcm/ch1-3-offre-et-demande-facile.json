@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch1-3-offre-et-demande-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-3-offre-et-demande",
+    "nom": "Offre et demande",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM facile : Offre et demande",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-01",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Que devient la quantité offerte quand le prix d’un bien augmente ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle augmente",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle augmente seulement si la demande diminue",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle diminue",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle reste la même",
+          "correcte": false
+        }
+      ],
+      "explication": "L’offre est croissante : un prix plus élevé pousse les producteurs à produire plus et attire de nouveaux producteurs.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-02",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Laquelle de ces situations correspond à une demande au sens économique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un magasin met dix vélos en vitrine",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un client est prêt à acheter un vélo et a les moyens de le payer",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un fabricant prévoit de produire mille vélos",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un enfant rêve d’un vélo sans pouvoir le payer",
+          "correcte": false
+        }
+      ],
+      "explication": "La demande suppose l’envie d’acheter et la capacité de payer. Le magasin et le fabricant sont du côté de l’offre.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-03",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Qu’est-ce que le prix d’équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La moyenne des prix pratiqués par les vendeurs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le prix le plus bas que les producteurs acceptent",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le prix fixé par l’État pour protéger les consommateurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le prix pour lequel la quantité offerte égale la quantité demandée",
+          "correcte": true
+        }
+      ],
+      "explication": "À ce prix, il n’y a ni excédent ni pénurie. Si le prix s’en écarte, le marché l’y ramène.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-04",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Que se passe-t-il quand le prix est supérieur au prix d’équilibre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le prix continue de monter",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les acheteurs sont rationnés",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il y a un excédent",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il y a une pénurie",
+          "correcte": false
+        }
+      ],
+      "explication": "Le prix est trop haut : on offre plus qu’on ne demande. Les vendeurs finissent par baisser leur prix.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-05",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Le beurre et la margarine sont des biens :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "complémentaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "inférieurs",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "substituables",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "durables",
+          "correcte": false
+        }
+      ],
+      "explication": "On peut remplacer l’un par l’autre. Si le beurre devient plus cher, la demande de margarine augmente.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-06",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "La demande augmente et l’offre ne bouge pas. Que deviennent le prix et la quantité ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le prix augmente et la quantité baisse",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le prix et la quantité augmentent",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le prix baisse et la quantité augmente",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le prix et la quantité baissent",
+          "correcte": false
+        }
+      ],
+      "explication": "Plus d’acheteurs font monter le prix, ce qui incite les producteurs à vendre davantage.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-07",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quel est, en temps normal, le signe de l’élasticité-prix de la demande ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il change d’un mois à l’autre",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Nul",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Positif",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Négatif",
+          "correcte": true
+        }
+      ],
+      "explication": "Quand le prix monte, la quantité demandée baisse. Le rapport des deux variations est donc négatif.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-08",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Une demande est inélastique quand son élasticité-prix, en valeur absolue, est :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "inférieure à 1",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "égale à 1",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "infinie",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "supérieure à 1",
+          "correcte": false
+        }
+      ],
+      "explication": "En dessous de 1, la quantité réagit moins que proportionnellement au prix.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-09",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "À quoi ressemble la courbe d’une demande complètement inélastique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À une droite verticale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "À une droite presque plate",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "À une droite horizontale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À une droite croissante",
+          "correcte": false
+        }
+      ],
+      "explication": "La quantité demandée ne change pas, quel que soit le prix. La droite horizontale correspond à une demande infiniment élastique.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-facile-10",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quel est le signe de l’élasticité-revenu d’un bien inférieur ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Positif",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Négatif",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Nul",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Positif à court terme, nul à long terme",
+          "correcte": false
+        }
+      ],
+      "explication": "Quand le revenu augmente, on achète moins de biens inférieurs, par exemple les premiers prix.",
+      "page": 18
+    }
+  ]
+}

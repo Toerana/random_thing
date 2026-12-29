@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-4-etat-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-4-etat",
+    "nom": "L’État",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 2 : L’État",
+  "lot": 2,
+  "theme": "Politiques économiques et monnaie",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-01",
+      "recto": "Quels sont les quatre objectifs du carré magique de Kaldor ?",
+      "verso": "Une croissance élevée, une inflation faible, un chômage faible et un solde extérieur positif.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-02",
+      "recto": "Pourquoi faut-il hiérarchiser les objectifs du carré magique ?",
+      "verso": "Ils se contredisent : une forte croissance ou un chômage très bas poussent l’inflation, et tous les pays ne peuvent pas être exportateurs nets en même temps.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-03",
+      "recto": "La dette est-elle un objectif de politique économique ?",
+      "verso": "Non, c’est un moyen. Quand on achète une maison à crédit, la maison est le but et le prêt le moyen.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-04",
+      "recto": "Quels leviers la politique budgétaire a-t-elle du côté des recettes ?",
+      "verso": "Baisser la TVA (prix, consommation), l’impôt sur le revenu (pouvoir d’achat) ou l’impôt sur les sociétés (investissement).",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-05",
+      "recto": "Quelles sont les trois fonctions de l’État du côté des dépenses ?",
+      "verso": "Employeur (salaires des fonctionnaires), acheteur (commandes publiques) et redistributeur (aides).",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-06",
+      "recto": "Baisse de la TVA dans la restauration : qui a baissé ses prix ?",
+      "verso": "La restauration rapide, dont les clients sont très sensibles aux prix. Les établissements à clientèle peu sensible ont surtout augmenté leurs marges.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-07",
+      "recto": "Que pensent les classiques et les keynésiens de la création de monnaie ?",
+      "verso": "Classiques : la monnaie est neutre, en créer ne produit que de l’inflation. Keynésiens : elle fait baisser les taux et stimule l’investissement et la consommation.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-08",
+      "recto": "Comment la monnaie scripturale est-elle créée, puis détruite ?",
+      "verso": "Une banque commerciale la crée en accordant un crédit. Le remboursement du capital la détruit.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-09",
+      "recto": "Quels sont les trois instruments de la politique monétaire ?",
+      "verso": "L’encadrement du crédit, les réserves obligatoires et le taux directeur.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-2-10",
+      "recto": "Comment une hausse du taux directeur freine-t-elle l’inflation ?",
+      "verso": "Les taux des banques montent, les crédits diminuent, donc moins de monnaie créée et moins de demande.",
+      "page": 22
+    }
+  ]
+}

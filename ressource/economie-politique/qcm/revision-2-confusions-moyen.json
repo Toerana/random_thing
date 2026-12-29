@@ -1,0 +1,370 @@
+{
+  "id": "eco-revision-2-confusions-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-2-confusions",
+    "nom": "Les confusions fréquentes",
+    "chapitre": "Révision"
+  },
+  "titre": "QCM moyen : Les confusions fréquentes",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-01",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "L’inflation est de 5 % en 2023, de 3 % en 2024 et de 1 % en 2025. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les prix baissent de 2 % par an",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le pays connaît une déflation depuis 2024",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les prix sont plus élevés en 2025 qu’en 2023",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le pays connaît une désinflation",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les prix sont revenus à leur niveau de 2023",
+          "correcte": false
+        }
+      ],
+      "explication": "Tant que l’inflation est positive, les prix montent. Ils montent seulement de moins en moins vite.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-02",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Un pays doit 1 500 milliards. Cette année, ses recettes dépassent ses dépenses de 10 milliards. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il dégage un excédent",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il reste très endetté malgré ce résultat",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Son déficit est de 1 490 milliards",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il est en déficit, puisqu’il a une dette",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Sa dette est effacée, puisqu’il n’a plus de déficit",
+          "correcte": false
+        }
+      ],
+      "explication": "L’excédent est un flux de l’année, la dette un stock. Avec 10 milliards par an, il faudrait très longtemps pour rembourser 1 500 milliards.",
+      "page": 20
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-03",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Le revenu d’un ménage passe de 2 000 à 2 500 €, sa consommation de 1 800 à 2 100 €. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il épargne moins qu’avant, puisqu’il consomme plus",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sa propension moyenne à consommer reste de 0,9",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Sa propension marginale à consommer est de 0,6",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Sa propension marginale à consommer est de 0,84",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Sa propension moyenne à consommer diminue",
+          "correcte": true
+        }
+      ],
+      "explication": "Marginale : 300 ÷ 500 = 0,6. Moyenne : 0,9 puis 2 100 ÷ 2 500 = 0,84. Son épargne passe de 200 à 400 €.",
+      "page": 9
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-04",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Le café devient plus cher à cause du gel. Les Français en achètent moins et se tournent vers le thé, dont le prix n’a pas changé. Que se passe-t-il du côté de la demande ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Pour le thé, on glisse le long de la courbe",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Pour le thé, la courbe se déplace vers la droite",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le café et le thé se comportent comme des biens complémentaires",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Pour le café, on glisse le long de la courbe",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Pour le café, la courbe se déplace vers la gauche",
+          "correcte": false
+        }
+      ],
+      "explication": "Le prix du café fait glisser le long de sa propre courbe. Pour le thé, il est « un autre facteur » : la courbe se déplace. Les deux biens sont substituables.",
+      "page": 16
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-05",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Une entreprise de meubles refuse des commandes, car chaque heure de travail lui coûte plus qu’elle ne lui rapporte. Quelles analyses sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une politique d’offre est mieux adaptée qu’une relance de la demande",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le chômage qui en résulte est keynésien",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il faudrait subventionner l’achat de meubles",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le problème vient d’un manque de débouchés",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le chômage qui en résulte est classique",
+          "correcte": true
+        }
+      ],
+      "explication": "Les clients existent, mais produire n’est pas rentable. Augmenter la demande ne servirait à rien.",
+      "page": 32
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-06",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur la vulnérabilité et l’employabilité sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’employabilité se mesure chez une personne déjà au chômage",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les deux notions mesurent le même risque",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une forte vulnérabilité signifie que l’on retrouve vite un emploi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un intérimaire peu qualifié est en général plus vulnérable qu’un cadre",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’employabilité se lit dans le taux d’entrée au chômage",
+          "correcte": false
+        }
+      ],
+      "explication": "Vulnérabilité : risque d’entrer au chômage. Employabilité : chance d’en sortir. Il faut les lire séparément.",
+      "page": 25
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-07",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Dans le vocabulaire des économistes, quelles phrases sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’offre de travail désigne le nombre de postes à pourvoir",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une entreprise qui recrute demande du travail",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une étudiante qui cherche un job d’été offre du travail",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Un chômeur qui cherche un poste demande du travail",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Une entreprise qui recrute offre du travail",
+          "correcte": false
+        }
+      ],
+      "explication": "Le langage courant dit l’inverse. Le travail est ce que vendent les ménages et ce qu’achètent les entreprises.",
+      "page": 27
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-08",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Une taxe renchérit durablement l’essence et les voitures. Comment réagissent les ventes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les achats de voitures réagissent de plus en plus fort au fil des ans",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les deux ventes évoluent de la même façon",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La consommation d’essence réagit surtout la première année",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les achats de voitures réagissent fortement dès la première année",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La consommation d’essence réagit surtout avec le temps",
+          "correcte": true
+        }
+      ],
+      "explication": "Automobile : élasticité de −1,2 à un an, puis −0,4 à dix ans. Essence : −0,2, puis −0,8.",
+      "page": 19
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-09",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Quand le taux d’intérêt baisse, le raisonnement s’inverse. Que dit alors chaque effet ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Effet de substitution : la consommation augmente",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Effet de substitution : l’épargne augmente",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les deux effets jouent cette fois dans le même sens",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Effet de revenu : la consommation augmente",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Effet de revenu : l’épargne augmente",
+          "correcte": true
+        }
+      ],
+      "explication": "Épargner rapporte moins, donc on consomme davantage (substitution). Mais il faut épargner plus pour obtenir le même revenu (effet de revenu). Les effets restent opposés.",
+      "page": 9
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-moyen-10",
+      "notionId": "revision-2-confusions",
+      "format": "probleme",
+      "question": "Une île compte 200 personnes en âge de travailler : 80 ont un emploi et 20 sont au chômage. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux de chômage est de 10 %",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le taux d’emploi est de 80 %",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le taux de chômage est de 20 %",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le taux d’emploi est de 40 %",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les deux taux s’additionnent pour donner 100 %",
+          "correcte": false
+        }
+      ],
+      "explication": "Chômage : 20 ÷ 100 actifs = 20 %. Emploi : 80 ÷ 200 = 40 %. Leur somme n’a pas de sens, car les dénominateurs diffèrent.",
+      "page": 24
+    }
+  ]
+}

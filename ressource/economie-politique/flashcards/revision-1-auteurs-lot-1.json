@@ -1,0 +1,79 @@
+{
+  "id": "eco-revision-1-auteurs-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-1-auteurs",
+    "nom": "Les auteurs à connaître",
+    "chapitre": "Révision"
+  },
+  "titre": "Flashcards, lot 1 : Les auteurs à connaître",
+  "lot": 1,
+  "theme": "Les auteurs du chapitre 1",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-01",
+      "recto": "Quelle idée d’Aristote faut-il retenir ?",
+      "verso": "Le profit recherché pour lui-même est condamnable.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-02",
+      "recto": "Quelle idée est associée à Becker ?",
+      "verso": "Le capital humain : la formation est un investissement.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-03",
+      "recto": "Qui montre que la propension moyenne à consommer est stable à long terme, et qui l’explique ?",
+      "verso": "Kuznets (1946) la constate. Brown (1956) l’explique par l’effet de cliquet.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-04",
+      "recto": "Qui sont les auteurs de la théorie des marchés contestables ?",
+      "verso": "Baumol, Panzar et Willig.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-05",
+      "recto": "Quelles sont les deux idées de Friedman à retenir ?",
+      "verso": "Le revenu permanent et le taux de chômage naturel.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-06",
+      "recto": "Quels sont les quatre objectifs du carré magique, et de qui vient-il ?",
+      "verso": "Croissance, prix, emploi et solde extérieur. Il vient de Kaldor.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-07",
+      "recto": "Quelles sont les trois idées de Keynes à retenir ?",
+      "verso": "La loi psychologique fondamentale, la demande effective et le chômage involontaire.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-08",
+      "recto": "Quelle théorie doit-on à Modigliani ?",
+      "verso": "Le cycle de vie : les ménages lissent leur consommation sur toute leur vie.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-09",
+      "recto": "Qui distingue affectation, redistribution et régulation ?",
+      "verso": "Musgrave (1959), à propos des fonctions de l’État.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-1-10",
+      "recto": "Que dit Wagner des dépenses publiques ?",
+      "verso": "Elles croissent plus vite que le PIB.",
+      "page": 51
+    }
+  ]
+}

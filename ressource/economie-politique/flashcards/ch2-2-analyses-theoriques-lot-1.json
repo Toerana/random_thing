@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch2-2-analyses-theoriques-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-2-analyses-theoriques",
+    "nom": "Les analyses théoriques",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "Flashcards, lot 1 : Les analyses théoriques",
+  "lot": 1,
+  "theme": "L’approche libérale",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-01",
+      "recto": "Quelle est la nature du chômage dans chacune des quatre approches ?",
+      "verso": "Libérale : volontaire. Keynésienne : involontaire. Marxiste : nécessaire au capitalisme. Institutionnaliste : lié à la segmentation du marché du travail.",
+      "page": 26
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-02",
+      "recto": "Par quels canaux le progrès technique recrée-t-il des emplois (théorie de la compensation, Ricardo) ?",
+      "verso": "En amont (construire et entretenir les machines), par la baisse des prix et par le pouvoir d’achat dépensé ailleurs.",
+      "page": 26
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-03",
+      "recto": "Qu’est-ce que le salaire réel ?",
+      "verso": "Le pouvoir d’achat du salaire (w/p). Avec 1 000 €, on achète 10 jeux vidéo à 100 €.",
+      "page": 27
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-04",
+      "recto": "Pourquoi l’offre de travail est-elle croissante chez les néoclassiques ?",
+      "verso": "Le prix du loisir est le salaire auquel on renonce. Plus le salaire monte, plus le loisir coûte cher : c’est l’effet de substitution, supposé dominant.",
+      "page": 27
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-05",
+      "recto": "Pourquoi le chômage est-il volontaire chez les néoclassiques ?",
+      "verso": "À l’équilibre, tous ceux qui acceptent le salaire du marché travaillent. Ceux qui le jugent trop bas sont inactifs, pas chômeurs.",
+      "page": 27
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-06",
+      "recto": "Quels sont les quatre arguments contre le salaire minimum ?",
+      "verso": "Le chômage, l’exclusion des moins productifs, les inégalités (report vers le secteur non protégé) et la concurrence des pays à bas salaires.",
+      "page": 28
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-07",
+      "recto": "Que montre l’étude de Card et Krueger sur les fast-foods ?",
+      "verso": "En 1992, le New Jersey augmente son salaire minimum, pas la Pennsylvanie voisine. L’emploi dans les fast-foods du New Jersey n’a pas baissé. Explication possible : le monopsone.",
+      "page": 28
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-08",
+      "recto": "Dans la théorie du job search (Stigler), quand le chômeur arrête-t-il de chercher ?",
+      "verso": "Quand le bénéfice marginal de la recherche égale son coût marginal. Ce temps de recherche est le chômage frictionnel.",
+      "page": 28
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-09",
+      "recto": "Qu’est-ce que le taux de chômage naturel (Friedman) ?",
+      "verso": "Le chômage frictionnel plus le chômage structurel. Il est propre à chaque pays et stable : le chômage effectif tourne autour de lui.",
+      "page": 29
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-flashcards-1-10",
+      "recto": "Courbe de Beveridge : que signifient un glissement et un déplacement ?",
+      "verso": "Glissement le long de la courbe : conjoncturel. Déplacement : structurel. Si elle s’éloigne de l’origine, l’appariement se dégrade.",
+      "page": 30
+    }
+  ]
+}

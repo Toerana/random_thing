@@ -1,0 +1,79 @@
+{
+  "id": "eco-revision-1-auteurs-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-1-auteurs",
+    "nom": "Les auteurs à connaître",
+    "chapitre": "Révision"
+  },
+  "titre": "Flashcards, lot 2 : Les auteurs à connaître",
+  "lot": 2,
+  "theme": "Les auteurs du chapitre 2",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-01",
+      "recto": "Que montrent Card et Krueger ?",
+      "verso": "Le salaire minimum ne détruit pas toujours l’emploi.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-02",
+      "recto": "Quelle idée est associée à Clark ?",
+      "verso": "Les trois secteurs : l’emploi passe de l’industrie aux services.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-03",
+      "recto": "Qui a développé la théorie du salaire d’efficience ?",
+      "verso": "Leibenstein, qui l’observe dans les pays pauvres, puis Solow, qui la généralise.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-04",
+      "recto": "Quelle théorie doit-on à Malinvaud ?",
+      "verso": "La théorie du déséquilibre, qui réunit chômage classique et chômage keynésien.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-05",
+      "recto": "Que constate Malthus ?",
+      "verso": "La population est trop nombreuse par rapport aux ressources.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-06",
+      "recto": "Quelles sont les trois idées de Marx à retenir ?",
+      "verso": "La plus-value, l’armée de réserve et la baisse tendancielle du taux de profit.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-07",
+      "recto": "À quel modèle du salaire d’efficience Mauss est-il associé ?",
+      "verso": "Au modèle sociologique : don et contre-don.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-08",
+      "recto": "Say et Ricardo : que disent-ils du chômage ?",
+      "verso": "Say : la production crée sa propre demande, donc pas de chômage général durable. Ricardo : les emplois détruits par le progrès technique sont compensés.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-09",
+      "recto": "Que soutient Rueff ?",
+      "verso": "Bloquer les salaires crée du chômage.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-flashcards-2-10",
+      "recto": "Comment Stigler analyse-t-il la recherche d’emploi ?",
+      "verso": "C’est le job search : le temps de recherche est un arbitrage entre bénéfice et coût.",
+      "page": 51
+    }
+  ]
+}

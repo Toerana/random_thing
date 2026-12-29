@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-1-definitions-et-mesures",
+    "nom": "Définitions et mesures",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM difficile : Définitions et mesures",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-01",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Cent mille chômeurs découragés cessent de chercher un emploi. Le nombre de personnes en emploi ne change pas. Que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux d’activité ne change pas",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le taux d’emploi ne change pas",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Ces personnes sont toujours comptées dans la population active",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le taux de chômage baisse",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le marché du travail s’est amélioré, puisque le chômage recule",
+          "correcte": false
+        }
+      ],
+      "explication": "En devenant inactifs, ils sortent à la fois des chômeurs et de la population active. Le chômage recule sans une seule embauche, et le taux d’activité baisse.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-02",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Sophie, sans emploi, envoie dix candidatures par semaine. Elle part demain pour deux mois à l’étranger et ne pourra prendre un poste qu’à son retour. Comment la classer au sens du BIT ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle est en sous-emploi, puisqu’elle voudrait travailler",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle est active occupée, puisque son absence est temporaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle appartient au halo du chômage",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Elle est chômeuse, puisqu’elle cherche activement",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Elle n’est pas chômeuse",
+          "correcte": true
+        }
+      ],
+      "explication": "Il faut remplir les trois conditions à la fois. Elle cherche, mais n’est pas disponible dans les 15 jours : elle est donc inactive, dans le halo du chômage.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-03",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Le même trimestre, le taux d’emploi et le taux de chômage augmentent tous les deux. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les deux taux ne se calculent pas sur la même population",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "C’est impossible, car l’un est le complément de l’autre",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "C’est possible si beaucoup d’inactifs entrent sur le marché du travail",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cela signifie que la population active a diminué",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "C’est impossible, car le chômage recule dès que l’emploi progresse",
+          "correcte": false
+        }
+      ],
+      "explication": "Si d’anciens inactifs se mettent à chercher, certains trouvent un emploi et d’autres deviennent chômeurs. La population active augmente, et les deux taux peuvent monter ensemble.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-04",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Une région compte 1 000 personnes en âge de travailler, un taux d’activité de 60 % et un taux de chômage de 10 %. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux d’emploi est de 50 %",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La région compte 60 chômeurs",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La région compte 100 chômeurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le taux d’emploi est de 54 %",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le taux d’emploi est de 90 %",
+          "correcte": false
+        }
+      ],
+      "explication": "Actifs : 600. Chômeurs : 10 % de 600, soit 60, et non 10 % de 1 000. Personnes en emploi : 540, donc un taux d’emploi de 540 ÷ 1 000 = 54 %.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-05",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "« Avec 10 % de chômage, chacun a une chance sur dix d’être chômeur. » Pourquoi cette phrase est-elle trompeuse ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux de chômage est une moyenne",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le taux de chômage se calcule sur l’ensemble des habitants",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le taux de chômage ne compte que les chômages de plus d’un an",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le risque réel est toujours plus élevé que le taux affiché",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le risque varie selon l’âge, le métier et la qualification",
+          "correcte": true
+        }
+      ],
+      "explication": "Le taux masque l’hétérogénéité : un jeune non qualifié et un cadre n’ont pas du tout le même risque, même si la moyenne est de 10 %.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-06",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Après deux trimestres de reprise, le nombre de chômeurs diminue, mais la part des chômeurs de longue durée augmente. Comment l’expliquer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est une erreur de calcul, car les deux chiffres évoluent toujours ensemble",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La part peut augmenter alors même que le nombre de chômeurs de longue durée est stable",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La reprise a détruit des emplois stables",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les entreprises réembauchent d’abord les chômeurs récents",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les chômeurs de longue durée sont devenus les plus employables",
+          "correcte": false
+        }
+      ],
+      "explication": "Les chômeurs récents sortent les premiers. Le total des chômeurs baisse, donc la part de ceux qui restent augmente. Il faut une croissance durable pour les atteindre.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-07",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Un chômage long n’est pas forcément un chômage d’exclusion. Quelles associations sont correctes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Exclusion : une période courte suivie d’un emploi stable",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Reconversion : une succession d’épisodes courts",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Répétitif : des épisodes courts, fréquents chez les jeunes",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Répétitif : une longue période sans retour à l’emploi",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Reconversion : une période longue qui débouche sur un emploi stable",
+          "correcte": true
+        }
+      ],
+      "explication": "Ce qui distingue l’exclusion, c’est l’absence de retour à un emploi stable, et non la seule durée.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-08",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "En un an, le taux de chômage des non-diplômés passe de 10 à 8 %, celui de l’ensemble de la population de 8 à 5 %. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Leur position par rapport à la moyenne se dégrade",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Ils ont profité de la reprise plus que les autres",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage des non-diplômés recule",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Leur chômage relatif passe de 1,6 à 1,25",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Ils sont désormais moins touchés que la moyenne",
+          "correcte": false
+        }
+      ],
+      "explication": "Chômage relatif : 10 ÷ 8 = 1,25, puis 8 ÷ 5 = 1,6. Leur taux baisse, mais moins vite que la moyenne : un progrès absolu peut cacher un recul relatif.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-09",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Fin 2022, l’INSEE compte 2,193 millions de chômeurs et France Travail 3,053 millions d’inscrits en catégorie A. Quelles conclusions sont raisonnables ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les deux chiffres peuvent être exacts, car ils ne mesurent pas la même chose",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’un des deux organismes se trompe forcément",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’écart correspond exactement au halo du chômage",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "On peut être inscrit à France Travail sans être chômeur au sens du BIT",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Modifier les règles d’inscription changerait les deux chiffres dans la même proportion",
+          "correcte": false
+        }
+      ],
+      "explication": "L’un vient d’une enquête, l’autre d’inscriptions administratives. Les règles d’inscription n’influencent que le chiffre de France Travail.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-difficile-10",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Parmi ces cinq personnes, deux seulement font partie de la population active. Lesquelles ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un ancien ouvrier découragé, qui a cessé de chercher",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une ancienne vendeuse, disponible demain, qui multiplie les candidatures",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un retraité bénévole dans une association",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une mère au foyer qui ne cherche pas d’emploi",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Un étudiant qui travaille trois heures par semaine dans un café",
+          "correcte": true
+        }
+      ],
+      "explication": "L’étudiant est actif occupé, car une heure de travail suffit. L’ancienne vendeuse est chômeuse. Les trois autres n’ont pas d’emploi et n’en cherchent pas : ils sont inactifs.",
+      "page": 23
+    }
+  ]
+}

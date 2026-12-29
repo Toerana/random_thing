@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-3-offre-et-demande-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-3-offre-et-demande",
+    "nom": "Offre et demande",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 1 : Offre et demande",
+  "lot": 1,
+  "theme": "Courbes et équilibre de marché",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-01",
+      "recto": "Qu’est-ce que l’offre, et dans quel sens varie-t-elle ?",
+      "verso": "La relation entre le prix d’un bien et la quantité que les producteurs sont prêts à vendre. Elle est croissante.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-02",
+      "recto": "Pourquoi l’offre augmente-t-elle avec le prix ?",
+      "verso": "Les producteurs présents ont intérêt à produire davantage, et de nouveaux producteurs entrent sur le marché.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-03",
+      "recto": "Une envie sans moyens est-elle une demande ?",
+      "verso": "Non. La demande est la quantité que les consommateurs sont prêts à acheter et capables de payer, pour chaque prix.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-04",
+      "recto": "Qu’est-ce qui déplace la courbe d’offre vers la droite ?",
+      "verso": "La baisse des coûts de production, le progrès technique, la réallocation des ressources ou les anticipations des producteurs.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-05",
+      "recto": "Qu’est-ce qui déplace la courbe de demande ?",
+      "verso": "Le revenu, les préférences, les anticipations, la période ou le prix d’un autre bien.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-06",
+      "recto": "Qu’est-ce qu’un bien inférieur ?",
+      "verso": "Un bien dont la demande baisse quand le revenu augmente (premiers prix, transports en commun).",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-07",
+      "recto": "Le prix du beurre augmente. Que devient la demande de margarine ?",
+      "verso": "Elle augmente : les deux biens sont substituables.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-08",
+      "recto": "Le prix des raquettes augmente. Que devient la demande de balles de tennis ?",
+      "verso": "Elle baisse : les deux biens sont complémentaires.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-09",
+      "recto": "Excédent ou pénurie : que fait le prix ?",
+      "verso": "Excédent : le prix est trop haut, il baisse. Pénurie : le prix est trop bas, il monte. Le marché revient à l’équilibre.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-flashcards-1-10",
+      "recto": "Que deviennent le prix et la quantité quand la demande augmente ? Et quand l’offre augmente ?",
+      "verso": "Demande en hausse : prix et quantité augmentent. Offre en hausse : le prix baisse et la quantité augmente.",
+      "page": 17
+    }
+  ]
+}

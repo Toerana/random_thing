@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch2-1-definitions-et-mesures-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-1-definitions-et-mesures",
+    "nom": "Définitions et mesures",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "Flashcards, lot 2 : Définitions et mesures",
+  "lot": 2,
+  "theme": "Lecture du chômage et faits français",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-01",
+      "recto": "Le taux de chômage est une moyenne. Que masque-t-elle ?",
+      "verso": "L’hétérogénéité (tous n’ont pas le même risque) et la durée du chômage.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-02",
+      "recto": "Comment calcule-t-on et lit-on le chômage relatif d’un groupe ?",
+      "verso": "Taux de chômage du groupe ÷ taux de toute la population. Au-dessus de 1, le groupe est plus touché que la moyenne.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-03",
+      "recto": "Qu’est-ce que la vulnérabilité ?",
+      "verso": "La probabilité de perdre son emploi. Elle se lit dans le taux d’entrée au chômage.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-04",
+      "recto": "Qu’est-ce que l’employabilité ?",
+      "verso": "La probabilité de trouver un emploi quand on est chômeur. Elle se lit dans le taux de sortie du chômage et augmente avec la qualification.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-05",
+      "recto": "Qu’est-ce que le chômage de longue durée et comment se calcule son taux ?",
+      "verso": "Un chômage de plus d’un an. Son taux se calcule parmi les chômeurs : 34 sur 100 donnent 34 %.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-06",
+      "recto": "Pourquoi le chômage de longue durée est-il un cercle vicieux ?",
+      "verso": "Perte de compétences, découragement et santé mentale dégradée réduisent les chances d’embauche.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-07",
+      "recto": "Chômage répétitif, de reconversion ou d’exclusion ?",
+      "verso": "Répétitif : épisodes courts qui se répètent. Reconversion : long, mais suivi d’un emploi stable. Exclusion : ne débouche pas sur un emploi stable.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-08",
+      "recto": "Pourquoi une reprise courte ne suffit-elle pas contre le chômage de longue durée ?",
+      "verso": "Les entreprises réembauchent d’abord les chômeurs récents. Il faut une croissance durable.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-09",
+      "recto": "Quels groupes sont les plus touchés par le chômage en France ?",
+      "verso": "Les ouvriers et les employés, ainsi que les jeunes.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-2-10",
+      "recto": "Pourquoi le faible taux de chômage des seniors est-il trompeur ?",
+      "verso": "Leur taux d’activité est faible aussi : beaucoup ont quitté le marché du travail. Leur problème est l’emploi, pas le chômage au sens statistique.",
+      "page": 25
+    }
+  ]
+}

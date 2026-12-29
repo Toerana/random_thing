@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-3-offre-et-demande-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-3-offre-et-demande",
+    "nom": "Offre et demande",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM moyen : Offre et demande",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-01",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Le prix de l’essence double, toutes choses égales par ailleurs. Que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "On glisse le long de la courbe de demande d’essence",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La courbe de demande d’essence se déplace vers la gauche",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La quantité d’essence demandée augmente, car chacun craint d’en manquer",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La demande de voitures à essence baisse",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La demande de voitures à essence augmente, car les deux biens sont substituables",
+          "correcte": false
+        }
+      ],
+      "explication": "Essence et voiture sont complémentaires. Le prix du bien lui-même fait glisser le long de sa courbe ; c’est la courbe de l’autre bien qui se déplace.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-02",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Une sécheresse détruit une partie de la récolte de blé. Que prévoit le modèle de l’offre et de la demande ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "On glisse le long de la courbe d’offre, sans la déplacer",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le prix monte et la quantité échangée baisse",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La courbe de demande se déplace vers la gauche",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le prix monte et la quantité échangée augmente",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La courbe d’offre se déplace vers la gauche",
+          "correcte": true
+        }
+      ],
+      "explication": "À chaque prix, on offre moins de blé : c’est un déplacement de l’offre. La demande n’a pas changé, on glisse le long de sa courbe jusqu’au nouvel équilibre.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-03",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Un cinéma augmente ses prix de 10 % et perd 15 % de ses entrées. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le cinéma dispose d’un fort pouvoir de marché",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’élasticité-prix de la demande est de −0,67",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’élasticité-prix de la demande est de −1,5",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La recette du cinéma diminue",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La demande est inélastique",
+          "correcte": false
+        }
+      ],
+      "explication": "−15 ÷ 10 = −1,5 : la demande est élastique. Recette : 1,10 × 0,85 = 0,935, soit −6,5 %. Un fort pouvoir de marché suppose au contraire une faible élasticité.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-04",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "À 8 € le livre, une cliente en achète 3. À 6 €, elle en achète 5. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Son élasticité-prix est positive",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sa demande est décroissante",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Sa dépense totale augmente quand le prix baisse",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La baisse du prix a déplacé sa courbe de demande",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Sa dépense totale diminue, puisque le prix baisse",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle dépense 24 €, puis 30 €. Le prix du livre lui-même a changé : on glisse le long de la courbe de demande, sans la déplacer.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-05",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Au prix de 12 €, les vendeurs proposent 500 unités et les acheteurs en veulent 300. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le marché est en excédent",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le prix d’équilibre est supérieur à 12 €",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La quantité demandée va diminuer pendant l’ajustement",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le marché est en pénurie",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le prix a tendance à baisser",
+          "correcte": true
+        }
+      ],
+      "explication": "Il y a 200 unités de trop. Les vendeurs baissent leur prix et produisent moins, les acheteurs achètent plus : le prix d’équilibre est donc inférieur à 12 €.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-06",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Sur un marché, l’offre est Qs = 100 + 20P et la demande Qd = 400 − 30P. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La quantité d’équilibre est de 220",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le prix d’équilibre est de 6",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le prix d’équilibre est de 10",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À l’équilibre, la demande est élastique",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "À un prix de 8, le marché serait en pénurie",
+          "correcte": false
+        }
+      ],
+      "explication": "100 + 20P = 400 − 30P donne 50P = 300, donc P = 6 et Q = 220. Élasticité : (6 ÷ 220) × (−30) ≈ −0,82, demande inélastique. À 8, on offre 260 et on demande 160 : c’est un excédent.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-07",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quels événements déplacent la courbe de demande d’un bien ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un progrès technique chez les producteurs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une baisse du prix du bien lui-même",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une hausse du revenu des consommateurs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une baisse du coût des matières premières",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Une baisse du prix d’un bien complémentaire",
+          "correcte": true
+        }
+      ],
+      "explication": "Le prix du bien lui-même fait glisser le long de la courbe. Le progrès technique et les coûts déplacent la courbe d’offre.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-08",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur les élasticités sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’élasticité-prix de l’offre est normalement positive",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’élasticité-prix est la même en tout point d’une même droite de demande",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’élasticité-prix croisée est positive entre deux biens complémentaires",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’élasticité-prix croisée est positive entre deux biens substituables",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’élasticité-revenu est négative pour la plupart des biens",
+          "correcte": false
+        }
+      ],
+      "explication": "L’élasticité-revenu n’est négative que pour les biens inférieurs. Dans l’exercice du blé, l’élasticité passe de −0,35 à −0,43 le long de la même droite.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-09",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Le prix de l’essence augmente de 10 % et reste à ce niveau. Le cours donne une élasticité de −0,2 après un an et de −0,8 après dix ans. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La demande baisse d’environ 8 % au bout d’un an",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La demande d’automobiles évolue de la même façon, car c’est un bien durable",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La demande devient plus sensible avec le temps, car on trouve des substituts",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La demande baisse d’environ 2 % au bout d’un an",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La demande devient moins sensible avec le temps, car on s’habitue au nouveau prix",
+          "correcte": false
+        }
+      ],
+      "explication": "10 % × 0,2 = 2 %, puis 10 % × 0,8 = 8 %. Pour l’automobile, c’est l’inverse : on reporte l’achat à court terme, puis il faut remplacer le véhicule.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-moyen-10",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Que montre l’exemple des bureaux à New York après le 11 septembre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La demande a augmenté, car il fallait reloger les entreprises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’offre et la demande ont baissé en même temps",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le loyer s’est effondré, mais la quantité louée est restée stable",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Seule l’offre a baissé, à cause des bureaux détruits",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le loyer a peu varié, mais la quantité louée a nettement chuté",
+          "correcte": true
+        }
+      ],
+      "explication": "Le loyer passe de 45 à 41 $, la quantité de 76,4 à 57,2 millions de pieds carrés. Les effets sur le prix se compensent en partie, ceux sur la quantité s’additionnent.",
+      "page": 17
+    }
+  ]
+}

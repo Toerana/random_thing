@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch2-3-politiques-emploi-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-3-politiques-emploi",
+    "nom": "Les politiques d’emploi",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM difficile : Les politiques d’emploi",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-01",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "La durée du travail baisse de 10 %, la production augmente de 5 % et la productivité horaire de 15 %. Avec l’approximation du cours, quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’emploi ne varie pas",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Si la productivité n’avait pas bougé, l’emploi aurait augmenté d’environ 15 %",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’emploi baisse de 20 %",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’emploi augmente de 10 %, autant que la durée du travail a baissé",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’emploi augmente de 30 %",
+          "correcte": false
+        }
+      ],
+      "explication": "Emploi : 5 − 15 − (−10) = 0. Sans gain de productivité : 5 − 0 + 10 = +15 %. Le piège est dans les signes : une baisse de la durée augmente l’emploi.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-02",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "Une commune met fin aux contrats de deux agents d’entretien et recrute à leur place deux jeunes en contrat aidé. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est un effet d’aubaine, puisque la commune touche une aide",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’aide a créé deux emplois, puisque deux jeunes sont embauchés",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le nombre total d’emplois n’a pas augmenté",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "C’est un effet d’éviction, puisque deux agents sont évincés",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "C’est un effet de substitution",
+          "correcte": true
+        }
+      ],
+      "explication": "Un salarié aidé en remplace un autre. Dans l’effet d’aubaine, l’embauche aurait eu lieu de toute façon. L’effet d’éviction concerne l’investissement privé et les taux d’intérêt.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-03",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Un même constat peut servir aux deux camps. Lesquels de ces arguments sont ceux des défenseurs de l’indemnisation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une allocation élevée réduit ce que coûte le refus d’un emploi",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Avec une allocation plus forte, un chômeur refuse davantage d’offres",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une recherche plus longue permet de trouver un emploi mieux adapté",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les allocations maintiennent la consommation quand l’activité recule",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La crainte du chômage pousse les salariés à fournir plus d’effort",
+          "correcte": false
+        }
+      ],
+      "explication": "Les trois autres phrases reprennent les critiques : job search, salaire d’efficience et salaire de réservation. L’allongement de la recherche est un défaut pour les uns, une qualité pour les autres.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-04",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "Un ministre veut avancer l’âge de la retraite « pour libérer des emplois pour les jeunes ». Quelles critiques le cours permet-il de formuler ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Moins d’actifs, c’est aussi moins de production",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il applique la théorie du job search à un cas où elle est fausse",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Cette mesure n’a jamais été essayée, son effet est donc inconnu",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il raisonne comme si le nombre d’emplois était fixé d’avance",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les pays où l’on part tôt à la retraite ont toujours moins de chômage",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est un raisonnement malthusien. La mesure a déjà été essayée : peu d’effet sur le chômage, coût social élevé, et la tendance s’est inversée.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-05",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "« Passer de 8 à 4 heures par jour double forcément l’emploi », affirme un candidat. Que lui objecter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Rien : c’est toujours vrai, par simple calcul",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Des salariés moins fatigués produisent plus par heure, ce qui réduit les embauches",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Ce serait encore plus vrai si la productivité augmentait beaucoup",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La durée du travail n’a aucun lien avec le nombre d’emplois",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Ce n’est vrai que si la production et la productivité horaire ne changent pas",
+          "correcte": true
+        }
+      ],
+      "explication": "Dans l’exemple du cours, on passe bien de 1 000 à 2 000 travailleurs, mais à productivité constante. Une forte hausse de la productivité peut même faire baisser l’emploi.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-06",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Quelles combinaisons mélangent deux logiques contraires ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une relance keynésienne et un budget restrictif",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Une politique de l’offre et la maîtrise des prix",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une politique de l’offre et une baisse des taux pour doper la demande",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une relance keynésienne et des embauches publiques",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Une relance keynésienne et des commandes publiques",
+          "correcte": false
+        }
+      ],
+      "explication": "La relance est expansive pour la monnaie et pour le budget. La politique de l’offre est restrictive dans les deux cas.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-07",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "L’État dépense 50 milliards de plus, financés par l’emprunt. L’investissement privé recule de 50 milliards. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La demande totale a augmenté de 50 milliards",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La demande totale a augmenté de 100 milliards",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’investissement privé a évincé la dépense publique",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La hausse des taux d’intérêt relie les deux évolutions",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La demande totale n’a pas augmenté",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est une éviction complète : +50 − 50 = 0. L’emprunt public fait monter les taux, ce qui décourage l’investissement des entreprises. C’est la dépense publique qui évince la dépense privée.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-08",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "À propos de l’indemnisation du chômage, quelles phrases sont fausses ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "En assurance, la durée d’indemnisation dépend de la situation financière",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "En assistance, il faut avoir cotisé assez longtemps",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le Royaume-Uni combine assurance et assistance",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le Canada relève d’un système d’assurance",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La Nouvelle-Zélande relève d’un système d’assistance",
+          "correcte": false
+        }
+      ],
+      "explication": "Il fallait cocher les erreurs : elles échangent les règles des deux systèmes. La durée de cotisation compte en assurance, la situation financière en assistance.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-09",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "Après une hausse des allocations chômage, une entreprise doit augmenter ses salaires pour garder des équipes motivées, puis réduit ses embauches. Quel raisonnement suit cet exemple ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Celui de l’effet d’éviction",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Celui du stabilisateur automatique",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Celui de l’effet d’aubaine",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Celui du salaire d’efficience",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Perdre son emploi fait moins peur, donc l’effort coûte plus cher à obtenir",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est l’un des arguments contre l’indemnisation : si le chômage fait moins peur, il faut mieux payer pour motiver, et l’on embauche moins.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-difficile-10",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Retarder l’entrée des jeunes sur le marché du travail fait baisser le taux de chômage. Pourquoi le cours y voit-il souvent un simple traitement statistique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le chômage des jeunes n’est pas mesuré par l’INSEE",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La définition du chômage change à chaque réforme scolaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Ces jeunes ne sont plus comptés parmi les chômeurs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Ces jeunes sont comptés deux fois, comme élèves et comme actifs",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La mesure n’augmente pas, à elle seule, le nombre d’emplois",
+          "correcte": true
+        }
+      ],
+      "explication": "Le chiffre baisse parce que des candidats sortent du décompte, pas parce que des postes sont créés.",
+      "page": 36
+    }
+  ]
+}

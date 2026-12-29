@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch2-2-analyses-theoriques-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-2-analyses-theoriques",
+    "nom": "Les analyses théoriques",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM moyen : Les analyses théoriques",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-01",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Au salaire d’équilibre, 1 000 personnes travaillent. L’État fixe un salaire minimum plus élevé : 1 200 personnes sont candidates, mais les entreprises n’en embauchent plus que 850. Que dit le modèle néoclassique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le chômage est de 150 personnes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est un chômage classique, dû au salaire minimum",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les chômeurs refusent de travailler au salaire proposé",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le chômage est de 350 personnes",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le chômage est de 200 personnes",
+          "correcte": false
+        }
+      ],
+      "explication": "Le chômage est l’écart entre candidats et emplois : 1 200 − 850 = 350. Ces personnes voudraient travailler à ce salaire, mais les entreprises embauchent moins.",
+      "page": 27
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-02",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Une chômeuse touche 1 100 € d’allocation et hésite à refuser un emploi à 1 300 €. L’allocation est ramenée à 700 €. Que prévoit la théorie du job search ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Son chômage cesse d’être frictionnel pour devenir structurel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le bénéfice marginal de la recherche devient croissant",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La durée de sa recherche tend à raccourcir",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Refuser cet emploi lui coûte toujours 200 € par mois",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Refuser cet emploi lui coûte désormais 600 € par mois",
+          "correcte": true
+        }
+      ],
+      "explication": "Coût du refus : 1 300 − 1 100 = 200 €, puis 1 300 − 700 = 600 €. Quand le coût marginal augmente, la recherche s’arrête plus tôt.",
+      "page": 28
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-03",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Dans une région, le chômage et les emplois vacants augmentent en même temps. Des usines cherchent des soudeurs, mais les chômeurs viennent du tourisme. Comment lire cette situation sur la courbe de Beveridge ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La courbe s’est éloignée de l’origine",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le point observé reste sur la même courbe, plus haut",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’appariement entre chômeurs et emplois s’est dégradé",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le problème est seulement conjoncturel",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La région a glissé le long de la courbe, vers la récession",
+          "correcte": false
+        }
+      ],
+      "explication": "Un glissement ferait varier chômage et emplois vacants en sens contraire. Quand ils augmentent ensemble, la courbe se déplace : le problème est structurel.",
+      "page": 29
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-04",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Une usine pense vendre 600 lits, ce qui demande 300 salariés. Dans la région, 450 personnes veulent travailler. Comment Keynes analyse-t-il la situation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’usine peut vendre toute sa production sans que le plein-emploi soit atteint",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le marché reviendra seul au plein-emploi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il suffirait de baisser les salaires pour embaucher tout le monde",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "150 personnes restent au chômage malgré elles",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les 150 personnes sans emploi ont refusé le salaire du marché",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est un équilibre de sous-emploi : l’emploi dépend de la demande effective. Baisser les salaires réduirait encore la consommation.",
+      "page": 30
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-05",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Une société paie ses informaticiens 20 % de plus que le marché, parce que chaque départ lui coûte six mois de formation. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle suit le modèle de rotation du salaire d’efficience",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle cherche à fidéliser ses salariés",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle suit le modèle de l’antisélection",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle baissera ces salaires dès que le chômage augmentera",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Elle cherche à attirer des candidats dont elle ignore la qualité",
+          "correcte": false
+        }
+      ],
+      "explication": "Le coût des départs correspond au modèle de rotation. Attirer des candidats de qualité inconnue relève de l’antisélection. Le salaire d’efficience reste rigide, même en période de chômage.",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-06",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Un salarié touche 2 500 € tous les mois. En bonne conjoncture, le marché paierait son travail 3 200 €. En mauvaise conjoncture, il ne le paierait que 1 500 €. Comment la théorie du contrat implicite décrit-elle la situation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’employeur s’engage à ne jamais licencier",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le salarié supporte les variations de salaire à la place de l’employeur",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En mauvaise conjoncture, il verse une « prime » de 1 000 €",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "En bonne conjoncture, il verse une « prime » de 700 €",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "En mauvaise conjoncture, il touche une « indemnité » de 1 000 €",
+          "correcte": true
+        }
+      ],
+      "explication": "3 200 − 2 500 = 700 € de prime ; 2 500 − 1 500 = 1 000 € d’indemnité. L’employeur garantit le salaire, pas l’emploi : il ajuste les effectifs.",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-07",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Dans la théorie du déséquilibre, qu’est-ce qui caractérise le chômage classique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les entreprises ne trouvent pas assez de candidats",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La demande de biens dépasse l’offre",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une politique d’offre est le remède adapté",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il faut avant tout relancer la consommation",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Les entreprises manquent de clients",
+          "correcte": false
+        }
+      ],
+      "explication": "Les débouchés existent, mais produire n’est pas rentable, car les salaires sont trop élevés. Le manque de clients caractérise le chômage keynésien.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-08",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Qu’est-ce qui caractérise le marché primaire du travail ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Des emplois qui absorbent les variations de la conjoncture",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Des règles de promotion",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un accès facile depuis le marché secondaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une majorité de jeunes et de travailleurs peu qualifiés",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Un salarié considéré comme un investissement",
+          "correcte": true
+        }
+      ],
+      "explication": "Le marché secondaire absorbe la conjoncture et protège le primaire. Les deux marchés sont hermétiques.",
+      "page": 33
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-09",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Depuis les années 1980, la demande de travail non qualifié recule. Que montre la comparaison entre l’Europe et les États-Unis ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Aux États-Unis, le salaire des non-qualifiés est maintenu et leur chômage augmente",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’Europe a réduit à la fois les écarts de salaire et les écarts d’emploi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En Europe, les écarts de salaire se creusent plus qu’aux États-Unis",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Aux États-Unis, le salaire des non-qualifiés baisse et les écarts de salaire se creusent",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "En Europe, le salaire des non-qualifiés est maintenu et leur chômage augmente",
+          "correcte": true
+        }
+      ],
+      "explication": "Tout dépend de la flexibilité des salaires. Réduire les écarts de salaire tend à augmenter les écarts d’emploi, et inversement.",
+      "page": 34
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-moyen-10",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Avant une crise, le chômage est de 6 %. Il monte à 10 %, puis se stabilise à 8,5 % une fois la crise terminée. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est un effet d’hystérèse",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Cela s’explique par un excès d’investissement pendant la crise",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La perte de compétences des chômeurs peut l’expliquer",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cela confirme que le chômage naturel est stable",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le chômage a retrouvé son niveau d’équilibre d’avant la crise",
+          "correcte": false
+        }
+      ],
+      "explication": "L’effet persiste après la disparition de sa cause, ce qui contredit la stabilité du chômage naturel. Le manque d’investissement, et non son excès, fait partie des causes.",
+      "page": 32
+    }
+  ]
+}

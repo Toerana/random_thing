@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-1-menages-flashcards-2",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-1-menages",
+    "nom": "Les ménages",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 2 : Les ménages",
+  "lot": 2,
+  "theme": "Consommation et épargne",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-01",
+      "recto": "Consommation finale ou intermédiaire : quelle différence ?",
+      "verso": "Finale : elle satisfait directement un besoin ou un plaisir (ménages). Intermédiaire : les biens sont détruits dans la production (entreprises).",
+      "page": 8
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-02",
+      "recto": "Quels sont les trois types de consommation des ménages ?",
+      "verso": "Marchande (prix supérieur à 50 % du coût de production), autoconsommation (produite et consommée par le ménage), non marchande (gratuite ou à moins de 50 % du coût).",
+      "page": 8
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-03",
+      "recto": "Épargne de précaution ou de spéculation ?",
+      "verso": "Précaution : se protéger d’un imprévu. Spéculation : obtenir un gain.",
+      "page": 8
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-04",
+      "recto": "Le taux d’intérêt monte. Que disent l’effet de substitution et l’effet de revenu ?",
+      "verso": "Substitution : épargner rapporte plus, donc je consomme moins et j’épargne plus. Revenu : mon épargne rapporte assez, donc je consomme plus et j’épargne moins.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-05",
+      "recto": "Les prix montent. Que disent l’effet d’encaisses réelles et la fuite devant la monnaie ?",
+      "verso": "Encaisses réelles : j’épargne plus pour garder mon pouvoir d’achat, la consommation baisse. Fuite devant la monnaie : j’achète avant la prochaine hausse, la consommation augmente.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-06",
+      "recto": "Quelle est la fonction de consommation keynésienne ?",
+      "verso": "C = c·Y + C₀, avec 0 < c < 1. c est la propension marginale à consommer, C₀ la consommation incompressible, même sans revenu.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-07",
+      "recto": "Si c = 0,7, que devient un revenu supplémentaire de 100 € ?",
+      "verso": "70 € sont consommés et 30 € épargnés.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-08",
+      "recto": "Qu’est-ce que l’effet de cliquet (Brown, 1956) ?",
+      "verso": "La consommation dépend des habitudes passées : elle suit la hausse du revenu mais résiste à sa baisse.",
+      "page": 10
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-09",
+      "recto": "Que fait un ménage à chaque période du cycle de vie (Modigliani) ?",
+      "verso": "Jeunesse : il emprunte. Vie active : il rembourse, puis épargne. Retraite : il désépargne. La consommation, elle, est lissée.",
+      "page": 10
+    },
+    {
+      "id": "eco-ch1-1-menages-flashcards-2-10",
+      "recto": "Pourquoi Friedman juge-t-il les relances conjoncturelles inefficaces ?",
+      "verso": "Une aide ponctuelle est perçue comme un revenu transitoire, donc épargnée. La consommation dépend du revenu permanent, le revenu moyen anticipé sur une longue période.",
+      "page": 11
+    }
+  ]
+}

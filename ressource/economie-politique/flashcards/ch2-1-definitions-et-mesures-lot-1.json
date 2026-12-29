@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch2-1-definitions-et-mesures-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-1-definitions-et-mesures",
+    "nom": "Définitions et mesures",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "Flashcards, lot 1 : Définitions et mesures",
+  "lot": 1,
+  "theme": "Définitions et taux",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-01",
+      "recto": "Quelles sont les trois conditions pour être chômeur au sens du BIT ?",
+      "verso": "Ne pas avoir travaillé, même une heure, pendant la semaine de référence ; être disponible dans les 15 jours ; rechercher activement un emploi.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-02",
+      "recto": "Qu’est-ce qu’un actif occupé ?",
+      "verso": "Une personne de 15 ans ou plus qui a travaillé au moins une heure pendant la semaine de référence.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-03",
+      "recto": "Qui sont les inactifs ?",
+      "verso": "Les personnes sans emploi qui ne remplissent pas les conditions du chômage : étudiants, retraités, personnes découragées.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-04",
+      "recto": "De quoi se compose la population active ?",
+      "verso": "Des actifs occupés et des chômeurs.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-05",
+      "recto": "Sous-emploi ou halo du chômage ?",
+      "verso": "Sous-emploi : des personnes en emploi qui voudraient travailler davantage. Halo : des inactifs qui voudraient travailler, mais ne cherchent plus ou ne sont pas disponibles tout de suite.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-06",
+      "recto": "INSEE et France Travail : que mesure chacun ?",
+      "verso": "INSEE : le taux de chômage trimestriel, par l’enquête Emploi et les critères du BIT. France Travail : les demandeurs d’emploi inscrits en fin de mois (catégorie A).",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-07",
+      "recto": "Comment calcule-t-on le taux de chômage ?",
+      "verso": "Chômeurs ÷ population active.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-08",
+      "recto": "Comment calcule-t-on le taux d’activité ?",
+      "verso": "Actifs ÷ population en âge de travailler.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-09",
+      "recto": "Comment calcule-t-on le taux d’emploi ?",
+      "verso": "Personnes en emploi ÷ population en âge de travailler.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-flashcards-1-10",
+      "recto": "Pourquoi le taux d’emploi n’est-il pas le complément du taux de chômage ?",
+      "verso": "Les dénominateurs diffèrent : population en âge de travailler pour l’un, population active pour l’autre.",
+      "page": 24
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-4-etat-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-4-etat",
+    "nom": "L’État",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM difficile : L’État",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-01",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Un ministre se félicite : « Nous avons réduit le déficit de moitié, la dette a donc diminué de moitié. » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La dette n’a pas bougé, car seul un excédent peut la faire varier",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il aurait raison si le PIB était resté stable pendant cette période",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il confond un flux annuel et un stock accumulé",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il a raison, car la dette est la somme des déficits et suit donc leur évolution",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La dette a continué d’augmenter tant qu’il restait un déficit",
+          "correcte": true
+        }
+      ],
+      "explication": "Tant que les dépenses dépassent les recettes, il faut emprunter : la dette grossit, simplement moins vite.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-02",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Un pays voit son PIB augmenter de 5 % et ses dépenses publiques de 3 %. Un élu y voit une confirmation de la loi de Wagner, « puisque les dépenses augmentent ». Que faut-il en penser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La part des dépenses publiques dans le PIB recule",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’observation contredit la loi de Wagner",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les dépenses publiques ont baissé en euros",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’élasticité des dépenses par rapport au PIB est supérieure à 1",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La loi est vérifiée, car il suffit que les dépenses augmentent",
+          "correcte": false
+        }
+      ],
+      "explication": "3 ÷ 5 = 0,6 : l’élasticité est inférieure à 1. La loi de Wagner exige que les dépenses augmentent plus vite que le PIB.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-03",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "« Si tous les pays du monde suivaient le carré magique, tous finiraient avec un excédent extérieur. » Que répond le cours ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est un exemple de la difficulté à atteindre tous les objectifs en même temps",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "C’est possible, à condition que la croissance mondiale soit assez forte",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La phrase est hors sujet, car Kaldor recommande un solde extérieur nul",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est impossible, car les excédents des uns sont les déficits des autres",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La phrase est hors sujet, car Kaldor ne parle pas du commerce extérieur",
+          "correcte": false
+        }
+      ],
+      "explication": "Un excédent suppose qu’un autre pays achète plus qu’il ne vend. Les objectifs se contredisent, il faut donc les hiérarchiser.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-04",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Une banque centrale veut freiner l’inflation. Quelles mesures iraient à l’encontre de son but ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Augmenter le taux des réserves obligatoires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Assouplir l’encadrement du crédit",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Augmenter le taux directeur",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Restreindre la distribution des crédits",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Abaisser le taux des réserves obligatoires",
+          "correcte": true
+        }
+      ],
+      "explication": "Il fallait cocher les mesures contre-productives. Moins de réserves obligatoires et un crédit plus libre permettent de prêter davantage, donc de créer plus de monnaie.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-05",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Dans la typologie de Musgrave, telle que le cours l’illustre, quels classements sont erronés ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Soutien à l’activité pendant une récession : régulation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Minima sociaux : redistribution",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Aides versées pendant le Covid-19 : affectation des ressources",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Construction d’une école : redistribution",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Construction d’une ligne ferroviaire : affectation des ressources",
+          "correcte": false
+        }
+      ],
+      "explication": "Il fallait cocher les erreurs. Les aides du Covid-19 relèvent de la régulation, la construction d’une école de l’affectation des ressources.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-06",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Un économiste affirme : « Doublez la quantité de monnaie, vous doublerez les prix sans créer un seul emploi. » Comment situer cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un keynésien répondrait que les taux d’intérêt baisseraient et que l’investissement repartirait",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un classique répondrait que la monnaie n’est pas neutre",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Son auteur raisonne dans l’optique classique",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Son auteur voit dans la monnaie un outil de relance",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Son auteur recommanderait de laisser augmenter la masse monétaire",
+          "correcte": false
+        }
+      ],
+      "explication": "Dans l’optique classique, la monnaie est neutre : en créer ne fait que monter les prix. Il faut donc contrôler la masse monétaire.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-07",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "On lit dans un article : « En 2022, l’État français devait à lui seul environ 110 % du PIB et son budget était à l’équilibre. » Quelles corrections apporter ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La dette française n’a jamais dépassé 90 % du PIB",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le chiffre de 110 % mesure le déficit, pas la dette",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le chiffre porte sur l’État et les entreprises, pas sur l’État seul",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le chiffre porte sur l’ensemble des administrations publiques, pas sur l’État seul",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les finances publiques étaient en déficit, comme chaque année depuis le milieu des années 1970",
+          "correcte": true
+        }
+      ],
+      "explication": "Les administrations publiques comprennent l’État, les collectivités locales et la Sécurité sociale. La dette atteint environ 110 % du PIB, et il n’y a plus eu d’excédent depuis 1974.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-08",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Quelles mesures ne relèvent pas de la politique budgétaire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Baisser l’impôt sur le revenu",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Baisser le taux auquel les banques se refinancent",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Augmenter les aides au logement",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Recruter des enseignants",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Relever le taux des réserves obligatoires",
+          "correcte": true
+        }
+      ],
+      "explication": "Les réserves obligatoires et le taux de refinancement relèvent de la banque centrale : c’est la politique monétaire. La politique budgétaire passe par les recettes et les dépenses de l’État.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-09",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "On compare la surface du carré magique français à trois époques. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle est plus large en 1955-1964 qu’en 1975-1984",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "En 2005-2014, elle est réduite alors que l’inflation est maîtrisée",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle atteint son maximum en 2005-2014, grâce à une inflation faible",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une surface réduite signale une bonne situation économique",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "En 2005-2014, la croissance est forte et le chômage élevé",
+          "correcte": false
+        }
+      ],
+      "explication": "Plus la surface est grande, meilleure est la situation. En 2005-2014, l’inflation est faible, mais la croissance l’est aussi et le chômage est élevé.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-difficile-10",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Dans l’année, les banques commerciales accordent 10 milliards d’euros de nouveaux crédits, tandis que leurs clients remboursent 12 milliards de capital. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La quantité de monnaie est stable, car seule la banque centrale peut en créer",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La quantité de monnaie scripturale augmente de 22 milliards",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les nouveaux crédits ont bien créé de la monnaie",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La quantité de monnaie scripturale diminue de 2 milliards",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les remboursements ont créé de la monnaie et les crédits en ont détruit",
+          "correcte": false
+        }
+      ],
+      "explication": "Les crédits créent 10 milliards, les remboursements en détruisent 12 : le solde est de −2 milliards.",
+      "page": 22
+    }
+  ]
+}

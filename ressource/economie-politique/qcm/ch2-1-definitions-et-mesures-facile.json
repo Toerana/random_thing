@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch2-1-definitions-et-mesures-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-1-definitions-et-mesures",
+    "nom": "Définitions et mesures",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM facile : Définitions et mesures",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-01",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Combien de temps faut-il avoir travaillé pendant la semaine de référence pour être un actif occupé ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Au moins une heure",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Au moins un mi-temps",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Au moins une journée",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Au moins 35 heures",
+          "correcte": false
+        }
+      ],
+      "explication": "Une seule heure suffit : c’est ce qui explique que le sous-emploi échappe au taux de chômage.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-02",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Dans quel délai un chômeur au sens du BIT doit-il être disponible pour travailler ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "24 heures",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "2 mois",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "15 jours",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "6 mois",
+          "correcte": false
+        }
+      ],
+      "explication": "Les trois conditions sont l’absence totale de travail pendant la semaine de référence, la disponibilité sous 15 jours et la recherche active.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-03",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Qui compose la population active ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les seuls actifs occupés",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les actifs occupés et les inactifs",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Toutes les personnes en âge de travailler",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les actifs occupés et les chômeurs",
+          "correcte": true
+        }
+      ],
+      "explication": "Les chômeurs font partie des actifs : ils cherchent un emploi. Les inactifs n’en font pas partie.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-04",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Dans quelle catégorie classe-t-on une personne découragée qui ne cherche plus d’emploi ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les chômeurs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les inactifs",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les actifs occupés",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les personnes en sous-emploi",
+          "correcte": false
+        }
+      ],
+      "explication": "Sans recherche active, elle n’est plus chômeuse au sens du BIT. Elle entre dans le halo du chômage.",
+      "page": 23
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-05",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Comment calcule-t-on le taux de chômage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Chômeurs ÷ population active",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Inactifs ÷ population active",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Chômeurs ÷ personnes en emploi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Chômeurs ÷ population en âge de travailler",
+          "correcte": false
+        }
+      ],
+      "explication": "Le dénominateur est la population active, c’est-à-dire les personnes en emploi et les chômeurs.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-06",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Sur quoi l’INSEE s’appuie-t-il pour mesurer le chômage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les offres d’emploi publiées en ligne",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les inscriptions à France Travail",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les déclarations de licenciement des entreprises",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une enquête, avec les critères du BIT",
+          "correcte": true
+        }
+      ],
+      "explication": "L’INSEE utilise l’enquête Emploi. France Travail compte les demandeurs d’emploi inscrits.",
+      "page": 24
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-07",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "À partir de quand parle-t-on de chômage de longue durée ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Plus de trois mois",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Plus de six mois",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Plus d’un an",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Plus de trois ans",
+          "correcte": false
+        }
+      ],
+      "explication": "Le taux de chômage de longue durée se calcule ensuite parmi les chômeurs.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-08",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Que désigne la vulnérabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La durée moyenne du chômage",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La probabilité de perdre son emploi",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La baisse du salaire après un licenciement",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La probabilité de trouver un emploi",
+          "correcte": false
+        }
+      ],
+      "explication": "La probabilité de trouver un emploi quand on est chômeur s’appelle l’employabilité.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-09",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Comment nomme-t-on un chômage fait d’épisodes courts qui se répètent ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un chômage répétitif",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un chômage d’exclusion",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un chômage de longue durée",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un chômage de reconversion",
+          "correcte": false
+        }
+      ],
+      "explication": "Il touche surtout les jeunes. Le chômage de reconversion est long, mais suivi d’un emploi stable.",
+      "page": 25
+    },
+    {
+      "id": "eco-ch2-1-definitions-et-mesures-qcm-facile-10",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "En France, quel groupe d’âge est le plus touché par le chômage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les 50 ans ou plus",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les 30-49 ans",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Tous les âges de la même façon",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les jeunes",
+          "correcte": true
+        }
+      ],
+      "explication": "Le taux de chômage des 50 ans ou plus est au contraire le plus bas.",
+      "page": 25
+    }
+  ]
+}

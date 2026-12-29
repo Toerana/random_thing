@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-4-etat-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-4-etat",
+    "nom": "L’État",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM moyen : L’État",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-01",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Dans un pays, le PIB augmente de 4 % et les dépenses publiques de 6 %. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La loi de Wagner prévoit une hausse des dépenses inférieure à 4 %",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Cette évolution est conforme à la loi de Wagner",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’élasticité des dépenses publiques par rapport au PIB est de 1,5",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’élasticité des dépenses publiques par rapport au PIB est de 0,67",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le poids des dépenses publiques dans le PIB diminue",
+          "correcte": false
+        }
+      ],
+      "explication": "6 ÷ 4 = 1,5, donc plus que 1 : la loi de Wagner est vérifiée. Les dépenses augmentent plus vite que le PIB, leur poids progresse.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-02",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Un État a une dette de 2 000 milliards. La première année, il dépense 500 milliards et en perçoit 450. La seconde, il dépense 480 milliards et en perçoit 460. Que constate-t-on ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Son déficit de la seconde année est de 70 milliards",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sa dette recule, puisque son déficit se réduit",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il dégage un excédent la seconde année",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Son déficit passe de 50 à 20 milliards",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Sa dette continue d’augmenter",
+          "correcte": true
+        }
+      ],
+      "explication": "La dette passe de 2 000 à 2 050, puis à 2 070 milliards. Un déficit plus faible reste un déficit : il faut encore emprunter.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-03",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Le Gouvernement baisse la TVA dans la restauration. Que peut-on attendre, d’après l’exemple du cours ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un restaurant à la clientèle peu sensible aux prix augmente surtout sa marge",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un fast-food dont les clients surveillent les prix répercute la baisse",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’État agit ici par le levier des dépenses",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Tous les établissements répercutent la baisse, car la TVA est payée par le client",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Plus la demande est inélastique, plus le client profite de la baisse",
+          "correcte": false
+        }
+      ],
+      "explication": "L’effet dépend de l’élasticité-prix de la demande. La TVA est une recette : la baisser relève du levier des recettes.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-04",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "La BCE relève son taux directeur. Quels effets recherche-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les banques annulent les crédits déjà accordés",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les banques empruntent moins cher et prêtent davantage",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les entreprises investissent davantage",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il se crée moins de monnaie, ce qui ralentit la demande et l’inflation",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les banques relèvent leurs taux et accordent moins de crédits",
+          "correcte": true
+        }
+      ],
+      "explication": "Chaîne à retenir : taux directeur en hausse, taux des banques en hausse, moins de crédits, moins de monnaie et de demande, moins d’inflation.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-05",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Un pays affiche une croissance de 1 %, un chômage de 10 %, une inflation de 1 % et un excédent extérieur. Que peut-on dire de son carré magique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une croissance encore plus faible agrandirait la surface",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le chômage ne compte pas parmi les quatre objectifs",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les objectifs d’inflation et de solde extérieur sont atteints",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une forte relance de l’activité ferait courir un risque d’inflation",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Sa surface est maximale, car l’inflation est maîtrisée",
+          "correcte": false
+        }
+      ],
+      "explication": "Croissance faible et chômage élevé réduisent la surface. Les objectifs se contredisent : pousser la croissance et l’emploi peut faire monter les salaires et les prix.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-06",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Quelles affirmations correspondent à la vision keynésienne de la monnaie ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Créer de la monnaie peut servir à relancer l’activité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Plus de monnaie fait baisser les taux d’intérêt",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il faut avant tout contrôler la masse monétaire",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Créer de la monnaie ne produit que de l’inflation",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La monnaie est neutre",
+          "correcte": false
+        }
+      ],
+      "explication": "Les trois autres affirmations résument l’optique classique, ou libérale.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-07",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Comment Wagner explique-t-il que les dépenses publiques croissent plus vite que le PIB ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les impôts diminuent quand le pays s’enrichit",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les guerres coûtent de plus en plus cher",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un pays qui s’enrichit a besoin de gares, de routes et d’aéroports",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les fonctionnaires deviennent moins productifs",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La population demande plus d’éducation, de culture et de santé",
+          "correcte": true
+        }
+      ],
+      "explication": "Wagner avance deux raisons : les infrastructures et les services non marchands.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-08",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "L’État commande la construction d’un hôpital et recrute 500 infirmiers. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il mène une politique budgétaire par les dépenses",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il agit seulement comme redistributeur",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il mène une politique monétaire de relance",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il agit par le levier des recettes",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Il agit à la fois comme acheteur et comme employeur",
+          "correcte": true
+        }
+      ],
+      "explication": "La commande fait travailler des entreprises et les infirmiers consommeront leur salaire. La politique monétaire relève de la banque centrale.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-09",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur les finances publiques françaises sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La dette est passée d’environ 110 % du PIB en 1978 à 20 % en 2022",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La protection sociale est la première dépense publique",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le dernier excédent des finances publiques date de 2007",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les plus forts déficits suivent des crises, comme en 2009 et en 2020",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le déficit de 2023 respecte le seuil de Maastricht",
+          "correcte": false
+        }
+      ],
+      "explication": "Le déficit de 2023, environ 5,5 % du PIB, dépasse le seuil de 3 %. La dette a suivi le chemin inverse : de 20 % à 110 % du PIB. Il n’y a plus eu d’excédent depuis 1974.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-moyen-10",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Une entreprise emprunte 100 000 € à sa banque, puis rembourse le capital cinq ans plus tard. Que devient la monnaie ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’octroi du crédit crée 100 000 € de monnaie scripturale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La banque centrale crée elle-même la somme prêtée à l’entreprise",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le remboursement du capital détruit cette monnaie",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La banque doit d’abord faire imprimer les billets correspondants",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le remboursement du capital crée de nouveau de la monnaie",
+          "correcte": false
+        }
+      ],
+      "explication": "La banque commerciale crée la monnaie par une simple écriture sur un compte. La banque centrale, elle, crée la monnaie dont les banques ont besoin pour se refinancer.",
+      "page": 22
+    }
+  ]
+}

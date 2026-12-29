@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch1-2-entreprises-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-2-entreprises",
+    "nom": "Les entreprises",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM facile : Les entreprises",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-01",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Comment appelle-t-on un marché où quelques vendeurs font face à de nombreux acheteurs ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un monopsone",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un duopsone",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un oligopsone",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un oligopole",
+          "correcte": true
+        }
+      ],
+      "explication": "Le suffixe « -pole » renvoie aux vendeurs, « -psone » aux acheteurs. L’oligopsone compte donc peu d’acheteurs.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-02",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Dans un marché public, un seul acheteur fait face à de nombreux vendeurs. Quelle est cette structure ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un monopole bilatéral",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un oligopole",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un monopsone",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Un monopole",
+          "correcte": false
+        }
+      ],
+      "explication": "Un seul acheteur face à de nombreux vendeurs forme un monopsone. Le monopole compte un seul vendeur.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-03",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Selon la théorie des marchés contestables, qu’est-ce qui maintient des prix bas ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La menace de nouveaux entrants",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le contrôle des prix par l’État",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La fidélité des clients à une marque",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le grand nombre d’entreprises en place",
+          "correcte": false
+        }
+      ],
+      "explication": "La concurrence dépend de la liberté d’entrer et de sortir, pas du nombre d’entreprises présentes.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-04",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Que sont les économies d’échelle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La baisse de la production quand les coûts fixes augmentent",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La baisse du coût unitaire quand la production augmente",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La baisse du prix de vente décidée pour bloquer un concurrent",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La baisse des salaires quand le chômage augmente",
+          "correcte": false
+        }
+      ],
+      "explication": "Les coûts fixes se répartissent sur plus d’unités : chaque unité revient moins cher.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-05",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Vendre à perte pour éliminer ses concurrents, puis remonter ses prix, c’est pratiquer :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "un prix prédateur",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "une préemption",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "un prix limite",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "une discrimination par les prix",
+          "correcte": false
+        }
+      ],
+      "explication": "Le prix limite dissuade d’entrer sans vendre forcément à perte. Le prix prédateur vise à éliminer les concurrents déjà présents.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-06",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Qu’est-ce qu’un cartel ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un syndicat regroupant les salariés d’un secteur",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un contrat de longue durée entre un fournisseur et son client",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La fusion de deux entreprises concurrentes",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une entente entre entreprises du même niveau pour fixer les prix",
+          "correcte": true
+        }
+      ],
+      "explication": "Le cartel est une entente horizontale, qui réduit la concurrence. Il est illicite.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-07",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Dix travailleurs produisent 150 voitures. Quelle est la productivité apparente du travail ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "10 voitures par travailleur",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "140 voitures par travailleur",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "15 voitures par travailleur",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "1 500 voitures par travailleur",
+          "correcte": false
+        }
+      ],
+      "explication": "Productivité apparente = production ÷ quantité de facteur, soit 150 ÷ 10 = 15.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-08",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Qu’est-ce que la productivité marginale du travail ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La production totale divisée par le nombre de travailleurs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La production supplémentaire obtenue avec un travailleur de plus",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le profit réalisé sur la dernière unité vendue",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La production de l’ensemble des travailleurs",
+          "correcte": false
+        }
+      ],
+      "explication": "La production divisée par le nombre de travailleurs est la productivité apparente, ou moyenne.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-09",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Dans une boulangerie, la farine est :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "un investissement",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "un amortissement",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "une consommation finale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "une consommation intermédiaire",
+          "correcte": true
+        }
+      ],
+      "explication": "La farine est détruite pendant la production. Le four, durable, est un investissement.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-facile-10",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Que devient l’investissement quand le taux d’intérêt monte ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il augmente, car l’épargne rapporte davantage",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il baisse, car emprunter coûte plus cher",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il ne change pas, car il dépend seulement du profit",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il augmente, car les machines deviennent moins chères",
+          "correcte": false
+        }
+      ],
+      "explication": "Le taux d’intérêt est le coût de l’emprunt. S’il monte, certains projets ne sont plus rentables.",
+      "page": 15
+    }
+  ]
+}

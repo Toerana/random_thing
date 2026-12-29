@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-1-menages-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-1-menages",
+    "nom": "Les ménages",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM moyen : Les ménages",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-01",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Léa hésite à suivre un master de deux ans. Les frais s’élèvent à 8 000 € au total et elle renonce à un emploi payé 20 000 € par an. Quelles analyses sont conformes au raisonnement de Becker ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le salaire auquel elle renonce fait partie du gain marginal de la formation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle a intérêt à s’inscrire si le salaire supplémentaire attendu dépasse le coût total",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le coût à comparer au gain attendu est de 48 000 €",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le coût de sa formation se limite aux 8 000 € qu’elle dépense réellement",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Elle a toujours intérêt à s’inscrire, car un diplôme augmente la productivité",
+          "correcte": false
+        }
+      ],
+      "explication": "Coût total : 8 000 + 2 × 20 000 = 48 000 €. Le coût d’opportunité, ici le salaire perdu, compte autant que les frais. On se forme seulement si le gain attendu dépasse ce coût.",
+      "page": 5
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-02",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Un ménage perçoit chaque mois 2 800 € de salaires et 200 € de loyers. Il paie 600 € d’impôts et de cotisations et touche 150 € d’allocations familiales. Que peut-on en déduire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Son revenu primaire est de 3 000 €",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les loyers perçus sont un revenu de transfert",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Son revenu primaire est de 3 150 €",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Son revenu disponible est de 2 550 €",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Son revenu disponible est de 2 400 €",
+          "correcte": false
+        }
+      ],
+      "explication": "Revenu primaire : 2 800 + 200 = 3 000 €, car les loyers sont un revenu du patrimoine. Revenu disponible : 3 000 − 600 + 150 = 2 550 €.",
+      "page": 7
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-03",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Les taux d’intérêt augmentent. On observe pourtant que les ménages consomment plus et épargnent moins. Que peut-on en conclure ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’effet de substitution l’emporte sur l’effet de revenu",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les ménages reportent leur consommation à plus tard",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les ménages jugent que leur épargne rapporte assez pour en mettre moins de côté",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’effet d’encaisses réelles explique cette hausse de la consommation",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’effet de revenu l’emporte sur l’effet de substitution",
+          "correcte": true
+        }
+      ],
+      "explication": "Le résultat observé indique l’effet dominant. Consommation en hausse et épargne en baisse correspondent à l’effet de revenu. L’effet d’encaisses réelles, lui, vient des prix et fait baisser la consommation.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-04",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Les prix augmentent vite. Paul met plus d’argent de côté pour conserver le même pouvoir d’achat en réserve. Inès avance l’achat de sa voiture avant la prochaine hausse. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les deux comportements jouent dans le même sens sur la consommation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le choix d’Inès fait baisser la consommation du moment",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Paul illustre l’effet de substitution",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Paul illustre l’effet d’encaisses réelles",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Inès illustre la fuite devant la monnaie",
+          "correcte": true
+        }
+      ],
+      "explication": "L’effet d’encaisses réelles réduit la consommation, la fuite devant la monnaie l’augmente. L’effet de substitution concerne le taux d’intérêt, pas les prix.",
+      "page": 9
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-05",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "L’État prélève 100 € à un ménage aisé, dont la propension marginale à consommer est de 0,4, et les verse à un ménage modeste, dont la propension est de 0,9. Selon le raisonnement keynésien, que se passe-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La redistribution soutient l’activité",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La consommation totale augmente de 90 €",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La consommation totale reste la même, car le revenu total n’a pas changé",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La consommation totale augmente de 50 €",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’épargne totale augmente de 50 €",
+          "correcte": false
+        }
+      ],
+      "explication": "Le ménage modeste consomme 90 € de plus, le ménage aisé 40 € de moins : +50 € au total. L’épargne totale baisse donc de 50 €.",
+      "page": 10
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-06",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Que retenir du débat entre Keynes, Kuznets et Brown sur la consommation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Pour Brown, la consommation dépend du seul revenu courant",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Keynes prévoit que la propension moyenne à consommer baisse quand un pays s’enrichit",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Kuznets observe que la propension moyenne à consommer est stable sur longue période",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Kuznets confirme la prévision de Keynes à l’aide de données de long terme",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Pour Brown, la consommation baisse aussi facilement qu’elle augmente",
+          "correcte": false
+        }
+      ],
+      "explication": "Kuznets (1946) contredit la prévision de Keynes. Brown (1956) l’explique par l’effet de cliquet : les habitudes passées empêchent la consommation de reculer.",
+      "page": 10
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-07",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Un ménage gagne 40 000 € par an de façon stable. Cette année, il reçoit en plus une prime exceptionnelle de 10 000 €. Que prévoit Friedman ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Verser une telle prime à tous serait un bon moyen de relancer la consommation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le ménage règle sa consommation sur les 40 000 €",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La prime entre dans son revenu permanent",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le ménage règle sa consommation sur 50 000 €",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Il épargne l’essentiel de la prime",
+          "correcte": true
+        }
+      ],
+      "explication": "La prime est un revenu transitoire, surtout épargné. C’est pourquoi Friedman juge les aides ponctuelles inefficaces pour relancer la consommation.",
+      "page": 11
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-08",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Quelles limites rencontre le modèle du cycle de vie ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Certains ménages veulent laisser un héritage et ne consomment pas toute leur épargne",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le modèle suppose que les retraités épargnent plus que les actifs",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le modèle suppose que la consommation suit chaque variation du revenu",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les jeunes ne peuvent pas toujours emprunter",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le modèle ne tient pas compte de l’évolution du revenu avec l’âge",
+          "correcte": false
+        }
+      ],
+      "explication": "Le modèle décrit au contraire une consommation lissée face à un revenu qui varie avec l’âge. Ses limites sont l’héritage, la contrainte de liquidité, les imprévus et la date inconnue du décès.",
+      "page": 11
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-09",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Pourquoi le patrimoine se concentre-t-il entre les mains de quelques ménages ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "On n’hérite que d’un patrimoine positif",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les ménages riches se marient souvent entre eux",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les ménages modestes épargnent une plus grande part de leur revenu",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les dettes des parents se transmettent obligatoirement aux enfants",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le patrimoine est réparti comme les salaires, puisqu’il en provient",
+          "correcte": false
+        }
+      ],
+      "explication": "On peut renoncer à hériter de dettes, donc seuls les patrimoines positifs se transmettent. L’homogamie renforce la concentration. Le patrimoine est bien plus inégalement réparti que les salaires.",
+      "page": 7
+    },
+    {
+      "id": "eco-ch1-1-menages-qcm-moyen-10",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "À temps de travail et poste comparables, il reste un écart de salaire de 2,9 % entre femmes et hommes. Que peut-on en dire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Ce chiffre suffit à prouver une discrimination salariale",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Cet écart mesure l’effet du temps partiel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La discrimination peut y contribuer, mais ce chiffre ne le prouve pas",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Cet écart est plus grand que celui mesuré tous postes confondus",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "C’est un écart que le poste et le temps de travail n’expliquent pas",
+          "correcte": true
+        }
+      ],
+      "explication": "L’écart se réduit quand on compare des situations proches. Le résidu de 2,9 % est inexpliqué : négociation salariale et discrimination peuvent jouer, sans que le chiffre le démontre.",
+      "page": 6
+    }
+  ]
+}

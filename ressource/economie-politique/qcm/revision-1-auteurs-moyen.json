@@ -1,0 +1,370 @@
+{
+  "id": "eco-revision-1-auteurs-qcm-moyen",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-1-auteurs",
+    "nom": "Les auteurs à connaître",
+    "chapitre": "Révision"
+  },
+  "titre": "QCM moyen : Les auteurs à connaître",
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-01",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "L’État verse 200 € à chaque ménage pour relancer l’activité. L’argent finit presque entièrement sur des livrets d’épargne. Quel auteur l’avait prévu, et pourquoi ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Brown, car la consommation résiste à la baisse du revenu",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Keynes, car la consommation suit le revenu courant",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Say, car la production crée sa propre demande",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Friedman, car la consommation dépend du revenu permanent",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Friedman, car une aide ponctuelle est un revenu transitoire",
+          "correcte": true
+        }
+      ],
+      "explication": "Un gain ponctuel ne modifie pas le revenu attendu sur une longue période : il est surtout épargné. Keynes aurait au contraire attendu une hausse de la consommation.",
+      "page": 11
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-02",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Un débat oppose partisans et adversaires d’une hausse du salaire minimum. Quels auteurs chaque camp peut-il citer sans contresens ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les partisans : Card et Krueger",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les adversaires : Card et Krueger",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les adversaires : Rueff",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les partisans : Rueff",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Les partisans : Say",
+          "correcte": false
+        }
+      ],
+      "explication": "Card et Krueger observent que l’emploi n’a pas baissé dans le New Jersey. Rueff soutient qu’empêcher les salaires de baisser condamne des travailleurs au chômage.",
+      "page": 28
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-03",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Une entreprise paie mieux que ses concurrentes. Ses salariés, reconnaissants, en font plus que ce qui leur est demandé. À quels auteurs relier cette situation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Malinvaud, pour la théorie du déséquilibre",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Solow, pour le salaire d’efficience",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Marx, pour la baisse tendancielle du taux de profit",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Mauss, pour la logique du don et du contre-don",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Stigler, pour l’arbitrage du job search",
+          "correcte": false
+        }
+      ],
+      "explication": "Le bon salaire est un don, rendu en travail : c’est le modèle sociologique du salaire d’efficience, d’après Mauss.",
+      "page": 31
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-04",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quels auteurs étudient la consommation des ménages ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Malinvaud",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Kuznets",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Modigliani",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Musgrave",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Stigler",
+          "correcte": false
+        }
+      ],
+      "explication": "Kuznets mesure la propension moyenne à consommer, Modigliani étudie le cycle de vie. Musgrave traite de l’État, Malinvaud et Stigler du chômage.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-05",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Pour quels auteurs un marché laissé à lui-même peut-il connaître un chômage durable ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Marx",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Say",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Ricardo",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Rueff",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Keynes",
+          "correcte": true
+        }
+      ],
+      "explication": "Keynes parle d’un chômage involontaire dû à une demande insuffisante, Marx d’un chômage nécessaire au capitalisme. Pour Say, un chômage général et durable est impossible ; Rueff accuse le blocage des salaires.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-06",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Dans un pays, le PIB croît de 3 % par an et les dépenses publiques de 5 %. Dans le même temps, l’emploi recule dans l’industrie et progresse dans les services. Quels auteurs éclairent ces deux faits ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Wagner, pour les dépenses publiques",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Musgrave, pour le déplacement de l’emploi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Clark, pour le déplacement de l’emploi",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Kaldor, pour le déplacement de l’emploi",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Malthus, pour les dépenses publiques",
+          "correcte": false
+        }
+      ],
+      "explication": "Wagner : les dépenses publiques croissent plus vite que le PIB. Clark : l’emploi passe de l’industrie aux services.",
+      "page": 26
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-07",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Seule sur son marché, une entreprise garde pourtant des prix bas, de peur qu’un concurrent s’installe. Quelles références sont pertinentes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La théorie de la compensation",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La théorie des marchés contestables",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La théorie du déséquilibre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Heckscher, Ohlin et Samuelson",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Baumol, Panzar et Willig",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est la menace d’entrée qui discipline l’entreprise, pas le nombre de concurrents. Le modèle HOS porte sur le commerce international.",
+      "page": 12
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-08",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Dans un pays, le bâtiment manque de clients, tandis que l’industrie refuse des commandes jugées non rentables. Les deux secteurs licencient. Que permet de dire la théorie de Malinvaud ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les deux secteurs souffrent d’un chômage frictionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un chômage keynésien et un chômage classique peuvent coexister",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Baisser les salaires réglerait le problème dans les deux secteurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il faut combiner politique de demande et politique d’offre",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Un seul remède suffit, car le chômage a toujours la même cause",
+          "correcte": false
+        }
+      ],
+      "explication": "Le bâtiment manque de débouchés (chômage keynésien), l’industrie de rentabilité (chômage classique). C’est un chômage mixte.",
+      "page": 32
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-09",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quelles associations entre un auteur, une date et une idée sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Kuznets, 1946 : une propension moyenne à consommer stable à long terme",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Kuznets, 1946 : l’effet de cliquet",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Musgrave, 1959 : les trois fonctions de l’État",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Friedman, 1957 : le carré magique",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Brown, 1956 : le cycle de vie",
+          "correcte": false
+        }
+      ],
+      "explication": "Brown explique l’effet de cliquet, Modigliani le cycle de vie, Kaldor le carré magique et Friedman (1957) le revenu permanent.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-moyen-10",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Une étudiante prolonge ses études de trois ans, car elle attend un salaire bien plus élevé. En attendant, elle vit à crédit. Quels auteurs expliquent ses choix ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Stigler, pour la durée de ses études",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Keynes, pour l’emprunt pendant la jeunesse",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Brown, pour la décision de poursuivre ses études",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Modigliani, pour l’emprunt pendant la jeunesse",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Becker, pour la décision de poursuivre ses études",
+          "correcte": true
+        }
+      ],
+      "explication": "Becker compare le coût et le gain de la formation. Modigliani explique que les jeunes empruntent pour lisser leur consommation. Pour Keynes, elle consommerait selon son revenu courant.",
+      "page": 10
+    }
+  ]
+}

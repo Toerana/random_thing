@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-3-offre-et-demande-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-3-offre-et-demande",
+    "nom": "Offre et demande",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM difficile : Offre et demande",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-01",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Sur un marché où l’offre augmente normalement avec le prix, le prix a nettement baissé, mais la quantité échangée n’a pas changé. Quelles explications sont compatibles avec ces deux faits à la fois ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La demande a baissé, l’offre étant restée la même",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’offre a augmenté pendant que la demande baissait",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’offre a baissé pendant que la demande augmentait",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’offre a augmenté, alors que la demande est complètement inélastique",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’offre et la demande ont augmenté ensemble",
+          "correcte": false
+        }
+      ],
+      "explication": "Offre en hausse et demande en baisse poussent toutes deux le prix vers le bas, et leurs effets sur la quantité peuvent s’annuler. Avec une demande verticale, la quantité ne bouge pas non plus. Une demande en baisse seule réduirait la quantité.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-02",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "« Quand le prix du pain baisse, on en demande plus, donc la courbe de demande se déplace vers la droite. » Où est l’erreur dans cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Seule la conclusion est fausse : la quantité demandée augmente bien",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La quantité demandée diminue quand le prix baisse",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La courbe se déplace bien, mais vers la gauche",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il n’y a pas d’erreur, la phrase est exacte de bout en bout",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "On glisse le long de la courbe de demande, sans la déplacer",
+          "correcte": true
+        }
+      ],
+      "explication": "Une variation du prix du bien lui-même fait glisser le long de la courbe. Il faut un autre facteur, comme le revenu ou la mode, pour la déplacer.",
+      "page": 16
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-03",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Un fabricant double ses prix et perd un quart de ses clients. Il s’inquiète de cette fuite. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La demande est inélastique",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’élasticité-prix de la demande est de −4",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Sa recette augmente de moitié",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Sa recette diminue d’un quart",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La demande est élastique, puisque des clients s’en vont",
+          "correcte": false
+        }
+      ],
+      "explication": "Élasticité : −25 ÷ 100 = −0,25. Recette : 2 × 0,75 = 1,5, soit +50 %. Perdre des clients ne suffit pas à rendre une demande élastique.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-04",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "On étudie la demande Qd = 100 − 10P, d’abord au prix de 2, puis au prix de 8. La pente ne change jamais. Quelles affirmations sont pourtant vraies ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’élasticité est la même aux deux prix, seul le niveau des ventes change",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Au prix de 8, la demande est élastique",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’élasticité vaut −10 partout, puisque la pente est constante",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Au prix de 2, la demande est inélastique",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Au prix de 8, une nouvelle hausse du prix augmenterait la recette",
+          "correcte": false
+        }
+      ],
+      "explication": "À P = 2, Q = 80 : (2 ÷ 80) × (−10) = −0,25. À P = 8, Q = 20 : (8 ÷ 20) × (−10) = −4. L’élasticité change le long d’une même droite. Si la demande est élastique, augmenter le prix réduit la recette.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-05",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Les ménages s’enrichissent et achètent moins de pâtes premier prix, dont le prix n’a pas changé. Que faut-il en dire ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un bien inférieur est un bien que personne n’achète par choix",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Leur élasticité-prix est nécessairement positive",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les pâtes premier prix sont un bien inférieur",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les ménages ont glissé le long de la courbe de demande de pâtes",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Leur élasticité-revenu est négative",
+          "correcte": true
+        }
+      ],
+      "explication": "Le revenu augmente et la demande baisse : c’est la définition du bien inférieur. Le revenu est un autre facteur que le prix, donc la courbe se déplace.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-06",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Aux États-Unis, entre 1970 et 2016, le prix des études supérieures a bondi, et le nombre d’étudiants aussi. Un lecteur en conclut : « Plus les études sont chères, plus on en demande. » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il confond un déplacement de la demande avec un glissement le long de la courbe",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Il a raison : l’élasticité-prix de la demande d’études est positive",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La hausse des coûts des universités a déplacé la courbe de demande",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La demande a baissé, sinon les prix n’auraient pas augmenté",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La demande d’études a fortement augmenté pour d’autres raisons que leur prix",
+          "correcte": true
+        }
+      ],
+      "explication": "La hausse simultanée du prix et de la quantité vient d’une forte hausse de la demande. À revenu et préférences inchangés, un prix plus élevé découragerait des étudiants. Les coûts agissent sur l’offre.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-07",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Un gouvernement taxe l’essence. Six mois plus tard, un ministre se plaint : « Cela ne sert à rien, les gens roulent autant. » Quelles réponses sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une taxe sur les voitures aurait le même défaut au bout de six mois",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La demande d’essence est complètement inélastique, même à long terme",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "À court terme, la demande d’essence réagit peu au prix",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’effet de la taxe devrait grandir avec les années",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La demande d’essence est plus élastique à court terme qu’à long terme",
+          "correcte": false
+        }
+      ],
+      "explication": "Sans substitut immédiat, on roule autant. Avec le temps viennent covoiturage, train et voiture électrique. L’achat d’une voiture, lui, se reporte facilement : il réagit fortement dès le début.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-08",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quelles descriptions associent la bonne courbe de demande au bon comportement ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Courbe plutôt plate : l’entreprise dispose d’un fort pouvoir de marché",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Courbe verticale : les acheteurs ne réagissent pas au prix",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Courbe horizontale : la moindre hausse de prix fait fuir tous les acheteurs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Courbe plutôt verticale : une petite hausse de prix fait fuir beaucoup d’acheteurs",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Courbe horizontale : l’élasticité-prix est égale à zéro",
+          "correcte": false
+        }
+      ],
+      "explication": "Plus la courbe est plate, plus la demande est élastique. Le fort pouvoir de marché correspond à une courbe plutôt verticale.",
+      "page": 17
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-09",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quand le prix du bien B augmente, la demande du bien A baisse. Quelles conclusions en tirer, et rien de plus ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’élasticité-prix croisée de A par rapport à B est négative",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "A et B sont des biens substituables",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La demande de B augmente avec son prix",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "A est un bien inférieur",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "A et B sont des biens complémentaires",
+          "correcte": true
+        }
+      ],
+      "explication": "Une élasticité croisée négative signale des biens complémentaires. Le caractère inférieur se juge avec le revenu, qui n’intervient pas ici.",
+      "page": 18
+    },
+    {
+      "id": "eco-ch1-3-offre-et-demande-qcm-difficile-10",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "connaissance",
+      "question": "Quels événements ne déplacent pas la courbe d’offre de maïs vers la droite ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une baisse des salaires agricoles",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un progrès technique dans les semences",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une hausse du prix du maïs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une hausse du coût des engrais",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La conversion de champs de blé en champs de maïs",
+          "correcte": false
+        }
+      ],
+      "explication": "Le prix du maïs fait glisser le long de sa courbe d’offre. Des engrais plus chers la déplacent, mais vers la gauche. Les trois autres événements augmentent l’offre à chaque prix.",
+      "page": 15
+    }
+  ]
+}

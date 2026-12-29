@@ -1,0 +1,370 @@
+{
+  "id": "eco-revision-1-auteurs-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-1-auteurs",
+    "nom": "Les auteurs à connaître",
+    "chapitre": "Révision"
+  },
+  "titre": "QCM difficile : Les auteurs à connaître",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-01",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "« Laissons baisser les salaires : les entreprises embaucheront et le chômage disparaîtra. » Comment réagiraient les auteurs du cours ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Keynes refuserait",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Rueff refuserait, car il défend la demande effective",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Marx approuverait, car il défend les salariés",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Keynes approuverait, car il juge les salaires trop rigides",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Rueff approuverait",
+          "correcte": true
+        }
+      ],
+      "explication": "Rueff attribue le chômage aux salaires qu’on empêche de baisser. Keynes constate lui aussi que les salaires sont rigides, mais les baisser réduirait la consommation, donc l’emploi.",
+      "page": 30
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-02",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Malthus, Malinvaud, Modigliani, Musgrave : quatre noms faciles à confondre. Quelles descriptions sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Modigliani distingue trois fonctions de l’État",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Malinvaud réunit chômage classique et chômage keynésien",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Malthus s’inquiète d’une population trop nombreuse",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Musgrave étudie l’épargne au cours de la vie",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Malthus défend la théorie de la compensation",
+          "correcte": false
+        }
+      ],
+      "explication": "Modigliani étudie le cycle de vie et Musgrave les fonctions de l’État : les deux descriptions sont échangées. La théorie de la compensation vient de Ricardo.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-03",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "En cinquante ans, le revenu d’un pays a triplé, mais ses ménages en consomment toujours la même part. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Ce constat confirme que la part de l’épargne augmente avec la richesse",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Friedman explique ce constat par le taux de chômage naturel",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Kuznets avait déjà fait ce type de constat",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La baisse de la propension moyenne prévue par Keynes ne se vérifie pas",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Brown explique ce constat par le revenu permanent",
+          "correcte": false
+        }
+      ],
+      "explication": "Consommer toujours la même part du revenu, c’est avoir une propension moyenne stable. Brown l’explique par l’effet de cliquet. Le revenu permanent est l’idée de Friedman.",
+      "page": 10
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-04",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "« Le capitalisme a besoin de chômeurs pour maintenir ses profits. » À quelles idées rattacher cette phrase ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Au chômage involontaire de Keynes",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "À la pression du chômage sur les salaires",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Au chômage naturel de Friedman",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À l’armée de réserve de Marx",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "À la loi de Say",
+          "correcte": false
+        }
+      ],
+      "explication": "Chez Marx, le chômage est nécessaire au système. Chez Friedman, il vient des imperfections du marché ; chez Keynes, d’une demande insuffisante : aucun des deux n’en fait un besoin des entreprises.",
+      "page": 33
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-05",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quels auteurs refusent l’idée que la consommation dépend du seul revenu courant ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Brown",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Keynes",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Musgrave",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Wagner",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Friedman",
+          "correcte": true
+        }
+      ],
+      "explication": "Friedman la relie au revenu permanent, Brown aux habitudes passées. L’idée du revenu courant est celle de Keynes. Musgrave et Wagner étudient l’État, pas la consommation.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-06",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Un professeur cite un premier auteur, pour qui des ouvriers mieux payés se nourrissent mieux et produisent plus. Il cite ensuite un second auteur, qui étend l’idée à toutes les entreprises. De qui parle-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le premier est Leibenstein",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le second est Solow",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le premier est Mauss",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le second est Becker",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le premier est Malthus",
+          "correcte": false
+        }
+      ],
+      "explication": "Leibenstein observe les pays pauvres, Solow généralise le salaire d’efficience. Malthus parle aussi de ressources et de population, mais pas de salaire et de productivité.",
+      "page": 31
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-07",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Quelles phrases prêtent à un auteur une idée qui n’est pas la sienne ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Pour Clark, l’emploi se déplace de l’industrie vers les services",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Pour Aristote, chercher le profit pour lui-même est condamnable",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Pour Ricardo, le progrès technique condamne à un chômage durable",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Pour Rueff, empêcher les salaires de baisser crée du chômage",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Pour Say, la demande crée sa propre offre",
+          "correcte": true
+        }
+      ],
+      "explication": "Say dit l’inverse : la production crée sa propre demande. Pour Ricardo, les emplois détruits sont compensés par d’autres.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-08",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Une chômeuse refuse trois offres, puis accepte la quatrième, à peine meilleure, parce qu’une semaine de recherche en plus lui coûterait davantage qu’elle ne peut en attendre. Comment les auteurs liraient-ils son choix ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Friedman y verrait une part frictionnelle du chômage naturel",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Keynes y verrait la preuve d’une demande insuffisante",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Stigler lui reprocherait de ne pas avoir accepté la première offre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Stigler y verrait un arbitrage rationnel",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Friedman y verrait une part structurelle du chômage naturel",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle s’arrête quand le coût marginal de la recherche dépasse son bénéfice marginal. Ce chômage est frictionnel : elle a le profil recherché, il lui faut seulement du temps.",
+      "page": 28
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-09",
+      "notionId": "revision-1-auteurs",
+      "format": "connaissance",
+      "question": "Kaldor et Musgrave parlent tous deux de l’action de l’État. Quelles distinctions sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Musgrave compte l’équilibre extérieur parmi les fonctions de l’État",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La redistribution est l’un des sommets du carré magique",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Kaldor étudie la croissance des dépenses publiques par rapport au PIB",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La stabilité des prix figure chez Kaldor",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Kaldor énumère des objectifs, Musgrave des fonctions",
+          "correcte": true
+        }
+      ],
+      "explication": "Kaldor : croissance, prix, emploi, solde extérieur. Musgrave : affectation, redistribution, régulation. Les dépenses publiques et le PIB, c’est Wagner.",
+      "page": 51
+    },
+    {
+      "id": "eco-revision-1-auteurs-qcm-difficile-10",
+      "notionId": "revision-1-auteurs",
+      "format": "probleme",
+      "question": "Une machine supprime 200 postes. Un premier économiste dit : « Les prix baisseront et la demande créera des emplois ailleurs. » Un second répond : « Elle rendra les ouvriers interchangeables et moins bien payés. » De qui reprennent-ils les idées ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le premier, de Malthus",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le premier, de Ricardo",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le second, de Marx",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le second, de Becker",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le second, de Clark",
+          "correcte": false
+        }
+      ],
+      "explication": "Le premier décrit la théorie de la compensation, par le canal des prix. Le second défend la thèse de la déqualification, liée à l’analyse marxiste.",
+      "page": 33
+    }
+  ]
+}

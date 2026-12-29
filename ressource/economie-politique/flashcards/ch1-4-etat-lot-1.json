@@ -1,0 +1,79 @@
+{
+  "id": "eco-ch1-4-etat-flashcards-1",
+  "type": "flashcards",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-4-etat",
+    "nom": "L’État",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "Flashcards, lot 1 : L’État",
+  "lot": 1,
+  "theme": "Fonctions, budget et dette",
+  "nombreCartes": 10,
+  "cartes": [
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-01",
+      "recto": "Quelles sont les trois fonctions de l’État selon Musgrave (1959) ?",
+      "verso": "L’affectation des ressources, la redistribution et la régulation (ou stabilisation).",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-02",
+      "recto": "En quoi consiste la fonction d’affectation des ressources ?",
+      "verso": "Prélever l’impôt et financer les biens et services publics, comme les écoles ou les infrastructures.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-03",
+      "recto": "En quoi consiste la fonction de régulation ?",
+      "verso": "Soutenir l’activité en période de crise et la calmer en période de surchauffe. Exemple : les aides pendant le Covid-19.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-04",
+      "recto": "Comment le rôle de l’État s’est-il élargi ?",
+      "verso": "Ancien Régime : armée et police. XIXe siècle : services comme l’école. Après 1914 et la crise des années 1930 : début de la redistribution. Après 1945 : régulation de l’économie.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-05",
+      "recto": "Déficit ou excédent : que compare-t-on ?",
+      "verso": "Les dépenses et les recettes d’une même année. Déficit : les dépenses dépassent les recettes. Excédent : l’inverse.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-06",
+      "recto": "Que dit la loi de Wagner ?",
+      "verso": "Quand le PIB augmente de 1 %, les dépenses publiques augmentent de plus de 1 %. L’élasticité du budget par rapport au PIB est supérieure à 1.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-07",
+      "recto": "Quelles raisons Wagner donne-t-il à la hausse des dépenses publiques ?",
+      "verso": "Un pays qui s’enrichit a besoin d’infrastructures, et sa population demande plus de services non marchands (éducation, culture, santé).",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-08",
+      "recto": "Depuis quand la France n’a-t-elle plus connu d’excédent public ?",
+      "verso": "Depuis 1974, année du choc pétrolier. Le déficit est devenu chronique.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-09",
+      "recto": "Quel est le seuil de déficit de Maastricht, et où se situait la France en 2023 ?",
+      "verso": "Le seuil est de 3 % du PIB. Le déficit français atteignait environ 5,5 %.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-flashcards-1-10",
+      "recto": "Quelle est la première dépense publique en France ?",
+      "verso": "La protection sociale.",
+      "page": 21
+    }
+  ]
+}

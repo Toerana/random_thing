@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch1-4-etat-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-4-etat",
+    "nom": "L’État",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM facile : L’État",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-01",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Dans la typologie de Musgrave, financer des écoles et des infrastructures relève de la fonction :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "de création monétaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "de redistribution",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "d’affectation des ressources",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "de régulation",
+          "correcte": false
+        }
+      ],
+      "explication": "L’affectation des ressources consiste à prélever l’impôt pour financer les biens et services publics.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-02",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Quelle fonction de l’État les allocations et les minima sociaux illustrent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La redistribution",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La politique monétaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’affectation des ressources",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La fonction régalienne",
+          "correcte": false
+        }
+      ],
+      "explication": "La redistribution réduit les inégalités, des plus riches vers les plus modestes.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-03",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Sous l’Ancien Régime, à quoi se limite le rôle de l’État ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À la redistribution des revenus",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Aux fonctions régaliennes, comme l’armée et la police",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Au financement de l’école",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "À la régulation de la conjoncture",
+          "correcte": false
+        }
+      ],
+      "explication": "L’école vient au XIXe siècle, la redistribution après 1914 et la crise des années 1930, la régulation après 1945.",
+      "page": 19
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-04",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Qu’est-ce que le déficit public ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’ensemble des emprunts accumulés par le passé",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La baisse du PIB pendant une crise",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’excès des importations sur les exportations",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’excès des dépenses sur les recettes d’une année",
+          "correcte": true
+        }
+      ],
+      "explication": "Le déficit est un flux annuel. Le stock des emprunts passés est la dette.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-05",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Que dit la loi de Wagner ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les dépenses publiques baissent quand le PIB augmente",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les dépenses publiques augmentent moins vite que le PIB",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les dépenses publiques restent une part constante du PIB",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les dépenses publiques augmentent plus vite que le PIB",
+          "correcte": true
+        }
+      ],
+      "explication": "Quand le PIB augmente de 1 %, les dépenses publiques augmentent de plus de 1 %.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-06",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Depuis quelle année les finances publiques françaises n’ont-elles plus connu d’excédent ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "1992",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "1974",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "1945",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "2008",
+          "correcte": false
+        }
+      ],
+      "explication": "1974 est l’année du choc pétrolier. Depuis, le déficit est chronique.",
+      "page": 20
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-07",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Quel objectif ne fait pas partie du carré magique de Kaldor ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une dette publique nulle",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un solde extérieur positif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un chômage faible",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une inflation faible",
+          "correcte": false
+        }
+      ],
+      "explication": "Les quatre objectifs sont la croissance, une inflation faible, un chômage faible et un solde extérieur positif.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-08",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Que cherche l’État quand il baisse l’impôt sur les sociétés ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une hausse des importations",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une hausse des taux d’intérêt",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Une hausse de l’investissement",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une baisse des salaires",
+          "correcte": false
+        }
+      ],
+      "explication": "Les entreprises gardent une plus grande part de leur profit, qui peut financer l’investissement.",
+      "page": 21
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-09",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Qui conduit la politique monétaire de la zone euro ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les banques commerciales",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les gouvernements nationaux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La Banque centrale européenne",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La Commission européenne",
+          "correcte": false
+        }
+      ],
+      "explication": "La BCE est indépendante des États. Son objectif principal est la stabilité des prix.",
+      "page": 22
+    },
+    {
+      "id": "eco-ch1-4-etat-qcm-facile-10",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Que se passe-t-il quand une banque commerciale accorde un crédit ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle crée de la monnaie",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle détruit de la monnaie",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle augmente les réserves de l’État",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle fait baisser le taux directeur",
+          "correcte": false
+        }
+      ],
+      "explication": "Elle inscrit une somme nouvelle sur un compte : c’est de la monnaie scripturale. Le remboursement du capital la détruit.",
+      "page": 22
+    }
+  ]
+}

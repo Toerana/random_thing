@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch2-2-analyses-theoriques-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-2-analyses-theoriques",
+    "nom": "Les analyses théoriques",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM difficile : Les analyses théoriques",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-01",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Au salaire du marché, Paul refuse un emploi qu’il juge mal payé. Que dit de lui un économiste néoclassique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il est la preuve qu’un chômage involontaire existe même à l’équilibre",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Il préfère le temps non travaillé au salaire proposé",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Relever le salaire minimum supprimerait ce type de chômage",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Il est inactif, et non chômeur involontaire",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Il est victime d’une demande insuffisante sur le marché des biens",
+          "correcte": false
+        }
+      ],
+      "explication": "À l’équilibre, ceux qui acceptent le salaire travaillent, les autres sont inactifs. Dans ce modèle, un salaire minimum crée du chômage. La demande insuffisante est l’explication de Keynes.",
+      "page": 27
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-02",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Un pays au salaire minimum très bas l’augmente de 10 %. Son voisin, où ce salaire est déjà très élevé, veut l’imiter. Que peut-on prévoir ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une hausse de 10 % réduit partout l’emploi des jeunes d’environ 30 %",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’effet sera le même dans les deux pays, puisque la hausse est identique",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Dans le premier pays, l’emploi peut progresser si un employeur dominant paie moins que la productivité",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’étude de Card et Krueger prouve qu’une hausse crée des emplois dans tous les cas",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Dans le second pays, la même hausse risque de nuire à l’emploi",
+          "correcte": true
+        }
+      ],
+      "explication": "L’effet est ambigu : tout dépend du niveau de départ. Les études trouvent un effet faible, de 1 à 3 % d’emploi des jeunes en moins pour 10 % de hausse.",
+      "page": 28
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-03",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Une entreprise paie 200 € par jour, alors que le marché paie 150 €. Des chômeurs proposent de travailler pour 150 €. Elle refuse. Comment expliquer ce refus ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle craint que l’effort de ses salariés baisse avec leur salaire",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle se trompe, car payer moins augmenterait forcément son profit",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle applique la règle néoclassique du salaire d’équilibre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Son choix, généralisé à d’autres entreprises, entretient le chômage",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Elle y est contrainte par un salaire minimum légal de 200 €",
+          "correcte": false
+        }
+      ],
+      "explication": "C’est le salaire d’efficience : le meilleur salaire pour l’entreprise est celui qui donne le meilleur effort pour son coût. S’il dépasse celui du marché, il crée du chômage.",
+      "page": 31
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-04",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Les carnets de commandes débordent et les clients attendent. Pourtant, des chômeurs restent sans emploi, car embaucher n’est pas rentable au salaire en vigueur. Quel diagnostic poser ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est un chômage keynésien, puisque des chômeurs veulent travailler",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est un chômage classique",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Relancer la consommation ne réglerait pas le problème",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une hausse des salaires serait le remède le plus adapté",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "C’est une inflation contenue, puisque les clients attendent",
+          "correcte": false
+        }
+      ],
+      "explication": "Les débouchés existent : le problème est la rentabilité. Il faut une politique d’offre. L’inflation contenue suppose un manque de main-d’œuvre, ce qui n’est pas le cas.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-05",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Quelles phrases attribuent la bonne explication du chômage au bon courant ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Pour les marxistes, il aide les capitalistes à contenir les salaires",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Pour Malinvaud, il ne peut être à la fois classique et keynésien dans un même pays",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Pour les keynésiens, il vient de salaires qu’il suffirait d’assouplir",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Pour les libéraux, il vient d’une demande de biens insuffisante",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Pour les institutionnalistes, il tient au cloisonnement de deux marchés du travail",
+          "correcte": true
+        }
+      ],
+      "explication": "Le manque de demande est l’explication des keynésiens, la rigidité des salaires celle des libéraux : les deux étaient échangées. Malinvaud admet un chômage mixte, selon les secteurs.",
+      "page": 26
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-06",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Un gouvernement abaisse le salaire minimum des jeunes pour faciliter leur embauche. Dans les entreprises, les salariés en place refusent de former les nouveaux. Comment lire cette réaction ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La mesure peut échouer, car les jeunes paraissent moins productifs",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les salariés en place protègent ainsi leur pouvoir de négociation",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les jeunes recrutés sont les insiders, car leur emploi est protégé par la loi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Cette réaction réduit le coût de remplacement des salariés en place",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Cette réaction montre que les salaires s’ajustent librement au marché",
+          "correcte": false
+        }
+      ],
+      "explication": "Les insiders freinent la productivité des outsiders : les remplacer coûte alors plus cher. Ces coûts sont en partie endogènes.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-07",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "« Le chômage a augmenté à cause de la crise. La crise est finie, il reviendra donc de lui-même à son niveau d’avant. » Quelles objections relèvent de l’hystérèse ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le salaire réel dépend du niveau des prix",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les chômeurs refusent par principe le salaire du marché",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les chômeurs ont perdu des compétences pendant la crise",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le progrès technique recrée toujours autant d’emplois qu’il en détruit",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Faute d’investissement, le capital manque au moment de la reprise",
+          "correcte": true
+        }
+      ],
+      "explication": "Perte de capital humain, comportement des insiders et faiblesse de l’investissement : trois raisons pour lesquelles l’effet survit à sa cause.",
+      "page": 32
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-08",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur le progrès technique et le commerce international sont conformes au cours ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Aux États-Unis, la demande de travail peu qualifié n’a reculé que dans les secteurs exportateurs",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Toute innovation réduit la demande de travail peu qualifié",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Selon le modèle HOS, les pays riches se spécialisent dans les biens intensifs en travail peu qualifié",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le progrès technique est biaisé quand il profite surtout aux travailleurs qualifiés",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "En France, l’effet mesuré du commerce international sur l’emploi reste faible",
+          "correcte": true
+        }
+      ],
+      "explication": "Aux États-Unis, le recul touche tous les secteurs, même ceux qui n’exportent pas. Certaines innovations, comme la robotique, ont rendu l’ouvrier plus productif.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-09",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Quelles phrases sur le travail chez Keynes ne contiennent pas de piège ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’offre de travail dépend du salaire nominal",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’emploi est fixé par les ventes attendues, plus que par le niveau des salaires",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le salaire nominal recule vite quand le chômage augmente",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les travailleurs connaissent bien le niveau des prix",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’offre de travail est une fonction croissante du salaire réel",
+          "correcte": false
+        }
+      ],
+      "explication": "Pour Keynes, les travailleurs connaissent mal les prix et raisonnent en salaire nominal. Ce salaire est rigide : il ne baisse pas avec le chômage.",
+      "page": 30
+    },
+    {
+      "id": "eco-ch2-2-analyses-theoriques-qcm-difficile-10",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Une machine remplace 100 ouvriers du textile. Dix ans plus tard, l’emploi total du pays n’a pas baissé, mais le textile a perdu la moitié de ses emplois. Quelles conclusions sont fidèles à la théorie de la compensation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’emploi total s’est maintenu grâce à la baisse tendancielle du taux de profit",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le progrès technique n’a détruit aucun emploi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La structure de l’emploi a changé, pas son niveau global",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La baisse des prix a pu créer de la demande, donc de l’emploi, ailleurs",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La théorie est contredite, puisque des emplois ont été détruits",
+          "correcte": false
+        }
+      ],
+      "explication": "Ricardo ne nie pas les destructions : il soutient qu’elles sont compensées en amont, par les prix et par le pouvoir d’achat. La baisse tendancielle du taux de profit est une idée de Marx.",
+      "page": 26
+    }
+  ]
+}

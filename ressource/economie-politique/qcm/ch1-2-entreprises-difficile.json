@@ -1,0 +1,370 @@
+{
+  "id": "eco-ch1-2-entreprises-qcm-difficile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch1-2-entreprises",
+    "nom": "Les entreprises",
+    "chapitre": "Chapitre 1. Les acteurs de l’économie"
+  },
+  "titre": "QCM difficile : Les entreprises",
+  "difficulte": "difficile",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-01",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Le sixième salarié d’un atelier produit moins que le cinquième. Le directeur en conclut : « La production totale baisse, il faut donc s’en séparer. » Que lui répondre ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Il faut toujours licencier dès que la productivité marginale diminue",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La production totale continue d’augmenter avec ce sixième salarié",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il faut comparer ce que ce salarié rapporte à ce qu’il coûte",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Une productivité marginale décroissante est une productivité marginale négative",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Il se trompe sur la décision, mais pas sur la baisse de la production totale",
+          "correcte": false
+        }
+      ],
+      "explication": "Décroissante ne veut pas dire négative. Dans le tableau du cours, le sixième travailleur ajoute encore 5 unités. Seule compte la comparaison entre ce qu’il rapporte et son salaire.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-02",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Un premier marché compte une seule entreprise. Un second en compte trente, protégées par une licence que l’État ne délivre plus. Quelles conclusions tirer de la théorie des marchés contestables ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le second est peu contestable, malgré ses trente entreprises",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le premier ne peut en aucun cas connaître des prix bas",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le second est forcément plus concurrentiel, puisqu’il compte trente vendeurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le premier peut être plus concurrentiel que le second, si l’entrée y est libre",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Rendre le second contestable suppose d’y supprimer toutes les règles",
+          "correcte": false
+        }
+      ],
+      "explication": "Le nombre d’entreprises ne dit rien : c’est la possibilité d’entrer qui compte. Déréglementer signifie ouvrir le marché avec les mêmes règles pour tous, pas supprimer les règles.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-03",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Cinq entreprises baissent leurs prix, chacune pour une raison différente. Dans quels cas la baisse est-elle une barrière stratégique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’une produit plus et répartit ses coûts fixes sur plus d’unités",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’une adopte un nouveau procédé qui améliore sa productivité",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’une choisit un prix juste assez bas pour décourager les candidats à l’entrée",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’une voit la demande reculer et doit écouler ses stocks",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’une vend à perte le temps de faire disparaître une rivale, avant de remonter ses prix",
+          "correcte": true
+        }
+      ],
+      "explication": "Prix prédateur et prix limite visent à bloquer les concurrents. Une baisse liée aux coûts ou à la demande n’a rien de stratégique, même si elle gêne les rivaux.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-04",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "« Remboursé si vous trouvez moins cher ailleurs », annoncent les trois seuls vendeurs d’un même produit. Quelles lectures ne sont pas des contresens ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un client qui demande le remboursement révèle, sans le vouloir, qui a baissé ses prix",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un cartel a tout intérêt à éviter ce genre d’annonce, qui le fragilise",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La promesse prouve que les trois vendeurs se livrent une guerre des prix",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La promesse peut aider les vendeurs à surveiller le respect d’un prix convenu",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La promesse rend l’entente licite, puisqu’elle profite au client",
+          "correcte": false
+        }
+      ],
+      "explication": "L’annonce semble concurrentielle, mais elle peut stabiliser un cartel : chaque réclamation dénonce le tricheur. L’entente reste illicite.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-05",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Que dit le cours de la durée de vie des cartels et de leur fin ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un cartel est d’autant plus stable que ses membres sont nombreux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La moitié des ruptures vient d’une cause interne, comme une trahison",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Un cartel dure en général plus de dix ans",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les ruptures viennent presque toujours des autorités",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Un cartel dure environ cinq ans en moyenne",
+          "correcte": true
+        }
+      ],
+      "explication": "Un cartel dure de 3 ans et demi à 7 ans. Les ruptures viennent pour moitié de causes internes et pour moitié de causes externes. Peu d’acteurs, c’est au contraire une condition de stabilité.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-06",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Une entreprise achète un four à 40 000 €. La même année, l’usure de son capital atteint 55 000 €. Quelles affirmations, malgré les apparences, sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Son investissement net est négatif",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Son investissement brut est négatif",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Elle a investi, et pourtant son capital a diminué",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le four est une consommation intermédiaire, puisqu’il finit par s’user",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Sa FBCF est nulle, puisque le four ne compense pas l’usure",
+          "correcte": false
+        }
+      ],
+      "explication": "Investissement brut (FBCF) : 40 000 €. Investissement net : 40 000 − 55 000 = −15 000 €. On peut donc investir et voir son capital se réduire.",
+      "page": 14
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-07",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Cinq enseignes achètent presque tout le lait de 50 000 éleveurs, puis le revendent à des millions de clients. Du point de vue des éleveurs, ces enseignes forment :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "un monopsone",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "un marché concurrentiel, car les éleveurs sont très nombreux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "un oligopole",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "un groupe d’acheteurs capable de tirer le prix du lait vers le bas",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "un oligopsone",
+          "correcte": true
+        }
+      ],
+      "explication": "Tout dépend du côté où l’on se place. Face aux éleveurs, les enseignes sont quelques acheteurs : c’est un oligopsone. Face aux clients, elles seraient quelques vendeurs.",
+      "page": 12
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-08",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Quelles phrases sur le travail et le capital ne contiennent aucune erreur ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "À long terme, l’IA détruirait surtout les emplois les moins qualifiés",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Dans les métiers qualifiés, les facteurs sont plus souvent complémentaires",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Deux facteurs complémentaires peuvent se remplacer l’un l’autre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le remplacement du travailleur par la machine touche surtout les métiers peu qualifiés",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La polarisation des emplois désigne la multiplication des emplois intermédiaires",
+          "correcte": false
+        }
+      ],
+      "explication": "Selon le cours, l’IA détruirait surtout les emplois intermédiaires : c’est cela, la polarisation. Deux facteurs qui se remplacent sont substituables, pas complémentaires.",
+      "page": 13
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-09",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Quatre facteurs guident l’investissement. Quelles phrases en décrivent l’effet à l’envers ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Quand le taux d’intérêt monte, l’investissement recule",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Quand les marges baissent, l’autofinancement progresse",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Quand le travail devient cher par rapport aux machines, on achète moins de machines",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Quand les machines sont bon marché par rapport au travail, on en achète davantage",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Quand les entreprises prévoient de vendre plus, elles investissent davantage",
+          "correcte": false
+        }
+      ],
+      "explication": "Il fallait cocher les phrases fausses. Des marges en baisse réduisent l’autofinancement, et un travail relativement cher pousse à acheter des machines.",
+      "page": 15
+    },
+    {
+      "id": "eco-ch1-2-entreprises-qcm-difficile-10",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Être difficile à concurrencer n’est pas toujours condamnable. Quelles situations relèvent d’une barrière naturelle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un savoir-faire technique que les rivaux mettent des années à rattraper",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Des ventes à perte financées par les profits d’une autre activité",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Des menaces adressées aux entrants potentiels",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Un prix fixé exprès pour dissuader les entrants",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Des normes que tout nouvel entrant doit respecter",
+          "correcte": true
+        }
+      ],
+      "explication": "Barrières technologiques et juridiques sont naturelles. Préemption, prix limite et prix prédateur sont stratégiques, donc anticoncurrentiels.",
+      "page": 12
+    }
+  ]
+}

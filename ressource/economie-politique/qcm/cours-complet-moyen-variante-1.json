@@ -1,0 +1,1067 @@
+{
+  "id": "eco-cours-complet-1",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": null,
+  "titre": "QCM cours complet, variante 1",
+  "variante": 1,
+  "difficulte": "moyen",
+  "consigne": "Deux réponses exactes par question, ni plus ni moins.",
+  "reponsesParQuestion": 2,
+  "nombreQuestions": 30,
+  "questions": [
+    {
+      "id": "eco-cours-complet-1-01",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Une année où les prix augmentent de 3 %, le SMIC est relevé de 3 %. Le salaire de Samir, situé juste au-dessus du SMIC, n’a pas bougé. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le pouvoir d’achat de Samir est resté stable, puisque son salaire n’a pas baissé",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le pouvoir d’achat du SMIC a augmenté de 3 %",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le pouvoir d’achat du SMIC est resté stable",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La hausse du SMIC tend à se diffuser aux salaires proches, comme celui de Samir",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le SMIC suit la croissance de l’économie, et non les prix",
+          "correcte": false
+        }
+      ],
+      "explication": "Le SMIC est indexé sur l’inflation : sa hausse compense ici exactement celle des prix. Samir, lui, perd du pouvoir d’achat, et l’écart qui le séparait du SMIC se réduit.",
+      "page": 5
+    },
+    {
+      "id": "eco-cours-complet-1-02",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Le salaire d’un cadre passe de 4 000 à 3 000 € par mois. Il garde pourtant le même logement, la même voiture et les mêmes loisirs. Comment analyser son comportement ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Sa propension moyenne à consommer augmente",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "C’est l’effet d’encaisses réelles",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Sa propension moyenne à consommer diminue",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est ce que prévoit la fonction de consommation de Keynes",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "C’est l’effet de cliquet décrit par Brown",
+          "correcte": true
+        }
+      ],
+      "explication": "La consommation dépend des habitudes prises et résiste à la baisse du revenu. Pour un revenu plus faible, la même consommation représente une part plus grande.",
+      "page": 10
+    },
+    {
+      "id": "eco-cours-complet-1-03",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Un ménage dispose de 3 000 € par mois et en consomme 2 550. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Sa propension moyenne à consommer est de 0,85",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Son taux d’épargne est de 15 %",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Il désépargne 450 € par mois",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Sa propension marginale à consommer est de 0,15",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Son taux d’épargne est d’environ 18 %",
+          "correcte": false
+        }
+      ],
+      "explication": "Épargne : 450 €, soit 450 ÷ 3 000 = 15 % du revenu disponible. Rapporter les 450 € à la consommation donnerait 18 %, mais ce n’est pas la définition. La propension marginale est inconnue.",
+      "page": 8
+    },
+    {
+      "id": "eco-cours-complet-1-04",
+      "notionId": "ch1-1-menages",
+      "format": "probleme",
+      "question": "Dans un pays, la part des retraités augmente rapidement. Que peut-on en attendre pour l’épargne, selon le modèle du cycle de vie ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La démographie est sans effet sur l’épargne d’un pays",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’épargne du pays tend à reculer, car les retraités désépargnent",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’épargne du pays augmente, car on épargne surtout à la retraite",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La volonté de laisser un héritage peut limiter ce recul",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "La consommation des retraités s’effondre avec leur revenu",
+          "correcte": false
+        }
+      ],
+      "explication": "Le niveau d’épargne dépend de la démographie. Le modèle a des limites : beaucoup de retraités gardent une épargne de précaution ou veulent transmettre un patrimoine.",
+      "page": 11
+    },
+    {
+      "id": "eco-cours-complet-1-05",
+      "notionId": "ch1-1-menages",
+      "format": "connaissance",
+      "question": "Quelles affirmations sur la redistribution sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Supprimer les aides augmenterait la consommation totale",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les revenus de transfert regroupent les impôts et les cotisations",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le rapport entre le revenu des ménages aisés et celui des ménages pauvres passe d’environ 18 à 3 après redistribution élargie",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La redistribution verticale va des ménages modestes vers les ménages aisés",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La redistribution élargie ajoute aux aides la valeur des services publics",
+          "correcte": true
+        }
+      ],
+      "explication": "Les impôts et cotisations sont des prélèvements obligatoires. Supprimer les aides réduirait la consommation, donc la production et l’emploi.",
+      "page": 7
+    },
+    {
+      "id": "eco-cours-complet-1-06",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Un atelier produit 100 chaises avec 4 salariés et 115 avec 5. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La productivité marginale du cinquième salarié est de 15 chaises",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La productivité marginale du cinquième salarié est de 23 chaises",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La productivité moyenne passe de 25 à 23 chaises par salarié",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La productivité moyenne augmente, puisque la production augmente",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La production totale recule à cause du cinquième salarié",
+          "correcte": false
+        }
+      ],
+      "explication": "Marginale : 115 − 100 = 15. Moyenne : 100 ÷ 4 = 25, puis 115 ÷ 5 = 23. La production totale augmente encore, mais moins vite.",
+      "page": 14
+    },
+    {
+      "id": "eco-cours-complet-1-07",
+      "notionId": "ch1-2-entreprises",
+      "format": "probleme",
+      "question": "Un géant de l’électronique vend ses puces 30 % en dessous de leur coût. Deux rivaux font faillite, puis il double ses prix. Comment qualifier sa stratégie ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "C’est une différenciation subjective du produit",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "C’est un prix prédateur",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "C’est la conséquence normale des économies d’échelle",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "C’est un prix limite, puisque les rivaux ont disparu",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "C’est une barrière stratégique, anticoncurrentielle",
+          "correcte": true
+        }
+      ],
+      "explication": "Vendre à perte pour éliminer les concurrents, puis remonter les prix : le cours cite les fabricants japonais de mémoire RAM. Le prix limite vise les entrants potentiels, sans vente à perte.",
+      "page": 13
+    },
+    {
+      "id": "eco-cours-complet-1-08",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Que montre l’ouverture à la concurrence du transport aérien américain et des télécommunications françaises ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Aucune entreprise nouvelle n’est entrée sur ces marchés",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’ouverture a eu un coût, comme des faillites ou des difficultés sociales",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Les prix ont augmenté, car les entreprises sont devenues plus petites",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les prix ont baissé avec l’arrivée de nouveaux entrants",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Toutes les règles ont été supprimées dans ces secteurs",
+          "correcte": false
+        }
+      ],
+      "explication": "Aux États-Unis, de grandes compagnies font faillite. En France, la fin du monopole de France Télécom a eu un coût social lourd. Déréglementer, c’est ouvrir le marché avec les mêmes règles pour tous.",
+      "page": 12
+    },
+    {
+      "id": "eco-cours-complet-1-09",
+      "notionId": "ch1-2-entreprises",
+      "format": "connaissance",
+      "question": "Quelles dépenses d’une entreprise de transport entrent dans sa FBCF ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’achat de nouveaux camions",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les péages d’autoroute",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le salaire des chauffeurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La construction d’un entrepôt",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le carburant de l’année",
+          "correcte": false
+        }
+      ],
+      "explication": "La FBCF mesure l’achat de biens de capital durables. Carburant et péages sont détruits dans la production : ce sont des consommations intermédiaires.",
+      "page": 14
+    },
+    {
+      "id": "eco-cours-complet-1-10",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Les places d’un concert sont vendues 40 €. La salle compte 8 000 places, mais 20 000 personnes veulent y aller. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une hausse du prix augmenterait le nombre de personnes intéressées",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le prix est supérieur au prix d’équilibre",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le prix est inférieur au prix d’équilibre",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Il y a un excédent de places à ce prix",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Il y a une pénurie de places à ce prix",
+          "correcte": true
+        }
+      ],
+      "explication": "On demande 20 000 places et on en offre 8 000. Si le prix montait, certains acheteurs renonceraient et l’écart se réduirait.",
+      "page": 16
+    },
+    {
+      "id": "eco-cours-complet-1-11",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Le prix des imprimantes baisse de 10 % et les ventes de cartouches augmentent de 6 %. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’élasticité-prix croisée est de +0,6",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’élasticité-prix croisée est de −0,6",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Imprimantes et cartouches sont des biens substituables",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Imprimantes et cartouches sont des biens complémentaires",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Les cartouches sont un bien inférieur",
+          "correcte": false
+        }
+      ],
+      "explication": "+6 ÷ −10 = −0,6. Une élasticité croisée négative signale des biens complémentaires : on les consomme ensemble.",
+      "page": 18
+    },
+    {
+      "id": "eco-cours-complet-1-12",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Un fabricant de tabac augmente ses prix de 10 % et ses ventes reculent de 3 %. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La recette du fabricant diminue, puisqu’il vend moins",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’élasticité-prix de la demande est d’environ −3,3",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La recette du fabricant augmente",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Un cartel aurait du mal à tenir sur un tel marché",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La demande est inélastique",
+          "correcte": true
+        }
+      ],
+      "explication": "−3 ÷ 10 = −0,3. Recette : 1,10 × 0,97 ≈ 1,07, soit +7 %. Une demande peu élastique est au contraire une condition favorable aux cartels.",
+      "page": 18
+    },
+    {
+      "id": "eco-cours-complet-1-13",
+      "notionId": "ch1-3-offre-et-demande",
+      "format": "probleme",
+      "question": "Un nouveau procédé réduit de moitié le coût de fabrication des panneaux solaires. La demande ne change pas. Que prévoit le modèle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le prix baisse et la quantité vendue augmente",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "La courbe d’offre se déplace vers la droite",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La courbe de demande se déplace vers la droite",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "On glisse le long de la courbe d’offre, sans la déplacer",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le prix baisse et la quantité vendue baisse aussi",
+          "correcte": false
+        }
+      ],
+      "explication": "Le progrès technique augmente la quantité offerte à chaque prix. Du côté de la demande, on glisse le long de la courbe, vers un prix plus bas et une quantité plus élevée.",
+      "page": 15
+    },
+    {
+      "id": "eco-cours-complet-1-14",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Un pays a un PIB de 2 000 milliards. Dans l’année, ses administrations publiques dépensent 1 100 milliards et en perçoivent 1 020. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La dette publique est de 80 milliards",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le budget est en excédent de 80 milliards",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le déficit public représente 4 % du PIB",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le déficit public représente 8 % du PIB",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le seuil de Maastricht est dépassé",
+          "correcte": true
+        }
+      ],
+      "explication": "Déficit : 1 100 − 1 020 = 80 milliards, soit 80 ÷ 2 000 = 4 % du PIB, au-delà de 3 %. La dette est le cumul des emprunts passés, pas le déficit d’une seule année.",
+      "page": 20
+    },
+    {
+      "id": "eco-cours-complet-1-15",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Une banque reçoit 1 000 € de dépôts. La banque centrale porte le taux des réserves obligatoires de 1 % à 10 %. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La banque doit désormais garder 100 € à la banque centrale",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Cette mesure stimule la création de monnaie",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La banque doit désormais garder 10 € à la banque centrale",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Cette mesure freine la distribution de crédits",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Cette mesure relève de la politique budgétaire",
+          "correcte": false
+        }
+      ],
+      "explication": "10 % de 1 000 € font 100 €. Plus les réserves sont élevées, moins la banque peut prêter : c’est un instrument de politique monétaire contre l’inflation.",
+      "page": 22
+    },
+    {
+      "id": "eco-cours-complet-1-16",
+      "notionId": "ch1-4-etat",
+      "format": "connaissance",
+      "question": "Comment le rôle de l’État s’est-il élargi au fil du temps ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La régulation de l’économie s’ajoute après 1945",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’Ancien Régime finance déjà l’école pour tous",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Au XIXe siècle, l’État pilote déjà la conjoncture",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La régulation de l’économie apparaît avant la redistribution",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La redistribution apparaît après 1914 et la crise des années 1930",
+          "correcte": true
+        }
+      ],
+      "explication": "Ancien Régime : armée et police. XIXe siècle : des services comme l’école, sans intervention dans l’économie. Puis viennent la redistribution et la régulation.",
+      "page": 20
+    },
+    {
+      "id": "eco-cours-complet-1-17",
+      "notionId": "ch1-4-etat",
+      "format": "probleme",
+      "question": "Pour relancer l’activité, un gouvernement hésite entre baisser l’impôt sur le revenu et rénover toutes les écoles du pays. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La première relève de la politique monétaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les deux mesures relèvent de la politique budgétaire",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La première agit par les recettes, la seconde par les dépenses",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La seconde relève de la fonction d’employeur",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "La première vise d’abord l’investissement des entreprises",
+          "correcte": false
+        }
+      ],
+      "explication": "Baisser l’impôt sur le revenu soutient le pouvoir d’achat. Rénover les écoles passe par des commandes publiques : c’est la fonction d’acheteur.",
+      "page": 21
+    },
+    {
+      "id": "eco-cours-complet-1-18",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Ali étudie et ne cherche pas d’emploi. Béa garde des enfants trois heures par semaine contre rémunération. Carl, sans emploi, en cherche un et peut commencer demain. Dina, sans emploi, a cessé de chercher. Comment les classer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Dina est au chômage, car elle n’a pas d’emploi",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le groupe compte deux chômeurs",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le groupe compte deux actifs",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le groupe compte un seul chômeur",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Béa est au chômage, car elle travaille moins d’un mi-temps",
+          "correcte": false
+        }
+      ],
+      "explication": "Béa est active occupée et Carl chômeur : ce sont les deux actifs. Ali et Dina sont inactifs, et Dina fait partie du halo si elle souhaite encore travailler.",
+      "page": 23
+    },
+    {
+      "id": "eco-cours-complet-1-19",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "probleme",
+      "question": "Une ville compte 40 000 personnes en âge de travailler, dont 10 000 inactifs et 27 000 personnes en emploi. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le taux d’activité est de 75 %",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Le taux de chômage est de 10 %",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "La ville compte 13 000 chômeurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le taux d’emploi est de 90 %",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Le taux de chômage est de 7,5 %",
+          "correcte": false
+        }
+      ],
+      "explication": "Actifs : 30 000, donc 3 000 chômeurs et un taux de chômage de 10 %. Activité : 30 000 ÷ 40 000 = 75 %. Emploi : 27 000 ÷ 40 000 = 67,5 %.",
+      "page": 24
+    },
+    {
+      "id": "eco-cours-complet-1-20",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Pourquoi le chômage de longue durée s’entretient-il lui-même ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les allocations augmentent avec la durée du chômage",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les entreprises réembauchent d’abord les chômeurs les plus anciens",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les chômeurs de longue durée ne sont plus comptés comme chômeurs",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les compétences se perdent avec le temps",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le découragement et la dégradation de la santé mentale réduisent les chances d’embauche",
+          "correcte": true
+        }
+      ],
+      "explication": "C’est un cercle vicieux. À la reprise, les entreprises réembauchent d’abord les chômeurs récents.",
+      "page": 25
+    },
+    {
+      "id": "eco-cours-complet-1-21",
+      "notionId": "ch2-1-definitions-et-mesures",
+      "format": "connaissance",
+      "question": "Que montrent les données du cours sur le chômage en France et en Europe ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le chômage français dépasse 10 % au milieu des années 1990",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Fin 2023, l’Allemagne et la Pologne dépassent 10 %",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "En France, le chômage des femmes reste très supérieur à celui des hommes",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Fin 2023, l’Espagne et la Grèce sont les seuls pays au-dessus de 10 % sur la carte étudiée",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "En France, les cadres subissent le plus la conjoncture",
+          "correcte": false
+        }
+      ],
+      "explication": "L’Allemagne, la Pologne et les Pays-Bas sont sous 5 %. Le chômage des femmes a rejoint celui des hommes vers 2010.",
+      "page": 25
+    },
+    {
+      "id": "eco-cours-complet-1-22",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Le salaire minimum est de 2 000 € par mois. Un jeune sans expérience produit l’équivalent de 1 500 € par mois. Que déduire de cet exemple ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’exemple illustre les conclusions de Card et Krueger",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’exemple sert à défendre un salaire minimum plus bas pour les jeunes",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Son chômage serait frictionnel",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’entreprise l’embauchera, puisque sa productivité est positive",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’embaucher ferait perdre 500 € par mois à l’entreprise",
+          "correcte": true
+        }
+      ],
+      "explication": "Le salaire minimum impose une productivité minimale et peut exclure les moins productifs. D’où l’idée d’un minimum plus bas pour les jeunes, comme aux Pays-Bas.",
+      "page": 28
+    },
+    {
+      "id": "eco-cours-complet-1-23",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Des carreleurs restent au chômage alors que la région cherche des couvreurs. Au même moment, une comptable très demandée prend quelques semaines pour choisir la meilleure offre. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le chômage des carreleurs est frictionnel",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Aucun de ces deux chômages n’entre dans le chômage naturel de Friedman",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le chômage de la comptable est frictionnel",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le chômage des carreleurs est structurel",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "Le chômage de la comptable est keynésien",
+          "correcte": false
+        }
+      ],
+      "explication": "Les compétences des carreleurs ne correspondent pas aux postes : il faut du temps pour les former. La comptable cherche seulement la meilleure offre. Les deux forment le chômage naturel.",
+      "page": 29
+    },
+    {
+      "id": "eco-cours-complet-1-24",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Face à un chômage de masse, quelles mesures un keynésien recommande-t-il ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Réduire les dépenses publiques",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Laisser baisser les salaires",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Baisser les taux d’intérêt",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Attendre que le marché revienne seul au plein-emploi",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Lancer de grands travaux",
+          "correcte": true
+        }
+      ],
+      "explication": "Pour Keynes, l’État doit relancer la demande par la dépense publique et la politique monétaire. Baisser les salaires réduirait encore la consommation.",
+      "page": 30
+    },
+    {
+      "id": "eco-cours-complet-1-25",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Une banque veut recruter d’excellents analystes, mais ne sait pas juger leur niveau avant de les embaucher. Elle affiche un salaire très supérieur à celui du marché. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle espère attirer des candidats au salaire de réservation élevé",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Elle suit le modèle de l’antisélection",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle applique un contrat implicite",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle suit le modèle du tire-au-flanc",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Elle cherche surtout à réduire ses coûts de formation",
+          "correcte": false
+        }
+      ],
+      "explication": "Le problème est l’ignorance de la qualité des candidats. Le tire-au-flanc concerne le contrôle de l’effort, la rotation le coût des départs.",
+      "page": 31
+    },
+    {
+      "id": "eco-cours-complet-1-26",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "probleme",
+      "question": "Un constructeur garde ses ingénieurs en CDI. Quand l’activité baisse, il met fin aux missions de ses intérimaires. Comment les institutionnalistes l’analysent-ils ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les emplois précaires absorbent la conjoncture et protègent les autres",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Un intérimaire passe facilement sur le marché primaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les intérimaires appartiennent au marché secondaire",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Les deux groupes appartiennent au même marché du travail",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Les ingénieurs servent de variable d’ajustement",
+          "correcte": false
+        }
+      ],
+      "explication": "Le marché du travail est segmenté en deux marchés hermétiques. Sur le primaire, le salarié est un investissement ; sur le secondaire, une variable d’ajustement.",
+      "page": 33
+    },
+    {
+      "id": "eco-cours-complet-1-27",
+      "notionId": "ch2-2-analyses-theoriques",
+      "format": "connaissance",
+      "question": "Que dit le modèle Heckscher-Ohlin-Samuelson, et que montrent les mesures en France ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le commerce international explique l’essentiel du chômage français",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les pays riches se spécialisent dans le textile",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les pays pauvres se spécialisent dans l’aéronautique",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Chaque pays se spécialise selon sa dotation en facteurs",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’effet du commerce international sur l’emploi en France est resté faible",
+          "correcte": true
+        }
+      ],
+      "explication": "Les pays riches se tournent vers les biens intensifs en travail qualifié, les pays pauvres vers les biens intensifs en travail peu qualifié.",
+      "page": 34
+    },
+    {
+      "id": "eco-cours-complet-1-28",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "Anna perd son emploi après six ans de cotisations. Boris n’a jamais travaillé et n’a aucune ressource. Quelles affirmations sont justes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "L’aide versée à Boris est financée par les cotisations sur les salaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’aide versée à Boris suit une logique d’assistance",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Boris doit d’abord cotiser pour recevoir une aide d’assistance",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La durée d’indemnisation d’Anna dépend de sa situation financière",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "L’indemnisation d’Anna suit une logique d’assurance",
+          "correcte": true
+        }
+      ],
+      "explication": "Assurance : cotisations, durée liée à la durée de cotisation. Assistance : impôt, condition de besoin. La France combine les deux logiques.",
+      "page": 35
+    },
+    {
+      "id": "eco-cours-complet-1-29",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "probleme",
+      "question": "Une entreprise produit 8 000 pièces par jour avec 500 salariés qui travaillent 8 heures. Elle passe à 5 heures par jour, sans changer ni la production ni la productivité horaire. Quelles affirmations sont exactes ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La productivité est de 2 pièces par heure et par salarié",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "L’effectif ne change pas, puisque la production est la même",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Il lui faut désormais 800 salariés",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "La productivité est de 16 pièces par heure et par salarié",
+          "correcte": false
+        },
+        {
+          "id": "e",
+          "texte": "Il lui faut désormais 625 salariés",
+          "correcte": false
+        }
+      ],
+      "explication": "P = 8 000 ÷ (8 × 500) = 2. N = 8 000 ÷ (2 × 5) = 800, soit 300 embauches. Les 16 pièces correspondent à la production par salarié et par jour.",
+      "page": 36
+    },
+    {
+      "id": "eco-cours-complet-1-30",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Quels risques le cours associe-t-il aux subventions à l’emploi ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La fuite devant la monnaie",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "L’effet d’aubaine",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "L’effet d’hystérèse",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le tassement des salaires",
+          "correcte": true
+        },
+        {
+          "id": "e",
+          "texte": "L’effet d’éviction",
+          "correcte": false
+        }
+      ],
+      "explication": "Le troisième risque est l’effet de substitution. L’hystérèse concerne la persistance du chômage, l’éviction l’investissement privé et la fuite devant la monnaie les prix.",
+      "page": 37
+    }
+  ]
+}

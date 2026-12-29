@@ -1,0 +1,320 @@
+{
+  "id": "eco-revision-2-confusions-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "revision-2-confusions",
+    "nom": "Les confusions fréquentes",
+    "chapitre": "Révision"
+  },
+  "titre": "QCM facile : Les confusions fréquentes",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-01",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Sur le marché du travail, qui demande du travail ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Les entreprises",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Les ménages",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Les syndicats",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Les chômeurs",
+          "correcte": false
+        }
+      ],
+      "explication": "Les ménages offrent leur travail, les entreprises en demandent. C’est l’inverse du langage courant.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-02",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Que mesure la propension marginale à consommer ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La part du revenu total qui est consommée",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La part du patrimoine qui est consommée chaque année",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "La part du revenu total qui est épargnée",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La part du revenu supplémentaire qui est consommée",
+          "correcte": true
+        }
+      ],
+      "explication": "La part du revenu total consommée est la propension moyenne à consommer.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-03",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Le taux d’intérêt augmente. Selon l’effet de substitution, que fait la consommation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Elle augmente",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Elle baisse",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Elle reste stable",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Elle baisse, puis augmente l’année suivante",
+          "correcte": false
+        }
+      ],
+      "explication": "Épargner rapporte plus, donc on reporte sa consommation. L’effet de revenu joue en sens inverse.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-04",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Quelle phrase distingue correctement le déficit et la dette ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le déficit et la dette désignent la même chose",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Le déficit concerne l’État, la dette concerne les ménages",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le déficit est un flux annuel, la dette un stock accumulé",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Le déficit est un stock accumulé, la dette un flux annuel",
+          "correcte": false
+        }
+      ],
+      "explication": "Chaque déficit annuel est financé par l’emprunt et vient grossir la dette.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-05",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Sur quelle population calcule-t-on le taux de chômage ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Sur les personnes en âge de travailler",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Sur les personnes de plus de 25 ans",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Sur les personnes en emploi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Sur les actifs",
+          "correcte": true
+        }
+      ],
+      "explication": "Le taux de chômage rapporte les chômeurs aux actifs. C’est le taux d’emploi qui utilise la population en âge de travailler.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-06",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Qu’est-ce que la déflation ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une hausse des prix plus rapide",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une baisse des prix",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une stabilité des prix",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une hausse des prix plus lente",
+          "correcte": false
+        }
+      ],
+      "explication": "Quand les prix montent moins vite, on parle de désinflation. La déflation est une vraie baisse des prix.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-07",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Le prix d’un bien change, rien d’autre ne bouge. Que fait-on sur sa courbe de demande ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "On fait pivoter la courbe",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "On déplace la courbe vers la droite",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "On glisse le long de la courbe",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "On déplace la courbe vers la gauche",
+          "correcte": false
+        }
+      ],
+      "explication": "Seul un autre facteur, comme le revenu ou les préférences, déplace la courbe.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-08",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "D’où vient le chômage classique ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "D’une production qui n’est pas rentable",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "De débouchés insuffisants",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "D’un manque de main-d’œuvre",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "D’une mode passagère",
+          "correcte": false
+        }
+      ],
+      "explication": "Les débouchés insuffisants expliquent le chômage keynésien.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-09",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Qu’est-ce que l’employabilité ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le nombre d’heures travaillées",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La chance de trouver un emploi",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Le risque de perdre son emploi",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "La durée du contrat de travail",
+          "correcte": false
+        }
+      ],
+      "explication": "Le risque de perdre son emploi est la vulnérabilité.",
+      "page": 52
+    },
+    {
+      "id": "eco-revision-2-confusions-qcm-facile-10",
+      "notionId": "revision-2-confusions",
+      "format": "connaissance",
+      "question": "Pour quel bien la demande est-elle plus élastique à court terme qu’à long terme ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Aucun des deux",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Les deux",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "L’automobile",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "L’essence",
+          "correcte": false
+        }
+      ],
+      "explication": "On peut reporter l’achat d’une voiture, qui est un bien durable. Pour l’essence, il faut du temps pour trouver des substituts.",
+      "page": 52
+    }
+  ]
+}

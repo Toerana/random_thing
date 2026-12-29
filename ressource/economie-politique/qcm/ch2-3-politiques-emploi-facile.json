@@ -1,0 +1,320 @@
+{
+  "id": "eco-ch2-3-politiques-emploi-qcm-facile",
+  "type": "qcm",
+  "matiere": {
+    "id": "economie-politique",
+    "nom": "Économie politique"
+  },
+  "notion": {
+    "id": "ch2-3-politiques-emploi",
+    "nom": "Les politiques d’emploi",
+    "chapitre": "Chapitre 2. Le chômage"
+  },
+  "titre": "QCM facile : Les politiques d’emploi",
+  "difficulte": "facile",
+  "consigne": "Une seule réponse exacte par question.",
+  "reponsesParQuestion": 1,
+  "nombreQuestions": 10,
+  "questions": [
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-01",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Comment une assurance chômage est-elle financée ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Par des dons des entreprises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Par la création de monnaie",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Par l’impôt",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Par des cotisations sur les salaires",
+          "correcte": true
+        }
+      ],
+      "explication": "L’assurance repose sur les cotisations. C’est l’assistance qui est financée par l’impôt.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-02",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Quelle condition faut-il remplir pour bénéficier d’un système d’assistance ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Être dans le besoin",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "Avoir démissionné de son emploi",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Avoir plus de 50 ans",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Avoir cotisé assez longtemps",
+          "correcte": false
+        }
+      ],
+      "explication": "L’assistance dépend de la situation financière. Avoir cotisé assez longtemps est la condition de l’assurance.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-03",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Quel système d’indemnisation du chômage la France applique-t-elle ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Un système entièrement privé",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Un système d’assistance seule",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Un système mixte",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Un système d’assurance seule",
+          "correcte": false
+        }
+      ],
+      "explication": "La France, l’Allemagne et le Royaume-Uni combinent assurance et assistance.",
+      "page": 35
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-04",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "En récession, les allocations chômage soutiennent la consommation. Quel rôle jouent-elles alors ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Celui de politique malthusienne",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Celui de stabilisateur automatique",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Celui d’effet d’aubaine",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Celui d’effet d’éviction",
+          "correcte": false
+        }
+      ],
+      "explication": "Sans décision nouvelle, les allocations augmentent quand l’activité recule et amortissent la chute de la production.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-05",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Les contrats aidés et l’alternance font partie :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "des aides à l’emploi",
+          "correcte": true
+        },
+        {
+          "id": "b",
+          "texte": "de la politique monétaire",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "des politiques malthusiennes",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "de l’assurance chômage",
+          "correcte": false
+        }
+      ],
+      "explication": "On distingue les aides à l’emploi et la formation professionnelle, qui adapte les compétences des chômeurs.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-06",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Quel est le principe des politiques malthusiennes de l’emploi ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Relancer la production par la dépense publique",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Former les chômeurs aux métiers qui recrutent",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Réduire le nombre de personnes qui cherchent un emploi, ou partager l’emploi",
+          "correcte": true
+        },
+        {
+          "id": "d",
+          "texte": "Baisser les impôts des entreprises qui embauchent",
+          "correcte": false
+        }
+      ],
+      "explication": "L’idée vient de Malthus : si l’emploi est limité, il faut moins de candidats ou un partage du travail.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-07",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Dans la formule Y = P·d·N, que représente N ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "La productivité horaire",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La durée du travail",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le niveau des prix",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Le nombre de travailleurs",
+          "correcte": true
+        }
+      ],
+      "explication": "Y est la production, P la productivité horaire et d la durée du travail.",
+      "page": 36
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-08",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Une entreprise touche une aide pour une embauche qu’elle aurait faite de toute façon. C’est :",
+      "options": [
+        {
+          "id": "a",
+          "texte": "un effet de substitution",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "un effet d’aubaine",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "un effet d’éviction",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "un tassement des salaires",
+          "correcte": false
+        }
+      ],
+      "explication": "L’aide n’a rien changé à la décision. Dans l’effet de substitution, un salarié aidé en remplace un autre.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-09",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Quelle politique monétaire accompagne une relance keynésienne ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Une interdiction de prêter aux entreprises",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "Une politique expansive, avec des taux plus bas",
+          "correcte": true
+        },
+        {
+          "id": "c",
+          "texte": "Une politique neutre, sans effet sur les taux",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "Une politique restrictive, avec des taux plus élevés",
+          "correcte": false
+        }
+      ],
+      "explication": "Des taux plus bas encouragent l’investissement et la consommation.",
+      "page": 37
+    },
+    {
+      "id": "eco-ch2-3-politiques-emploi-qcm-facile-10",
+      "notionId": "ch2-3-politiques-emploi",
+      "format": "connaissance",
+      "question": "Dans l’effet d’éviction, qu’est-ce qui recule quand les taux d’intérêt montent ?",
+      "options": [
+        {
+          "id": "a",
+          "texte": "Le nombre de fonctionnaires",
+          "correcte": false
+        },
+        {
+          "id": "b",
+          "texte": "La dépense publique",
+          "correcte": false
+        },
+        {
+          "id": "c",
+          "texte": "Le déficit de l’État",
+          "correcte": false
+        },
+        {
+          "id": "d",
+          "texte": "L’investissement privé",
+          "correcte": true
+        }
+      ],
+      "explication": "L’État emprunte pour financer son déficit, les taux montent et les entreprises renoncent à certains projets.",
+      "page": 37
+    }
+  ]
+}
