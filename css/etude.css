@@ -1,0 +1,175 @@
+/* Écrans d'étude : leçon, flashcards, QCM et corrections. */
+#vue-etude { margin: 0 auto; }
+body.etude .mondes { display: none; }
+.vue-lecon { max-width: 1120px; }
+.vue-exercice { max-width: 740px; }
+.e-tete { margin-bottom: 20px; }
+.e-titre { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 10px 32px; margin-top: 6px; }
+.e-titre h1 { font-size: clamp(2.1rem, 4vw, 3rem); }
+.e-titre .sous { margin-top: 6px; color: var(--doux); }
+.e-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 24px 0 10px; }
+.e-actions { scroll-margin-bottom: 20px; }
+.e-actions .btn { min-width: 150px; }
+.centre { text-align: center; }
+.compte { margin: 8px 0 14px; }
+.reprise { position: sticky; top: calc(var(--bandeau) + 10px); z-index: 5; margin-bottom: 16px; }
+
+/* --- Leçon --- */
+.e-lecon { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 48px; align-items: start; }
+.sommaire { position: sticky; top: calc(var(--bandeau) + 20px); max-height: calc(100dvh - var(--bandeau) - 40px); overflow: auto; scrollbar-width: thin; scrollbar-color: var(--trait) transparent; }
+.sommaire summary { padding: 6px 0; font-weight: 700; cursor: pointer; }
+.sommaire ol { list-style: none; }
+.sommaire li { border-top: 1px solid var(--trait); }
+.sommaire .h3 { border-top: 0; padding-left: 14px; }
+.sommaire .lien { width: 100%; padding: 7px 0; line-height: 1.3; text-align: left; text-decoration: none; }
+.sommaire .h3 .lien { padding: 4px 0; }
+.sommaire .lien:hover { text-decoration: underline; }
+
+.lecon { max-width: 70ch; line-height: 1.6; }
+.lecon > * + * { margin-top: 16px; }
+.lecon :is(h2, h3, h4, h5, h6) { scroll-margin-top: calc(var(--bandeau) + 16px); overflow-wrap: break-word; }
+.lecon h2 { margin-top: 48px; font-size: 2.1rem; }
+.lecon > .page:first-child + h2 { margin-top: 0; }
+.lecon h3 { margin-top: 36px; font: 700 1.36rem/1.25 var(--corps-texte); }
+.lecon h4 { margin-top: 28px; font: 700 1.14rem/1.3 var(--corps-texte); color: var(--c-texte); }
+.lecon :is(h5, h6) { margin-top: 22px; font: 700 1rem/1.35 var(--corps-texte); }
+.lecon strong { font-weight: 700; color: var(--c-texte); }
+.lecon :is(th, .titre-encadre, h2, h3, h4) strong { color: inherit; }
+.lecon :is(ul, ol) { padding-left: 1.3em; }
+.lecon ul { list-style: disc; }
+.lecon li + li { margin-top: 6px; }
+.lecon li > :is(ul, ol) { margin-top: 6px; }
+.lecon li::marker { color: var(--c-texte); font-weight: 700; }
+.lecon sup, .lecon sub { font-size: .7em; line-height: 0; }
+.page { scroll-margin-top: calc(var(--bandeau) + 24px); }
+.repere { scroll-margin-top: calc(var(--bandeau) + 24px); animation: repere 3s ease-out; border-radius: 6px; }
+@keyframes repere { 0%, 55% { background: color-mix(in srgb, var(--xp) 34%, transparent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--xp) 34%, transparent); } }
+
+.defile { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--trait) transparent; }
+.lecon table { width: 100%; border-collapse: collapse; font-size: .97rem; line-height: 1.45; }
+.lecon :is(th, td) { padding: 10px 14px 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--trait); font-weight: 400; }
+.lecon thead :is(th, td) { border-bottom: 2px solid var(--c); font-weight: 700; vertical-align: bottom; }
+.lecon tbody th { font-weight: 400; }
+.lecon tbody th strong { color: var(--texte); }
+
+.formule { padding: 16px; text-align: center; font-size: 1.14rem; background: color-mix(in srgb, var(--c) 9%, var(--panneau)); border-radius: min(var(--r), 12px); overflow-x: auto; }
+.fraction { display: inline-flex; flex-direction: column; vertical-align: middle; margin: 0 .2em; line-height: 1.3; text-align: center; }
+.fraction > span:first-child { padding: 0 .3em 2px; border-bottom: 1.5px solid currentColor; }
+.fraction > span:last-child { padding: 2px .3em 0; }
+
+.encadre { --e: var(--c); padding: 16px 20px; background: var(--panneau); border-radius: min(var(--r), 14px); box-shadow: var(--releve); }
+.encadre > * + * { margin-top: 8px; }
+.encadre.retenir, .encadre.attention { background: color-mix(in srgb, var(--xp) 16%, var(--panneau)); }
+.encadre.idee { background: color-mix(in srgb, var(--c) 11%, var(--panneau)); }
+.titre-encadre { font-weight: 700; line-height: 1.35; }
+.titre-encadre b { margin-right: 6px; color: var(--c-texte); }
+.encadre.maj .titre-encadre b { color: var(--autre-texte); }
+.encadre.retenir .titre-encadre b { color: var(--xp-texte); }
+
+/* Schémas : a est la couleur de la matière, b et j celle de l’autre, v les récompenses, r le texte.
+   f = remplissage, s = trait, chiffre = teinte pâle, g = cadre gris, n = texte posé sur une couleur. */
+.lecon figure { padding: 20px; background: var(--panneau); border-radius: min(var(--r), 14px); box-shadow: var(--releve); }
+.lecon figure svg { width: 100%; min-width: 500px; font-family: var(--corps-texte); }
+.lecon figcaption { margin-top: 12px; color: var(--doux); font-size: .94rem; text-align: center; }
+.lecon svg path { fill: none; }
+.lecon svg .gras { font-weight: 700; }
+.lecon svg .ft { fill: var(--texte); } .lecon svg .fd { fill: var(--doux); } .lecon svg .fp { fill: var(--panneau); } .lecon svg .fn { fill: var(--sur); }
+.lecon svg .fa { fill: var(--c-texte); } .lecon svg .fb { fill: var(--autre-texte); } .lecon svg .fv { fill: var(--serie-v); } .lecon svg .fj { fill: var(--autre); } .lecon svg .fg { fill: color-mix(in srgb, var(--texte) var(--part-gris), var(--panneau)); } .lecon svg .fr { fill: var(--texte); }
+.lecon svg path.fa { fill: var(--c); } .lecon svg path.fb { fill: var(--autre); }
+.lecon svg .fd1 { fill: color-mix(in srgb, var(--texte) 7%, var(--panneau)); }
+.lecon svg .fa1 { fill: color-mix(in srgb, var(--c) 14%, var(--panneau)); } .lecon svg .fa2 { fill: color-mix(in srgb, var(--c) 38%, var(--panneau)); }
+.lecon svg .fb1 { fill: color-mix(in srgb, var(--autre) 14%, var(--panneau)); } .lecon svg .fb2 { fill: color-mix(in srgb, var(--autre) 38%, var(--panneau)); }
+.lecon svg .fv1 { fill: color-mix(in srgb, var(--xp) 26%, var(--panneau)); } .lecon svg .fj1 { fill: color-mix(in srgb, var(--autre) 22%, var(--panneau)); } .lecon svg .fr1 { fill: color-mix(in srgb, var(--texte) 12%, var(--panneau)); }
+.lecon svg .st { stroke: var(--texte); } .lecon svg .sd { stroke: var(--doux); } .lecon svg .sp { stroke: var(--panneau); }
+.lecon svg .sa { stroke: var(--c); } .lecon svg .sb { stroke: var(--autre); } .lecon svg .sv { stroke: var(--serie-v); } .lecon svg .sj { stroke: var(--autre); } .lecon svg .sr { stroke: var(--texte); }
+[data-monde] { --serie-v: var(--xp); --part-gris: 74%; }
+[data-theme="clair"] [data-monde] { --part-gris: 24%; --serie-v: color-mix(in srgb, var(--xp) 52%, var(--texte)); }
+
+.e-pied { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--trait); }
+.e-pied > p { margin-bottom: 14px; }
+.archives li { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 0; border-top: 1px solid var(--trait); }
+
+/* --- Flashcards --- */
+.flash { display: grid; align-content: center; gap: 18px; min-height: 300px; padding: 32px; background: var(--panneau); border: 2px solid var(--trait); border-radius: 24px; box-shadow: var(--releve); text-align: center; }
+[data-monde="justice"] .flash { border-radius: 6px; }
+.flash:not(.retournee) { cursor: pointer; }
+.flash:not(.retournee):hover { border-color: var(--c); }
+.flash:focus { outline: none; }
+.flash .recto { font-weight: 700; font-size: 1.36rem; line-height: 1.35; text-wrap: balance; }
+.flash.retournee { border-color: var(--c); }
+.flash.retournee .recto { font-size: 1.06rem; color: var(--doux); }
+.flash .verso { font-size: 1.24rem; line-height: 1.5; animation: devoiler .35s ease-out; text-wrap: pretty; }
+@keyframes devoiler { from { opacity: 0; transform: translateY(-14px); } }
+.clavier { margin-top: 16px; text-align: center; }
+@media (hover: none) { .clavier { display: none; } }
+
+/* --- QCM --- */
+.question { font: 700 1.32rem/1.4 var(--corps-texte); text-wrap: pretty; scroll-margin-top: calc(var(--bandeau) + 16px); }
+.options { display: grid; gap: 10px; min-width: 0; margin: 14px 0 0; padding: 0; border: 0; }
+.options legend { padding: 0 0 10px; color: var(--doux); }
+.option { display: flex; gap: 14px; align-items: flex-start; padding: 13px 16px; background: var(--panneau); border: 2px solid var(--trait); border-radius: min(var(--r), 14px); box-shadow: var(--releve); cursor: pointer; line-height: 1.4; }
+.option:hover:not(:has(:disabled)) { border-color: color-mix(in srgb, var(--c) 60%, var(--trait)); }
+.option:has(:focus-visible) { outline: 3px solid var(--texte); outline-offset: 2px; }
+.option input { flex: none; width: 22px; height: 22px; margin: 1px 0 0; accent-color: var(--c); cursor: inherit; outline: none; }
+.option span { min-width: 0; overflow-wrap: break-word; }
+.option small { display: block; margin-top: 3px; font-weight: 700; font-size: .9rem; }
+.option.prise { border-color: var(--c); background: color-mix(in srgb, var(--c) 10%, var(--panneau)); }
+.option:has(:disabled) { cursor: default; }
+.option:has(:disabled):not(.bonne, .oubliee, .mauvaise, .prise) { box-shadow: none; color: var(--doux); }
+.option.bonne, .option.oubliee { border-color: var(--texte); background: color-mix(in srgb, var(--xp) 24%, var(--panneau)); color: var(--texte); }
+.option.oubliee { border-style: dashed; }
+.option.mauvaise { border-color: var(--doux); background: none; box-shadow: none; }
+.option.mauvaise > span { text-decoration: line-through; text-decoration-color: var(--doux); }
+.option.mauvaise small { display: inline-block; width: 100%; text-decoration: none; }
+.verdict { margin-top: 18px; padding: 16px 20px; background: var(--panneau); border-left: 5px solid var(--trait); border-radius: min(var(--r), 12px); box-shadow: var(--releve); }
+.verdict:focus { outline: none; }
+.verdict.juste { border-left-color: var(--xp); }
+.verdict.moitie { border-left-color: color-mix(in srgb, var(--xp) 50%, var(--trait)); }
+.v-titre { margin-bottom: 4px; font-weight: 700; font-size: 1.12rem; }
+
+/* --- Boss --- */
+.combat .e-tete { position: sticky; top: var(--bandeau); z-index: 5; margin: 0 -8px 14px; padding: 8px; background: var(--fond); }
+.combat h1 { font-size: 1.9rem; }
+.chrono b { font-size: 1.7rem; font-variant-numeric: tabular-nums; }
+.chrono.presse b { padding: 0 10px; border-radius: 10px; background: var(--c); color: var(--sur); }
+.grille { display: grid; grid-template-columns: repeat(auto-fill, minmax(38px, 1fr)); gap: 6px; }
+.case { height: 38px; padding: 0; border: 2px solid var(--trait); border-radius: min(var(--r), 8px); background: none; color: var(--doux); font-size: .94rem; }
+.case.repondue { background: color-mix(in srgb, var(--c) 26%, var(--panneau)); color: var(--texte); }
+.case[aria-current] { border-color: var(--texte); color: var(--texte); font-weight: 700; }
+
+/* --- Bilan --- */
+.score { padding: 28px 24px; background: var(--panneau); border-radius: min(var(--r), 18px); border-top: 4px solid var(--c); box-shadow: var(--releve); text-align: center; }
+.score > * + * { margin-top: 8px; }
+.score .grand { font-size: 1.3rem; } .score .grand b { font-size: 3.2rem; line-height: 1; }
+.score .pourcent { margin-top: 0; color: var(--doux); }
+.score-jauge { max-width: 340px; margin: 18px auto 0; }
+.score-jauge .note { display: block; margin-bottom: 4px; }
+.avis { margin-bottom: 14px; padding: 12px 16px; border: 2px solid var(--c); border-radius: min(var(--r), 12px); font-weight: 600; }
+.e-suite { margin-top: 34px; }
+.e-suite h2 { margin-bottom: 10px; font-size: 1.8rem; }
+.e-suite details { border-top: 1px solid var(--trait); }
+.e-suite summary { padding: 13px 0; font-weight: 600; line-height: 1.4; cursor: pointer; }
+.e-suite details[open] { padding-bottom: 20px; }
+.explication { margin-top: 12px; }
+.verdict .explication { margin-top: 0; }
+.pastille { display: inline-grid; place-items: center; min-width: 34px; height: 26px; margin-right: 10px; padding: 0 6px; border: 2px solid var(--trait); border-radius: 13px; font-size: .9rem; font-weight: 700; }
+.pastille.juste { background: var(--xp); border-color: var(--xp); color: var(--sur); }
+.pastille.moitie { border-color: var(--xp); }
+.corrections li { padding: 12px 0; border-top: 1px solid var(--trait); }
+
+@media (max-width: 899px) {
+  body.etude { padding-bottom: env(safe-area-inset-bottom); }
+  .e-lecon { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+  .sommaire { position: static; max-height: none; padding: 4px 16px; background: var(--panneau); border-radius: min(var(--r), 12px); box-shadow: var(--releve); }
+  .lecon figure { padding: 14px; }
+  .lecon table { min-width: 440px; }
+  .flash { min-height: 260px; padding: 24px 18px; }
+  .flash .recto { font-size: 1.24rem; } .flash .verso { font-size: 1.14rem; }
+  .question { font-size: 1.18rem; }
+  .e-actions .btn { flex: 1 1 40%; min-width: 0; }
+  .combat .e-titre { flex-wrap: nowrap; } .combat .e-titre .sous { display: none; }
+}
+@media (max-width: 520px) {
+  .grille { grid-template-columns: repeat(10, 1fr); gap: 4px; }
+  .case { height: 34px; font-size: .88rem; }
+}

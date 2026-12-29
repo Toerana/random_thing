@@ -1,0 +1,106 @@
+/* Palettes, polices et éléments communs. Le reste du site n'utilise que ces variables. */
+@font-face { font-family: "Grenze Gotisch"; font-weight: 400 800; font-display: swap; src: url("../polices/grenze-gotisch.woff2") format("woff2"); }
+@font-face { font-family: "Atkinson Hyperlegible Next"; font-weight: 400 700; font-display: swap; src: url("../polices/atkinson-hyperlegible-next.woff2") format("woff2"); }
+
+/* Sombre : une ville la nuit, où seul ce qui est éveillé s'allume. */
+:root {
+  color-scheme: dark;
+  --fond: #110D14; --panneau: #1F1824; --texte: #F8F7FA;
+  --eco: #EC008C; --jus: #00B5E2; --xp: #FF8AD8;
+  --sur: #110D14;                      /* texte posé sur une couleur vive */
+  --part-texte: 72%;                   /* dose de couleur dans les petits textes colorés */
+  --trait: color-mix(in srgb, var(--texte) 15%, var(--panneau));
+  --doux: color-mix(in srgb, var(--texte) 74%, var(--panneau));
+  --contour: transparent;              /* trait d'encre autour des dessins et des boutons */
+  --releve: none;
+  --halo: .6;
+  --xp-texte: var(--xp);
+}
+/* Clair : une planche d'atlas, dessinée à l'encre. */
+:root[data-theme="clair"] {
+  color-scheme: light;
+  --fond: #F1F9F9; --panneau: #FFFFFF; --texte: #1A1A22;
+  --eco: #E85D9C; --jus: #2BA8C4; --xp: #F7D154;
+  --sur: #1A1A22;
+  --part-texte: 62%;
+  --trait: color-mix(in srgb, var(--texte) 16%, var(--panneau));
+  --doux: color-mix(in srgb, var(--texte) 70%, var(--panneau));
+  --contour: #1A1A22;
+  --releve: 0 1px 2px rgb(26 26 34 / .07), 0 6px 20px rgb(26 26 34 / .05);
+  --halo: .34;
+  --xp-texte: var(--texte);
+}
+:root {
+  --titre: "Grenze Gotisch", "Palatino Linotype", Georgia, serif;
+  --corps-texte: "Atkinson Hyperlegible Next", "Segoe UI", system-ui, sans-serif;
+  --bandeau: 72px;
+}
+[data-monde] { --c: var(--xp); --autre: var(--eco); --r: 12px; --c-texte: color-mix(in srgb, var(--c) var(--part-texte), var(--texte)); --autre-texte: color-mix(in srgb, var(--autre) var(--part-texte), var(--texte)); }
+[data-monde="economie"] { --c: var(--eco); --autre: var(--jus); --r: 20px; }
+[data-monde="justice"] { --c: var(--jus); --autre: var(--eco); --r: 4px; }
+:root[data-theme="clair"] [data-monde="boutique"] { --c-texte: var(--texte); }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--fond); -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100dvh; background: var(--fond); color: var(--texte); font: 400 17px/1.5 var(--corps-texte); }
+h1, h2, h3, h4, h5, h6, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-family: var(--titre); font-weight: 600; line-height: 1.05; text-wrap: balance; }
+h1:focus, h2:focus { outline: none; }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--texte); outline-offset: 3px; }
+svg { display: block; }
+dialog { color: var(--texte); }
+
+/* --- Boutons et champs --- */
+.btn { min-height: 44px; padding: 8px 18px; border: 2px solid var(--c); border-radius: var(--r); background: transparent; font-weight: 600; line-height: 1.2; }
+.btn:hover { background: color-mix(in srgb, var(--c) 18%, transparent); }
+.btn.plein { background: var(--c); color: var(--sur); font-weight: 700; }
+.btn.plein:hover { background: color-mix(in srgb, var(--c) 82%, var(--panneau)); }
+.btn.neutre { border-color: var(--trait); }
+.btn.neutre:hover { background: color-mix(in srgb, var(--texte) 8%, transparent); }
+.btn:disabled { border-color: var(--trait); background: transparent; color: var(--doux); cursor: default; font-weight: 400; }
+[data-theme="clair"] .btn:not(.neutre, :disabled) { border-color: var(--contour); }
+.lien { min-height: 32px; padding: 4px 0; border: 0; background: none; color: var(--doux); text-decoration: underline; text-underline-offset: 3px; font-size: .94rem; }
+.lien:hover { color: var(--texte); }
+.champ { width: 100%; min-height: 46px; padding: 8px 12px; border: 2px solid var(--trait); border-radius: min(var(--r), 12px); background: var(--fond); }
+.champ:focus { outline: none; border-color: var(--c); }
+.croix { flex: none; width: 36px; height: 36px; border: 0; border-radius: 50%; background: none; color: var(--doux); font-size: 1.25rem; line-height: 1; }
+.croix:hover { color: var(--texte); background: color-mix(in srgb, var(--texte) 10%, transparent); }
+.erreur { color: var(--c-texte); font-weight: 600; }
+.note { color: var(--doux); font-size: .94rem; }
+.gain { color: var(--xp-texte); font-weight: 700; white-space: nowrap; }
+[data-theme="clair"] .gain { padding: 1px 9px; border-radius: 12px; background: var(--xp); }
+.rangee { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.pile > * + * { margin-top: 14px; }
+
+.barre { position: relative; height: 10px; border-radius: 6px; background: var(--trait); overflow: hidden; }
+.barre > i { display: block; height: 100%; width: 0; border-radius: inherit; background: var(--c); transition: width .7s cubic-bezier(.2,.8,.2,1); }
+.barre::after { content: ""; position: absolute; inset: 0; border: 1.5px solid var(--contour); border-radius: inherit; }
+
+/* Étoiles : un palier de 100 % chacune */
+.etoile { width: 20px; height: 20px; fill: none; stroke: color-mix(in srgb, var(--texte) 42%, var(--panneau)); stroke-width: 1.8; stroke-linejoin: round; }
+.etoile.gagnee { fill: var(--xp); stroke: var(--xp); }
+[data-theme="clair"] .etoile.gagnee { stroke: var(--contour); }
+
+/* Jauge à trois segments, un par palier */
+.jauge { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.jauge > span { display: flex; align-items: center; gap: 4px; }
+.jauge .barre { flex: 1; min-width: 0; }
+.jauge > span:nth-child(3) .barre > i { background: var(--xp); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+
+/* Couleurs propres aux dessins de la carte */
+:root { --ombre-vitre: #110D14; --lueur: color-mix(in srgb, var(--eco) 12%, #F8F7FA); }
+[data-monde] { --drapeau: var(--c); }
+[data-monde="justice"] { --lueur: color-mix(in srgb, var(--jus) 14%, #F8F7FA); }
+:root[data-theme="clair"] { --ombre-vitre: #C9D4D6; }
+:root[data-theme="clair"] [data-monde] { --lueur: var(--xp); --drapeau: var(--c); }
+:root { --bois: #B85F9E; --bois-clair: #D473B4; }
+:root[data-theme="clair"] { --bois: #C98B52; --bois-clair: #DDA468; }
+[data-theme="clair"] .coffre :is(path, circle), [data-theme="clair"] .grand-ecu path:first-child { stroke: var(--contour); stroke-width: 1.4; stroke-linejoin: round; }
